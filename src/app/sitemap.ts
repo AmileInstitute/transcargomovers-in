@@ -1,25 +1,17 @@
 import type { MetadataRoute } from "next";
-import { ALL_PLACES, COMPANY_LINKS, SERVICES, SITE } from "@/lib/site";
+import { LIVE_ROUTES, absoluteUrl } from "@/lib/seo";
 
 /**
- * Only the homepage exists in this build. Service, location and company
- * routes are listed so the sitemap is ready the moment those pages ship
- * (same slugs as the live site). Remove any route that will not be rebuilt.
+ * Generated from LIVE_ROUTES (src/lib/seo.ts), which lists only pages that are built,
+ * so the sitemap never advertises a 404. Add each new page there when it ships.
  */
-const LAST_MODIFIED = "2026-11-10";
+const LAST_MODIFIED = "2026-11-11";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const entry = (path: string, priority: number, changeFrequency: "weekly" | "monthly" = "monthly") => ({
-    url: `${SITE.url}${path}`,
+  return LIVE_ROUTES.map((r) => ({
+    url: absoluteUrl(r.path),
     lastModified: LAST_MODIFIED,
-    changeFrequency,
-    priority,
-  });
-
-  return [
-    entry("/", 1, "weekly"),
-    ...SERVICES.map((s) => entry(s.slug, 0.9)),
-    ...ALL_PLACES.map((p) => entry(p.slug, 0.8)),
-    ...COMPANY_LINKS.map((l) => entry(l.href, l.href === "/blog" ? 0.7 : 0.6, l.href === "/blog" ? "weekly" : "monthly")),
-  ];
+    changeFrequency: r.changeFrequency,
+    priority: r.priority,
+  }));
 }

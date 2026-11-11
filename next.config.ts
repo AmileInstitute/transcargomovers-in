@@ -17,6 +17,15 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // Old URLs that still get traffic, links or are in Google's index (SITE-PLAN.md section 1b).
+  // `permanent: true` sends a 308, which search engines treat the same as a 301.
+  async redirects() {
+    return [
+      { source: "/index.php", destination: "/", permanent: true },
+      { source: "/nalagrh", destination: "/nalagarh", permanent: true },
+      { source: "/about.aspx", destination: "/about-us", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

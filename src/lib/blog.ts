@@ -1,0 +1,180 @@
+/**
+ * Blog map. Slugs are copied character-for-character from the live site
+ * (including commas, "&" and double hyphens), never "clean them up".
+ *
+ * `target` is the one money page each post exists to support: its first contextual
+ * link goes there. `also` is an optional second money page. See SITE-PLAN.md section 5.
+ *
+ * Titles here are working titles. Final titles are set when the posts are rewritten
+ * (Phase 6), after checking Search Console for what each post already ranks for.
+ */
+
+export type BlogPost = {
+  slug: string;
+  title: string;
+  target: string;
+  also?: string;
+};
+
+export const BLOG_BASE = "/blog";
+
+export const BLOG_POSTS: BlogPost[] = [
+  /* Chandigarh: cost and planning */
+  {
+    slug: "what-does-it-actually-cost-to-hire-packers-and-movers-in-chandigarh",
+    title: "Packers and Movers Charges in Chandigarh: Real Costs",
+    target: "/",
+  },
+  {
+    slug: "moving-on-a-budget--shifting-in-chandigarh-under-rupees-10000",
+    title: "Moving on a Budget: Chandigarh Shifting Under Rs 10,000",
+    target: "/household-shifting-services",
+  },
+  {
+    slug: "trusted-packers-in-chandigarh-for-reliable-shifting-services-at-best-price",
+    title: "Trusted Packers and Movers in Chandigarh at Best Price",
+    target: "/",
+  },
+  {
+    slug: "top-10-things-to-do-before-hiring-packers-and-movers-in-chandigarh",
+    title: "10 Things to Do Before Hiring Packers in Chandigarh",
+    target: "/request-quote",
+  },
+  {
+    slug: "how-to-get-the-best-quote-from-packers-and-movers-near-you",
+    title: "How to Get the Best Quote from Packers and Movers Near You",
+    target: "/request-quote",
+  },
+  {
+    slug: "local-vs-intercity-same-day-packers-and-movers-chandigarh",
+    title: "Local vs Intercity Same Day Packers and Movers Chandigarh",
+    target: "/",
+  },
+  {
+    slug: "reasons-why-moving-during-the-off-season-in-chandigarh-saves-your-money",
+    title: "Why Off-Season Moving in Chandigarh Saves You Money",
+    target: "/request-quote",
+  },
+  {
+    slug: "we-moved-a-3bhk-in-chandigarh-in-one-day-here-is-how",
+    title: "We Moved a 3BHK in Chandigarh in One Day: Here Is How",
+    target: "/household-shifting-services",
+  },
+  {
+    slug: "best-sectors-in-chandigarh-for-families-students",
+    title: "Best Sectors in Chandigarh for Families and Students",
+    target: "/",
+    also: "/mohali",
+  },
+
+  /* Packing how-tos */
+  {
+    slug: "how-to-pack-and-move-a-full-kitchen-without-breaking-anything",
+    title: "How to Pack and Move a Kitchen Without Breaking Anything",
+    target: "/packing-moving-services",
+  },
+  {
+    slug: "how-to-safely-pack-and-transport-your-tv-and-home-theatre-system",
+    title: "How to Safely Pack and Move Your TV and Home Theatre",
+    target: "/packing-moving-services",
+  },
+  {
+    slug: "how-to-pack-clothes-efficiently-for-a-house-move-trans-cargo-movers",
+    title: "How to Pack Clothes Efficiently for a House Move",
+    target: "/packing-moving-services",
+  },
+  {
+    slug: "how-to-pack-books,-documents,-and-important-files-for-a-move",
+    title: "How to Pack Books, Documents, and Important Files for a Move",
+    target: "/office-shifting-services",
+  },
+  {
+    slug: "how-to-move-plants-during-relocation-dos-and-donts",
+    title: "How to Move Plants During Relocation: Dos and Don'ts",
+    target: "/household-shifting-services",
+  },
+  {
+    slug: "how-to-file-a-claim-if-goods-are-damaged-during-shifting",
+    title: "How to File a Claim if Goods Are Damaged During Shifting",
+    target: "/household-shifting-services",
+    also: "/faq",
+  },
+
+  /* Tricity */
+  {
+    slug: "local-shifting-packers-and-movers-in-mohali-vs-chandigarh-which-is-better",
+    title: "Packers and Movers in Mohali vs Chandigarh: Which Is Better",
+    target: "/mohali",
+  },
+  {
+    slug: "packers-and-movers-panchkula-reviews-and-charges-2026",
+    title: "Packers and Movers Panchkula Reviews and Charges 2026",
+    target: "/panchkula",
+  },
+  {
+    slug: "top-10-packers-and-movers-in-panchkula",
+    title: "Top 10 Packers and Movers in Panchkula",
+    target: "/panchkula",
+  },
+  {
+    slug: "packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
+    title: "Packers and Movers Price in Zirakpur",
+    target: "/zirakpur",
+  },
+  {
+    slug: "why-choosing-the-best-packes-and-movers-in-zirakpur-matters",
+    title: "Why Choosing the Best Packers and Movers in Zirakpur Matters",
+    target: "/zirakpur",
+  },
+  {
+    slug: "how-much-do-packers-and-movers-charge-in-dhakoli-zirakpur",
+    title: "How Much Do Packers and Movers Charge in Dhakoli Zirakpur",
+    target: "/dhakoli",
+  },
+  {
+    slug: "why-bike-transportation-in-dera-bassi-needs-its-own-plan",
+    title: "Why Bike Transportation in Dera Bassi Needs Its Own Plan",
+    target: "/bike-transportation-services",
+    also: "/dera-bassi",
+  },
+
+  /* Himachal */
+  {
+    slug: "best-packers-and-movers-services-in-dharamshala-charges,-process-&-tips-2026",
+    title: "Packers and Movers in Dharamshala: Charges & Tips 2026",
+    target: "/dharamshala",
+  },
+  {
+    slug: "packers-and-movers-in-kangra-complete-guide-to-household-shifting-services",
+    title: "Packers and Movers in Kangra: Household Shifting Guide",
+    target: "/kangra",
+  },
+  {
+    slug: "packers-and-movers-in-nalagarh--a-complete-relocation-guide",
+    title: "Packers and Movers in Nalagarh: A Complete Relocation Guide",
+    target: "/nalagarh",
+  },
+  {
+    slug: "relocating-to-baddi-with-transcargo-packers-and-movers-baddi",
+    title: "Relocating to Baddi with Transcargo Packers and Movers Baddi",
+    target: "/baddi",
+  },
+];
+
+export const postPath = (p: BlogPost) => `${BLOG_BASE}/${p.slug}`;
+
+/** Posts that support a given money page (used for "Related guides" blocks). */
+export const postsFor = (path: string) => BLOG_POSTS.filter((p) => p.target === path || p.also === path);
+
+/**
+ * Href of a post, looked up by the start of its slug. Throws at build time if no
+ * post (or more than one) matches, so body copy can never link to a missing guide.
+ */
+export function blogHref(slugStart: string) {
+  const matches = BLOG_POSTS.filter((p) => p.slug.startsWith(slugStart));
+  if (matches.length !== 1) throw new Error(`blogHref("${slugStart}") matched ${matches.length} posts`);
+  return postPath(matches[0]);
+}
+
+/** "Related guides" links for a money page: every post whose target (or second target) is that page. */
+export const postLinksFor = (path: string) => postsFor(path).map((p) => ({ href: postPath(p), text: p.title }));

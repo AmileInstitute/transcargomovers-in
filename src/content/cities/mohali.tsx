@@ -1,0 +1,212 @@
+import { A } from "@/components/page/Blocks";
+import { HERO } from "./images";
+import { priceBlock } from "./pricing";
+import type { CityContent } from "./types";
+
+export const mohali: CityContent = {
+  slug: "/mohali",
+  metaTitle: "Packers and Movers in Mohali | Trans Cargo Movers",
+  metaDescription:
+    "Packers and movers in Mohali for Phases 1–11, Sectors 66–91, Aerocity and IT City. Flat shifting from ₹4,000, office moves, car and bike transport. Free quote.",
+  eyebrow: "Mohali (SAS Nagar), Punjab",
+  h1: "Packers and movers in Mohali",
+  lead: "Trans Cargo shifts homes, offices and vehicles across Mohali, from the older phases to the high-rise societies on Airport Road, Aerocity and IT City. A local 1 BHK move costs about ₹4,000 to ₹10,000 and is normally finished in one day, with transit insurance and a written quote.",
+  points: ["All phases and sectors covered", "Society and lift permissions coordinated", "About 10 km from our Chandigarh base"],
+  image: HERO.sofa,
+  priceRange: { low: 1800, high: 24000 },
+
+  sections: [
+    {
+      id: "overview",
+      nav: "Overview",
+      eyebrow: "Moving in Mohali",
+      title: "Old phases, new towers and an IT corridor",
+      blocks: [
+        {
+          kind: "text",
+          body: [
+            <>
+              Mohali is not one kind of city. Phases 1 to 11 are low-rise, planned housing: kothis and independent
+              floors, where most of the carrying is done by staircase. The newer sectors along Airport Road, Aerocity
+              and IT City are gated high-rise societies, where a move runs on society permissions and lift slots. And
+              the Industrial Area phases hold IT and corporate offices that have to move without losing working days.
+            </>,
+            <>
+              Each of these needs a different plan, and we do all three every week. Mohali is also next door to our
+              Chandigarh base, about 10 km away, which keeps travel time and cost low for local moves. For the details
+              of each service, see <A href="/household-shifting-services">how a home move works</A> and{" "}
+              <A href="/office-shifting-services">how we plan an office move</A>.
+            </>,
+          ],
+        },
+        {
+          kind: "checklist",
+          title: "Moves we do most often in Mohali",
+          items: [
+            "Flat to flat within Mohali",
+            "Mohali to Chandigarh, Zirakpur, Kharar and back",
+            "Single-room and PG shifting for students and professionals",
+            "Office shifting in the Industrial Area and IT City",
+            "Car and bike transport from Mohali to Delhi and other cities",
+            "Long-distance household moves from Mohali to anywhere in India",
+          ],
+        },
+      ],
+    },
+    {
+      id: "areas",
+      nav: "Areas",
+      eyebrow: "Localities",
+      title: "Areas of Mohali we cover",
+      intro: "Every phase and sector of Mohali is covered. This is what a move in each part usually involves.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Mohali localities and what a move there involves",
+          head: ["Area", "What a move here usually involves"],
+          rows: [
+            [
+              "Phases 1 to 11",
+              "Kothis and independent floors. Mostly staircase carrying, so beds and wardrobes are dismantled before they come down.",
+            ],
+            [
+              "Sectors 66 to 71",
+              "A mix of plotted houses and group-housing societies. Societies ask for a gate pass and a lift booking.",
+            ],
+            [
+              "Sectors 76 to 91 and Airport Road",
+              "Newer high-rise societies. The move follows the society's permitted hours and service-lift slots.",
+            ],
+            [
+              "Aerocity and IT City",
+              "New plots, floors and apartments near the airport, with many first-time move-ins into newly finished homes.",
+            ],
+            [
+              "Industrial Area, Phases 7 to 8B",
+              "IT and commercial offices. Moves are planned for evenings and weekends so work is not interrupted.",
+            ],
+          ],
+        },
+      ],
+    },
+    {
+      id: "charges",
+      nav: "Charges",
+      eyebrow: "Transparent pricing",
+      title: "Packers and movers charges in Mohali",
+      intro: "Typical prices for moves that start or end in Mohali, including packing, loading, transport and unloading.",
+      blocks: [
+        priceBlock("Mohali", [
+          { label: "Room or PG shifting", price: "₹1,800 – ₹5,000", note: "Local, by volume and floor" },
+          { label: "1 BHK flat", price: "₹4,000 – ₹10,000", note: "Local, within Mohali or the tricity" },
+          { label: "2 BHK home", price: "₹7,000 – ₹16,000", note: "Local" },
+          { label: "3 BHK home", price: "₹11,000 – ₹24,000", note: "Local" },
+          { label: "Office shifting", price: "From ₹8,000", note: "Local, by office size and equipment" },
+          { label: "Car transport, Mohali to Delhi", price: "₹5,000 – ₹13,000", note: "By type of car" },
+          { label: "Bike transport", price: "₹2,500 – ₹6,500", note: "To major cities" },
+          { label: "Long-distance household move", price: "₹14,000 – ₹60,000", note: "By home size and destination" },
+        ]),
+        {
+          kind: "text",
+          body: [
+            <>
+              In Mohali the two things that move a quote most are stairs and society rules. A third-floor independent
+              floor in the phases with no lift needs more hands than a tower flat with a service lift. And a society
+              that allows goods movement only in a fixed window can mean a second trip. Tell us both at the start and
+              the price will not change later. You can{" "}
+              <A href="/request-quote">get a written quote for your Mohali move</A> in a few minutes.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
+      id: "local",
+      nav: "Local know-how",
+      eyebrow: "What is different here",
+      title: "What to know before shifting in Mohali",
+      blocks: [
+        {
+          kind: "cards",
+          items: [
+            {
+              title: "Society permissions",
+              text: "Gated societies want notice before a truck comes in. We coordinate truck entry, lift use and floor protection with the management, so moving day does not start with a discussion at the gate.",
+            },
+            {
+              title: "Staircase-only floors",
+              text: "Many homes in the older phases are upper floors without a lift. Large furniture is dismantled inside the house and carried down in parts, then reassembled at the new address.",
+            },
+            {
+              title: "Student and PG moves",
+              text: "A bed, a fridge, a study table and a few cartons do not need a big truck. Room shifting is priced separately, starting from about ₹1,800.",
+            },
+            {
+              title: "Office moves after hours",
+              text: "For IT and corporate offices we plan the move from Friday evening, so desks and systems are in place at the new address by Monday morning.",
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "plan",
+      nav: "Planning",
+      eyebrow: "Before moving day",
+      title: "Planning your move in Mohali",
+      blocks: [
+        {
+          kind: "checklist",
+          items: [
+            "Ask your society for its permitted moving hours and whether Sunday moves are allowed.",
+            "Reserve the service lift at both addresses for the day.",
+            "Check where a truck can park near your gate, especially in the inner lanes of the phases.",
+            "Tell us the floor and lift details at both ends when you ask for the quote.",
+            "Keep an ID ready for gate entry at the new society.",
+            "Carry valuables, documents and a day-one bag with you, not in the truck.",
+          ],
+        },
+        {
+          kind: "note",
+          title: "When to book",
+          body: "Book 3 to 7 days ahead for a local move. April, May, June and October are the busiest months for relocation in Mohali, so in those months 10 to 14 days ahead is safer.",
+        },
+      ],
+    },
+  ],
+
+  servicesIntro:
+    "All six services are available at any address in Mohali, on their own or combined in one booking.",
+
+  faqTitle: "Questions about packers and movers in Mohali",
+  faqs: [
+    {
+      q: "How much do packers and movers charge in Mohali?",
+      a: "For a local move in Mohali, room or PG shifting costs about ₹1,800 to ₹5,000, a 1 BHK flat ₹4,000 to ₹10,000, a 2 BHK ₹7,000 to ₹16,000 and a 3 BHK ₹11,000 to ₹24,000. The exact price depends on volume, floor, lift access and distance, and Trans Cargo confirms it in a written quote.",
+    },
+    {
+      q: "Which areas of Mohali do you cover?",
+      a: "We cover all of Mohali: Phases 1 to 11, Sectors 66 to 91, Airport Road, Aerocity, IT City and the Industrial Area phases, along with nearby Kharar, Zirakpur and New Chandigarh.",
+    },
+    {
+      q: "Do you handle society permissions and lift booking in Mohali?",
+      a: "Yes. We coordinate with the society management for truck entry, lift access and floor protection. Societies usually want the request to come from the resident, so inform your society office one or two days before the move.",
+    },
+    {
+      q: "How early should I book packers and movers in Mohali?",
+      a: "Book 3 to 7 days ahead for a local move and about 2 weeks ahead for a long-distance one. April, May, June and October are peak months in Mohali, so booking 10 to 14 days ahead is safer then.",
+    },
+    {
+      q: "Can you shift an office in Mohali over a weekend?",
+      a: "Yes. Office moves in Mohali are planned after working hours or over a weekend, so the office is set up at the new address by the next working day. Local office shifting starts from about ₹8,000, depending on office size and equipment.",
+    },
+    {
+      q: "Do you offer single-room or PG shifting in Mohali?",
+      a: "Yes. Students and working professionals can book room shifting for a few pieces of furniture and cartons. It starts from about ₹1,800 for a local move, depending on volume and floor access.",
+    },
+    {
+      q: "Can you move my car or bike from Mohali to another city?",
+      a: "Yes. Car transport from Mohali to Delhi costs about ₹5,000 to ₹13,000 depending on the car, and bike transport to major cities about ₹2,500 to ₹6,500. Vehicles are inspected at pickup and covered by transit insurance.",
+    },
+  ],
+};

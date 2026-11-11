@@ -159,5 +159,135 @@ export function homeJsonLd() {
   };
 }
 
+/* ------------------------------------------------------------------ */
+/* Inner pages                                                         */
+/* ------------------------------------------------------------------ */
+
+type Node = Record<string, unknown>;
+
+const abs = (path: string) => `${SITE.url}${path === "/" ? "/" : path}`;
+
+/** References to the entities defined once on the homepage graph. */
+export const REF = {
+  org: { "@id": ID.org },
+  business: { "@id": ID.business },
+  website: { "@id": ID.website },
+};
+
+/** BreadcrumbList. Pass the same crumbs given to <Breadcrumbs /> ("Home" is added here too). */
+export function breadcrumbNode(path: string, crumbs: { name: string; path: string }[]): Node {
+  return {
+    "@type": "BreadcrumbList",
+    "@id": `${abs(path)}#breadcrumb`,
+    itemListElement: [{ name: "Home", path: "/" }, ...crumbs].map((c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.name,
+      item: abs(c.path),
+    })),
+  };
+}
+
+/** FAQPage. Pass the same items rendered by <FaqList />. */
+export function faqNode(path: string, faqs: { q: string; a: string }[]): Node {
+  return {
+    "@type": "FAQPage",
+    "@id": `${abs(path)}#faq`,
+    isPartOf: { "@id": `${abs(path)}#webpage` },
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
+/** WebPage (or a subtype such as CollectionPage) tied to the site, the business and its breadcrumb. */
+export function webPageNode({
+  path,
+  name,
+  description,
+  type = "WebPage",
+  extra,
+}: {
+  path: string;
+  name: string;
+  description: string;
+  type?: "WebPage" | "CollectionPage" | "AboutPage" | "ContactPage" | "FAQPage";
+  extra?: Node;
+}): Node {
+  return {
+    "@type": type,
+    "@id": `${abs(path)}#webpage`,
+    url: abs(path),
+    name,
+    description,
+    isPartOf: REF.website,
+    about: REF.business,
+    breadcrumb: { "@id": `${abs(path)}#breadcrumb` },
+    inLanguage: "en-IN",
+    ...extra,
+  };
+}
+
+/** ItemList of pages, e.g. the cities on the locations hub. */
+export function itemListNode(path: string, name: string, items: { name: string; path: string }[]): Node {
+  return {
+    "@type": "ItemList",
+    "@id": `${abs(path)}#list`,
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: it.name,
+      url: abs(it.path),
+    })),
+  };
+}
+
+/** Service offered by the business. `priceRange` only where real published figures exist. */
+export function serviceNode({
+  path,
+  name,
+  serviceType,
+  description,
+  image,
+  areas,
+  priceRange,
+}: {
+  path: string;
+  name: string;
+  serviceType: string;
+  description: string;
+  image: string;
+  areas: string[];
+  priceRange?: { low: number; high: number };
+}): Node {
+  return {
+    "@type": "Service",
+    "@id": `${abs(path)}#service`,
+    name,
+    serviceType,
+    description,
+    url: abs(path),
+    image: abs(image),
+    provider: REF.business,
+    areaServed: areas.map((a) => ({ "@type": "City", name: a })),
+    mainEntityOfPage: { "@id": `${abs(path)}#webpage` },
+    ...(priceRange && {
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "INR",
+        lowPrice: priceRange.low,
+        highPrice: priceRange.high,
+      },
+    }),
+  };
+}
+
+/** Wrap nodes in a single @graph. */
+export const graph = (...nodes: Node[]) => ({ "@context": "https://schema.org", "@graph": nodes });
+
 /** Serialize JSON-LD safely for a <script> tag. */
 export const jsonLdString = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");

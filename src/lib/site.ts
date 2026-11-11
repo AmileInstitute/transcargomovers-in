@@ -3,6 +3,8 @@
  * Keep NAP here identical to Google Business Profile for local SEO consistency.
  */
 
+import { REGIONS, citiesIn } from "./cities";
+
 export const SITE = {
   url: "https://www.transcargomovers.in",
   name: "Trans Cargo Packers and Movers",
@@ -97,6 +99,10 @@ export type Service = {
   description: string;
   image: string;
   alt: string;
+  /** Long-tail anchor bank for contextual links that point at this service page. */
+  anchors: string[];
+  /** Anchor templates for links between this service and a city page. `{city}` is replaced. */
+  inCity: string[];
 };
 
 export const SERVICES: Service[] = [
@@ -108,6 +114,20 @@ export const SERVICES: Service[] = [
       "Complete home shifting in Chandigarh with room-by-room packing, careful loading and on-time delivery, from a 1 BHK to a full villa.",
     image: "/images/household-shifting.webp",
     alt: "Two Trans Cargo movers carrying packed cartons during a household shifting job",
+    anchors: [
+      "home shifting with room-by-room packing",
+      "full house relocation service",
+      "1 BHK to villa shifting",
+      "door-to-door household goods moving",
+      "our family home shifting team",
+      "household shifting services in Chandigarh",
+    ],
+    inCity: [
+      "household shifting in {city}",
+      "home shifting services in {city}",
+      "house relocation in {city}",
+      "{city} household goods shifting",
+    ],
   },
   {
     slug: "/office-shifting-services",
@@ -117,6 +137,20 @@ export const SERVICES: Service[] = [
       "Office relocation with minimal downtime. Furniture, IT equipment and files are packed, labelled and moved so your team is back at work fast.",
     image: "/images/office-shifting.webp",
     alt: "Mover carrying a carton labelled office during an office relocation",
+    anchors: [
+      "office relocation with minimal downtime",
+      "commercial and corporate shifting",
+      "IT equipment and workstation moving",
+      "shop, showroom and office moving",
+      "business relocation service",
+      "office shifting services in Chandigarh",
+    ],
+    inCity: [
+      "office shifting in {city}",
+      "office relocation in {city}",
+      "commercial shifting in {city}",
+      "{city} office movers",
+    ],
   },
   {
     slug: "/packing-moving-services",
@@ -126,6 +160,20 @@ export const SERVICES: Service[] = [
       "Trained packers use bubble wrap, foam, corrugated sheets and heavy-duty cartons to protect fragile, heavy and high-value items.",
     image: "/images/packing-moving.webp",
     alt: "Packers wrapping furniture in bubble wrap before moving",
+    anchors: [
+      "professional packing for fragile items",
+      "carton and bubble-wrap packing by trained packers",
+      "safe packing for furniture and appliances",
+      "packing and unpacking service",
+      "packing-only help for your move",
+      "packing and moving services in Chandigarh",
+    ],
+    inCity: [
+      "packing and moving in {city}",
+      "professional packers in {city}",
+      "packing services in {city}",
+      "{city} packing and unpacking",
+    ],
   },
   {
     slug: "/car-transportation-services",
@@ -135,6 +183,20 @@ export const SERVICES: Service[] = [
       "Door-to-door car shifting from Chandigarh in enclosed carriers. Your car is inspected, secured and delivered on time at a fair price.",
     image: "/images/car-transport.webp",
     alt: "Car carrier truck transporting cars on the highway",
+    anchors: [
+      "door-to-door car shifting",
+      "enclosed car carrier service",
+      "car transport to another city",
+      "insured car relocation",
+      "vehicle shifting for cars and SUVs",
+      "car transportation services from Chandigarh",
+    ],
+    inCity: [
+      "car transport from {city}",
+      "car shifting in {city}",
+      "car carrier service in {city}",
+      "{city} car transportation",
+    ],
   },
   {
     slug: "/bike-transportation-services",
@@ -144,6 +206,20 @@ export const SERVICES: Service[] = [
       "Safe bike shifting for local and long-distance moves. Fully packed, securely loaded and delivered damage-free to your new address.",
     image: "/images/bike-transport.webp",
     alt: "Motorcycle ready for bike transportation",
+    anchors: [
+      "bike shifting with protective packing",
+      "two-wheeler transport to another city",
+      "scooter and motorcycle shifting",
+      "insured bike relocation",
+      "long-distance bike transport from Chandigarh",
+      "bike transportation services",
+    ],
+    inCity: [
+      "bike transport from {city}",
+      "bike shifting in {city}",
+      "two-wheeler transport in {city}",
+      "{city} bike transportation",
+    ],
   },
   {
     slug: "/warehousing-services",
@@ -153,56 +229,33 @@ export const SERVICES: Service[] = [
       "Secure short and long-term storage in Chandigarh with 24/7 surveillance and climate control, for household goods or business stock.",
     image: "/images/warehousing.webp",
     alt: "Organised warehouse racks used for secure goods storage",
+    anchors: [
+      "household goods storage",
+      "short-term storage between moves",
+      "secure storage with 24/7 surveillance",
+      "long-term storage for furniture and stock",
+      "our storage and warehousing facility",
+      "warehousing services in Chandigarh",
+    ],
+    inCity: [
+      "storage for moves from {city}",
+      "warehousing for {city} customers",
+      "household storage near {city}",
+      "{city} goods storage",
+    ],
   },
 ];
 
 /* ------------------------------------------------------------------ */
-/* Locations — slugs match the live site                               */
+/* Locations — full data (regions, neighbours, anchors) is in cities.ts */
 /* ------------------------------------------------------------------ */
 
 export type Place = { name: string; slug: string };
 
-export const LOCATION_GROUPS: { region: string; places: Place[] }[] = [
-  {
-    region: "Chandigarh tricity",
-    places: [
-      { name: "Mohali", slug: "/mohali" },
-      { name: "Panchkula", slug: "/panchkula" },
-      { name: "Zirakpur", slug: "/zirakpur" },
-      { name: "Kharar", slug: "/kharar-mohali" },
-      { name: "New Chandigarh", slug: "/new-chandigarh" },
-      { name: "Dhakoli", slug: "/dhakoli" },
-      { name: "Dera Bassi", slug: "/dera-bassi" },
-      { name: "Pinjore", slug: "/pinjore" },
-    ],
-  },
-  {
-    region: "Himachal Pradesh",
-    places: [
-      { name: "Shimla", slug: "/shimla" },
-      { name: "Solan", slug: "/solan" },
-      { name: "Baddi", slug: "/baddi" },
-      { name: "Nalagarh", slug: "/nalagarh" },
-      { name: "Dharampur", slug: "/dharampur" },
-      { name: "Mandi", slug: "/mandi" },
-      { name: "Kullu", slug: "/kullu" },
-      { name: "Manali", slug: "/manali" },
-      { name: "Hamirpur", slug: "/hamirpur" },
-      { name: "Palampur", slug: "/palampur" },
-      { name: "Dharamshala", slug: "/dharamshala" },
-      { name: "Kangra", slug: "/kangra" },
-    ],
-  },
-  {
-    region: "Punjab & Haryana",
-    places: [
-      { name: "Patiala", slug: "/patiala" },
-      { name: "Ambala Cantt", slug: "/ambala-cantt" },
-      { name: "Firozpur", slug: "/firozpur" },
-      { name: "Fazilka", slug: "/fazilka" },
-    ],
-  },
-];
+export const LOCATION_GROUPS: { region: string; places: Place[] }[] = REGIONS.map((r) => ({
+  region: r.name,
+  places: citiesIn(r.id).map(({ name, slug }) => ({ name, slug })),
+}));
 
 export const ALL_PLACES = LOCATION_GROUPS.flatMap((g) => g.places);
 
