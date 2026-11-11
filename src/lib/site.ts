@@ -1,0 +1,382 @@
+/**
+ * Single source of truth for business details (NAP), navigation and homepage copy.
+ * Keep NAP here identical to Google Business Profile for local SEO consistency.
+ */
+
+export const SITE = {
+  url: "https://www.transcargomovers.in",
+  name: "Trans Cargo Packers and Movers",
+  legalName: "Trans Cargo Packers and Movers",
+  shortName: "Trans Cargo",
+  alternateNames: [
+    "Trans Cargo Packers and Movers Chandigarh",
+    "Trans Cargo Movers and Packers",
+    "TCPM",
+  ],
+  foundingYear: 2018,
+  tagline: "Trusted packers and movers in Chandigarh",
+  phone: {
+    display: "+91 98129 14134",
+    tel: "+919812914134",
+    whatsapp: "919812914134",
+  },
+  email: "transcargo233@gmail.com",
+  hours: "Open 24/7",
+  logo: "/images/logo.png",
+  social: {
+    facebook: "https://www.facebook.com/transcargomoverss/",
+    instagram: "https://www.instagram.com/transcargomoverschandigarh/",
+    x: "https://x.com/transcargomover",
+    linkedin: "https://www.linkedin.com/company/transcargomoverschandigarh/",
+    pinterest: "https://www.pinterest.com/transcargomovers/",
+  },
+  twitterHandle: "@transcargomover",
+} as const;
+
+export type Office = {
+  id: string;
+  label: string;
+  street: string;
+  locality: string;
+  city: string;
+  region: string;
+  postalCode: string;
+};
+
+export const OFFICES: Office[] = [
+  {
+    id: "head-office",
+    label: "Head office · Manimajra",
+    street: "Shop No. 219/1, Pipli Wala Town, Near Fouji Dhaba",
+    locality: "Manimajra",
+    city: "Chandigarh",
+    region: "Chandigarh",
+    postalCode: "160101",
+  },
+  {
+    id: "branch-sector-13",
+    label: "Branch · Sector 13",
+    street:
+      "Plot No. 30/6, Ground Floor, Bank Colony, Behind Angels School, Mani Majra Road, Adarsh Nagar",
+    locality: "Sector 13",
+    city: "Chandigarh",
+    region: "Chandigarh",
+    postalCode: "160101",
+  },
+  {
+    id: "branch-sector-34",
+    label: "Branch · Sector 34A",
+    street:
+      "Plot No. 166/280, Ground Floor, Shop No. 34D, SCO 114-115, Opp. Gulati's Furniture House",
+    locality: "Sector 34A",
+    city: "Chandigarh",
+    region: "Chandigarh",
+    postalCode: "160022",
+  },
+];
+
+export const officeAddress = (o: Office) =>
+  `${o.street}, ${o.locality}, ${o.city} ${o.postalCode}`;
+
+export const mapsLink = (o: Office) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    `${SITE.name}, ${officeAddress(o)}`,
+  )}`;
+
+export const whatsappLink = (text = "Hi Trans Cargo, I need a quote for shifting.") =>
+  `https://wa.me/${SITE.phone.whatsapp}?text=${encodeURIComponent(text)}`;
+
+/* ------------------------------------------------------------------ */
+/* Services — slugs match the live site so existing rankings carry over */
+/* ------------------------------------------------------------------ */
+
+export type Service = {
+  slug: string;
+  name: string;
+  title: string;
+  description: string;
+  image: string;
+  alt: string;
+};
+
+export const SERVICES: Service[] = [
+  {
+    slug: "/household-shifting-services",
+    name: "Household Shifting",
+    title: "Household shifting services",
+    description:
+      "Complete home shifting in Chandigarh with room-by-room packing, careful loading and on-time delivery, from a 1 BHK to a full villa.",
+    image: "/images/household-shifting.webp",
+    alt: "Two Trans Cargo movers carrying packed cartons during a household shifting job",
+  },
+  {
+    slug: "/office-shifting-services",
+    name: "Office Shifting",
+    title: "Office shifting services",
+    description:
+      "Office relocation with minimal downtime. Furniture, IT equipment and files are packed, labelled and moved so your team is back at work fast.",
+    image: "/images/office-shifting.webp",
+    alt: "Mover carrying a carton labelled office during an office relocation",
+  },
+  {
+    slug: "/packing-moving-services",
+    name: "Packing & Moving",
+    title: "Packing and moving",
+    description:
+      "Trained packers use bubble wrap, foam, corrugated sheets and heavy-duty cartons to protect fragile, heavy and high-value items.",
+    image: "/images/packing-moving.webp",
+    alt: "Packers wrapping furniture in bubble wrap before moving",
+  },
+  {
+    slug: "/car-transportation-services",
+    name: "Car Transportation",
+    title: "Car transportation services",
+    description:
+      "Door-to-door car shifting from Chandigarh in enclosed carriers. Your car is inspected, secured and delivered on time at a fair price.",
+    image: "/images/car-transport.webp",
+    alt: "Car carrier truck transporting cars on the highway",
+  },
+  {
+    slug: "/bike-transportation-services",
+    name: "Bike Transportation",
+    title: "Bike transportation",
+    description:
+      "Safe bike shifting for local and long-distance moves. Fully packed, securely loaded and delivered damage-free to your new address.",
+    image: "/images/bike-transport.webp",
+    alt: "Motorcycle ready for bike transportation",
+  },
+  {
+    slug: "/warehousing-services",
+    name: "Warehousing & Storage",
+    title: "Warehousing services",
+    description:
+      "Secure short and long-term storage in Chandigarh with 24/7 surveillance and climate control, for household goods or business stock.",
+    image: "/images/warehousing.webp",
+    alt: "Organised warehouse racks used for secure goods storage",
+  },
+];
+
+/* ------------------------------------------------------------------ */
+/* Locations — slugs match the live site                               */
+/* ------------------------------------------------------------------ */
+
+export type Place = { name: string; slug: string };
+
+export const LOCATION_GROUPS: { region: string; places: Place[] }[] = [
+  {
+    region: "Chandigarh tricity",
+    places: [
+      { name: "Mohali", slug: "/mohali" },
+      { name: "Panchkula", slug: "/panchkula" },
+      { name: "Zirakpur", slug: "/zirakpur" },
+      { name: "Kharar", slug: "/kharar-mohali" },
+      { name: "New Chandigarh", slug: "/new-chandigarh" },
+      { name: "Dhakoli", slug: "/dhakoli" },
+      { name: "Dera Bassi", slug: "/dera-bassi" },
+      { name: "Pinjore", slug: "/pinjore" },
+    ],
+  },
+  {
+    region: "Himachal Pradesh",
+    places: [
+      { name: "Shimla", slug: "/shimla" },
+      { name: "Solan", slug: "/solan" },
+      { name: "Baddi", slug: "/baddi" },
+      { name: "Nalagarh", slug: "/nalagarh" },
+      { name: "Dharampur", slug: "/dharampur" },
+      { name: "Mandi", slug: "/mandi" },
+      { name: "Kullu", slug: "/kullu" },
+      { name: "Manali", slug: "/manali" },
+      { name: "Hamirpur", slug: "/hamirpur" },
+      { name: "Palampur", slug: "/palampur" },
+      { name: "Dharamshala", slug: "/dharamshala" },
+      { name: "Kangra", slug: "/kangra" },
+    ],
+  },
+  {
+    region: "Punjab & Haryana",
+    places: [
+      { name: "Patiala", slug: "/patiala" },
+      { name: "Ambala Cantt", slug: "/ambala-cantt" },
+      { name: "Firozpur", slug: "/firozpur" },
+      { name: "Fazilka", slug: "/fazilka" },
+    ],
+  },
+];
+
+export const ALL_PLACES = LOCATION_GROUPS.flatMap((g) => g.places);
+
+/* ------------------------------------------------------------------ */
+/* Navigation                                                          */
+/* ------------------------------------------------------------------ */
+
+export const NAV = [
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about-us" },
+  { label: "Services", href: "#services", children: SERVICES.map((s) => ({ label: s.name, href: s.slug })) },
+  { label: "Locations", href: "/location" },
+  { label: "Blog", href: "/blog" },
+  { label: "Contact", href: "/contact" },
+] as const;
+
+export const COMPANY_LINKS = [
+  { label: "About Us", href: "/about-us" },
+  { label: "Why Choose Us", href: "/why-choose-us" },
+  { label: "Working Process", href: "/working-process" },
+  { label: "Locations", href: "/location" },
+  { label: "Branches", href: "/branches" },
+  { label: "Blog", href: "/blog" },
+  { label: "Request a Quote", href: "/request-quote" },
+  { label: "Contact Us", href: "/contact" },
+];
+
+/* ------------------------------------------------------------------ */
+/* Homepage content                                                    */
+/* ------------------------------------------------------------------ */
+
+export const STATS = [
+  { value: "2,500+", label: "Successful moves" },
+  { value: "2,450+", label: "Satisfied clients" },
+  { value: "100+", label: "Cities covered" },
+  { value: "50+", label: "Skilled team members" },
+];
+
+export const HIGHLIGHTS = [
+  "Household shifting",
+  "Office relocation",
+  "Car transportation",
+  "Bike transportation",
+  "Warehousing & storage",
+  "Transit insurance",
+  "Transparent pricing",
+  "GPS-enabled vehicles",
+  "24/7 support",
+];
+
+export const WHY_US = [
+  {
+    title: "Experienced moving experts",
+    text: "Skilled relocation specialists handle a fragile antique and a heavy appliance with the same precision and care, from arrival to the last box.",
+  },
+  {
+    title: "Reliable, on-time delivery",
+    text: "A structured, proven process removes delays and prevents damage, and we keep you informed at every stage of the move.",
+  },
+  {
+    title: "Complete end-to-end service",
+    text: "Packing, loading, transport, unloading and unpacking under one roof, for a local shift in Chandigarh or a move across India.",
+  },
+  {
+    title: "Customer-first support",
+    text: "Our team helps before, during and after your move, and stays reachable 24/7 on call and WhatsApp.",
+  },
+];
+
+export const PROCESS = [
+  {
+    title: "Get a free quote",
+    text: "Share your shifting details, locations and requirements. We reply quickly with a transparent, no-obligation quote.",
+  },
+  {
+    title: "Plan your move",
+    text: "We build a moving plan around your schedule and budget, with packing, labour, vehicle and timing arranged in advance.",
+  },
+  {
+    title: "Safe & secure moving",
+    text: "Trained packers use premium materials and proper equipment, and your goods travel in GPS-enabled vehicles.",
+  },
+  {
+    title: "Unpack & settle in",
+    text: "At your new place we unload, unpack and arrange your belongings so you settle in quickly and stress-free.",
+  },
+];
+
+/**
+ * Indicative local shifting charges. Derived from the published range
+ * (₹4,000 – ₹22,000 local, intercity from ₹8,000). Review before launch.
+ */
+export const PRICING = [
+  { size: "1 RK / 1 BHK", local: "₹4,000 – ₹8,000", note: "Few cartons, basic furniture" },
+  { size: "2 BHK", local: "₹7,000 – ₹12,000", note: "Most popular home size" },
+  { size: "3 BHK", local: "₹10,000 – ₹16,000", note: "Full household with appliances" },
+  { size: "4 BHK / Villa", local: "₹15,000 – ₹22,000", note: "Large homes, heavy furniture" },
+  { size: "Intercity / interstate", local: "From ₹8,000", note: "Depends on distance & volume" },
+];
+
+export const PRICE_FACTORS = [
+  "Distance between pickup and drop",
+  "Volume of goods and home size",
+  "Floor level and lift access",
+  "Packing material and fragile items",
+  "Add-ons: car/bike transport, storage, unpacking",
+];
+
+export const TESTIMONIALS = [
+  {
+    name: "Amit Verma",
+    text: "Thank you to Trans Cargo Packers and Movers Chandigarh for the good work. They packed everything carefully and handed it over on time without any hassle. Very professional team.",
+  },
+  {
+    name: "Sunita Kapoor",
+    text: "My long-distance move was handled very well. They managed every step efficiently, from packing to unpacking, and the team was polite, skilled and very helpful.",
+  },
+  {
+    name: "Vikram Singh",
+    text: "A big thumbs up to Trans Cargo Packers and Movers Chandigarh. Fast, attentive and very pocket friendly. A very positive experience overall.",
+  },
+  {
+    name: "Neha Gupta",
+    text: "Their car transportation service is truly remarkable. My car arrived in immaculate condition without a single scratch on the exterior.",
+  },
+];
+
+export const FAQS = [
+  {
+    q: "How much do packers and movers charge in Chandigarh?",
+    a: "Local shifting within the Chandigarh tricity typically costs ₹4,000 to ₹22,000, depending on home size (1 BHK to villa), volume of goods, floor and lift access, and packing needs. Intercity moves start from about ₹8,000. Trans Cargo shares an itemised quote with no hidden charges before any work starts.",
+  },
+  {
+    q: "Are my goods insured during shifting?",
+    a: "Yes. Trans Cargo offers transit insurance that covers damage or loss during transportation on local, intercity and interstate moves, so your belongings stay protected from pickup to delivery.",
+  },
+  {
+    q: "How early should I book packers and movers in Chandigarh?",
+    a: "Book 3 to 7 days ahead for a local move and about 2 weeks ahead for a long-distance or interstate relocation. Same-day shifting is also available subject to availability, so call early in the day to confirm.",
+  },
+  {
+    q: "Do you handle interstate and long-distance relocation?",
+    a: "Yes. We move households and offices from Chandigarh to 100+ cities across India with safe packing, secure loading, GPS-enabled vehicles and timely delivery, whatever the distance.",
+  },
+  {
+    q: "Can you transport my car and bike?",
+    a: "Yes. Cars and bikes are inspected, protectively packed and moved in enclosed carriers so they reach the destination in the same condition, for both local and long-distance moves.",
+  },
+  {
+    q: "Do you provide office shifting services in Chandigarh?",
+    a: "Yes. We relocate office furniture, IT equipment, documents and other assets with careful planning and labelling, keeping downtime to a minimum so your team can resume work quickly.",
+  },
+  {
+    q: "What packing materials do you use?",
+    a: "We use heavy-duty cartons, bubble wrap, foam sheets, corrugated rolls and strong tapes, matched to each item. Fragile items get extra layers and are packed by trained staff.",
+  },
+  {
+    q: "Is there a minimum load for hiring Trans Cargo?",
+    a: "No. We take moves of every size, from a few items or a single room to a full house or office, with plans tailored to your needs and budget.",
+  },
+  {
+    q: "Do you offer warehousing and storage in Chandigarh?",
+    a: "Yes. Our storage facility has 24/7 surveillance, climate control and security systems for safe short-term or long-term storage of household goods and business stock.",
+  },
+  {
+    q: "Which areas do you cover?",
+    a: "Every sector of Chandigarh plus Mohali, Panchkula, Zirakpur, Kharar, New Chandigarh, Dera Bassi and Pinjore, along with Himachal Pradesh (Shimla, Solan, Baddi, Manali, Dharamshala and more), Punjab, Haryana and 100+ cities across India.",
+  },
+  {
+    q: "Will you unpack and arrange items at my new home?",
+    a: "Yes. Our team unpacks, clears the packing waste and places furniture and belongings as you direct, so your new home or office is ready to use quickly.",
+  },
+  {
+    q: "Can I track my shipment during the move?",
+    a: "Yes. You can follow the status of your goods during the move, and our support team is available 24/7 for updates and questions.",
+  },
+];
