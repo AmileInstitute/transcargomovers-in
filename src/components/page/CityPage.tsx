@@ -1,8 +1,9 @@
 import type { CityContent } from "@/content/cities/types";
 import { postLinksFor } from "@/lib/blog";
-import type { City } from "@/lib/cities";
+import { branchForPage } from "@/lib/branches";
+import { cityBySlug, type City } from "@/lib/cities";
 import { neighbourLinks, serviceLinksForCity } from "@/lib/links";
-import { breadcrumbNode, faqNode, graph, serviceNode, webPageNode } from "@/lib/schema";
+import { branchNode, branchRef, breadcrumbNode, faqNode, graph, serviceNode, webPageNode } from "@/lib/schema";
 import MoneyPage from "./MoneyPage";
 
 /** A city page. Content comes from src/content/cities/*, layout from MoneyPage. */
@@ -13,8 +14,20 @@ export default function CityPage({ city, content }: { city: City; content: CityC
     { name: city.name, path },
   ];
 
-  // Not a LocalBusiness: we have no office in most of these towns, so the page is
-  // marked up as a service of the Chandigarh business that is provided in this place.
+  // Towns with a local branch get that branch (its Google Business Profile NAP) on
+  // the page and in the schema. Elsewhere there is no office, so the page is marked
+  // up as a service of the Chandigarh business that is provided in this place.
+  const branch = branchForPage(path);
+  const faqs = branch
+    ? [
+        {
+          q: `Do you have an office in ${city.name}?`,
+          a: `Yes. Our local office is ${branch.name}, ${branch.address}. Visit or call ${branch.phone.display} for a free survey and a written quote.`,
+        },
+        ...content.faqs,
+      ]
+    : content.faqs;
+
   const jsonLd = graph(
     webPageNode({ path, name: content.metaTitle, description: content.metaDescription }),
     breadcrumbNode(path, crumbs),
@@ -26,15 +39,23 @@ export default function CityPage({ city, content }: { city: City; content: CityC
       image: content.image.src,
       areas: [city.name],
       priceRange: content.priceRange,
+      ...(branch && { provider: branchRef(branch) }),
     }),
-    faqNode(path, content.faqs),
+    ...(branch
+      ? [
+          branchNode(branch, {
+            areas: branch.pages.map((p) => cityBySlug(p)?.name).filter((n): n is string => !!n),
+            priceRange: content.priceRange,
+          }),
+        ]
+      : []),
+    faqNode(path, faqs),
   );
 
   return (
     <MoneyPage
       jsonLd={jsonLd}
       crumbs={crumbs}
-      eyebrow={content.eyebrow}
       h1={content.h1}
       lead={content.lead}
       points={content.points}
@@ -42,7 +63,6 @@ export default function CityPage({ city, content }: { city: City; content: CityC
       sections={content.sections}
       areas={{
         nav: "Services",
-        eyebrow: `Services in ${city.name}`,
         title: `Every moving service we offer in ${city.name}`,
         intro: content.servicesIntro,
         hubLink: `More towns we serve around ${city.name}`,
@@ -53,7 +73,9 @@ export default function CityPage({ city, content }: { city: City; content: CityC
         ],
       }}
       faqTitle={content.faqTitle}
-      faqs={content.faqs}
+      faqs={faqs}
+      place={city.name}
+      branch={branch}
     />
   );
 }

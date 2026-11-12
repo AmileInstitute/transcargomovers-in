@@ -11,7 +11,6 @@ export type CityContent = {
   slug: string;
   metaTitle: string;
   metaDescription: string;
-  eyebrow: string;
   h1: string;
   /** Answer-first summary under the H1 (plain text, also used in schema). */
   lead: string;

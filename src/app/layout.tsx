@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter_Tight } from "next/font/google";
+import { Archivo } from "next/font/google";
 import Script from "next/script";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -7,10 +7,11 @@ import ContactDock from "@/components/layout/ContactDock";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
-// One variable font file for headings and body keeps the font payload small.
-const interTight = Inter_Tight({
-  variable: "--font-inter-tight",
+// One variable font (weight + width axes) for body copy and the wide display headings.
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
+  axes: ["wdth"],
   display: "swap",
 });
 
@@ -68,11 +69,11 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-IN" data-scroll-behavior="smooth" className={`${interTight.variable} antialiased`}>
-      <body className="flex min-h-dvh flex-col pb-[calc(4rem+env(safe-area-inset-bottom))] lg:pb-0">
+    <html lang="en-IN" data-scroll-behavior="smooth" className={`${archivo.variable} antialiased`}>
+      <body className="flex min-h-dvh flex-col pb-[calc(3.625rem+env(safe-area-inset-bottom))] sm:pb-[calc(4rem+env(safe-area-inset-bottom))] lg:pb-0">
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-[3px] focus:bg-navy-800 focus:px-4 focus:py-2 focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-full focus:bg-navy-800 focus:px-4 focus:py-2 focus:text-white"
         >
           Skip to content
         </a>

@@ -8,7 +8,6 @@ export const newChandigarh: CityContent = {
   metaTitle: "Packers and Movers in New Chandigarh (Mullanpur) | Trans Cargo",
   metaDescription:
     "Packers and movers in New Chandigarh (Mullanpur) for Omaxe, Eco City, DLF Hyde Park and Medicity. 1 BHK from ₹3,500, villa moves and storage. Free quote.",
-  eyebrow: "New Chandigarh (Mullanpur), Punjab",
   h1: "Packers and movers in New Chandigarh",
   lead: "Trans Cargo moves families into and around New Chandigarh (Mullanpur), including Omaxe, Eco City, DLF Hyde Park and Medicity. A 1 BHK move costs about ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, with storage available if your new home is not ready on time.",
   points: ["Omaxe, Eco City, Hyde Park, Medicity", "Move-ins to newly built homes", "About 15 km from our Chandigarh base"],
@@ -19,8 +18,7 @@ export const newChandigarh: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in New Chandigarh",
-      title: "A new township where most people are moving in for the first time",
+      title: "Moving to New Chandigarh: a new township of first-time residents",
       blocks: [
         {
           kind: "text",
@@ -54,9 +52,8 @@ export const newChandigarh: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of New Chandigarh we cover",
       intro: "All sectors and townships of New Chandigarh are covered.",
       blocks: [
@@ -92,7 +89,6 @@ export const newChandigarh: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in New Chandigarh",
       intro:
         "Typical prices for moves that start or end in New Chandigarh, including packing, loading, transport and unloading.",
@@ -114,7 +110,6 @@ export const newChandigarh: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting to New Chandigarh",
       blocks: [
         {
@@ -143,7 +138,6 @@ export const newChandigarh: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move to New Chandigarh",
       blocks: [
         {

@@ -9,10 +9,9 @@ export const dhakoli: CityContent = {
   metaTitle: "Packers and Movers in Dhakoli, Zirakpur | Trans Cargo",
   metaDescription:
     "Packers and movers in Dhakoli for society flats on Old Ambala Road and towards Peer Muchalla. Room shifting from ₹1,500, 1 BHK from ₹3,500. Free written quote.",
-  eyebrow: "Dhakoli, Zirakpur",
   h1: "Packers and movers in Dhakoli",
   lead: "Trans Cargo shifts flats and houses in Dhakoli, the stretch of Zirakpur along Old Ambala Road next to Panchkula. Room shifting starts at about ₹1,500, a 1 BHK flat costs ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, usually done in a day.",
-  points: ["Old Ambala Road societies", "Short runs to Panchkula and Chandigarh", "About 14 km from our Chandigarh base"],
+  points: ["Old Ambala Road societies", "Short runs to Panchkula and Chandigarh", "Local office in Dhakoli"],
   image: HERO.sofa,
   priceRange: { low: 1500, high: 24000 },
 
@@ -20,8 +19,7 @@ export const dhakoli: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in Dhakoli",
-      title: "Compact societies on the Zirakpur and Panchkula border",
+      title: "Moving in Dhakoli: compact societies on the Zirakpur–Panchkula border",
       blocks: [
         {
           kind: "text",
@@ -54,9 +52,8 @@ export const dhakoli: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of Dhakoli we cover",
       intro: "All of Dhakoli is covered, along with the societies that continue into Peer Muchalla.",
       blocks: [
@@ -101,7 +98,6 @@ export const dhakoli: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in Dhakoli",
       intro: "Typical prices for moves that start or end in Dhakoli, including packing, loading, transport and unloading.",
       blocks: [
@@ -126,7 +122,6 @@ export const dhakoli: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting in Dhakoli",
       blocks: [
         {
@@ -155,7 +150,6 @@ export const dhakoli: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move in Dhakoli",
       blocks: [
         {

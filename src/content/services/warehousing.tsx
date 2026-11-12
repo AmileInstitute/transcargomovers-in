@@ -6,7 +6,6 @@ export const warehousing: ServiceContent = {
   metaTitle: "Warehousing & Storage Services in Chandigarh | Trans Cargo",
   metaDescription:
     "Secure household and business storage in Chandigarh: 24/7 CCTV, climate-controlled space, pest control, plus pickup and delivery. Store for days or months.",
-  eyebrow: "Storage and warehousing",
   h1: "Warehousing and storage services in Chandigarh",
   lead: "Trans Cargo stores household goods, office furniture and business stock in a secure warehouse in Chandigarh, for a few days or many months. Your goods are packed, picked up, labelled and listed, kept under 24/7 CCTV surveillance, and delivered back when you ask for them.",
   points: ["24/7 CCTV surveillance", "Short and long-term storage", "Pickup and delivery"],
@@ -15,8 +14,7 @@ export const warehousing: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "What you get",
-      title: "A safe place for your goods between one address and the next",
+      title: "Safe storage for your goods between one address and the next",
       blocks: [
         {
           kind: "text",
@@ -67,7 +65,6 @@ export const warehousing: ServiceContent = {
     {
       id: "facility",
       nav: "Facility",
-      eyebrow: "Our storage facility",
       title: "How your goods are kept safe in storage",
       blocks: [
         {
@@ -97,7 +94,6 @@ export const warehousing: ServiceContent = {
     {
       id: "process",
       nav: "Process",
-      eyebrow: "How it works",
       title: "How storage with Trans Cargo works",
       blocks: [
         {
@@ -134,7 +130,6 @@ export const warehousing: ServiceContent = {
     {
       id: "what-to-store",
       nav: "What to store",
-      eyebrow: "Good to know",
       title: "What you can and cannot store",
       blocks: [
         {
@@ -166,7 +161,6 @@ export const warehousing: ServiceContent = {
     {
       id: "prepare",
       nav: "Preparation",
-      eyebrow: "Before pickup",
       title: "How to prepare your goods for storage",
       intro: "Goods come out of storage in the condition they went in, so a little care at the start pays off.",
       blocks: [
@@ -186,7 +180,6 @@ export const warehousing: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      eyebrow: "Pricing",
       title: "What decides storage charges",
       intro: "Storage is priced for your goods and your period, and confirmed in writing before pickup.",
       blocks: [

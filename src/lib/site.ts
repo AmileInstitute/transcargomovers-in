@@ -36,7 +36,6 @@ export const SITE = {
 } as const;
 
 export type Office = {
-  id: string;
   label: string;
   street: string;
   locality: string;
@@ -45,45 +44,29 @@ export type Office = {
   postalCode: string;
 };
 
-export const OFFICES: Office[] = [
-  {
-    id: "head-office",
-    label: "Head office · Manimajra",
-    street: "Shop No. 219/1, Pipli Wala Town, Near Fouji Dhaba",
-    locality: "Manimajra",
-    city: "Chandigarh",
-    region: "Chandigarh",
-    postalCode: "160101",
-  },
-  {
-    id: "branch-sector-13",
-    label: "Branch · Sector 13",
-    street:
-      "Plot No. 30/6, Ground Floor, Bank Colony, Behind Angels School, Mani Majra Road, Adarsh Nagar",
-    locality: "Sector 13",
-    city: "Chandigarh",
-    region: "Chandigarh",
-    postalCode: "160101",
-  },
-  {
-    id: "branch-sector-34",
-    label: "Branch · Sector 34A",
-    street:
-      "Plot No. 166/280, Ground Floor, Shop No. 34D, SCO 114-115, Opp. Gulati's Furniture House",
-    locality: "Sector 34A",
-    city: "Chandigarh",
-    region: "Chandigarh",
-    postalCode: "160022",
-  },
-];
+/**
+ * Main office: the business's main Google Business Profile. Its NAP is the one used
+ * sitewide (homepage, footer, schema). Town branches with their own profile live in
+ * branches.ts and appear only on their own location pages.
+ */
+export const HEAD_OFFICE: Office = {
+  label: "Head office · Manimajra",
+  street: "Shop No. 2212, MariWala Town, Near Fouji Dhaba",
+  locality: "Manimajra",
+  city: "Chandigarh",
+  region: "Chandigarh",
+  postalCode: "160101",
+};
 
-export const officeAddress = (o: Office) =>
-  `${o.street}, ${o.locality}, ${o.city} ${o.postalCode}`;
+export const officeAddress = (o: Office) => `${o.street}, ${o.locality}, ${o.city} - ${o.postalCode}`;
 
+/** Google Maps search for the office (swap for the profile's share link once available). */
 export const mapsLink = (o: Office) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    `${SITE.name}, ${officeAddress(o)}`,
-  )}`;
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${SITE.name}, ${officeAddress(o)}`)}`;
+
+/** Map embed centred on the office address. */
+export const mapEmbed = (o: Office) =>
+  `https://maps.google.com/maps?q=${encodeURIComponent(officeAddress(o))}&z=16&output=embed`;
 
 export const whatsappLink = (text = "Hi Trans Cargo, I need a quote for shifting.") =>
   `https://wa.me/${SITE.phone.whatsapp}?text=${encodeURIComponent(text)}`;
@@ -113,7 +96,7 @@ export const SERVICES: Service[] = [
     description:
       "Complete home shifting in Chandigarh with room-by-room packing, careful loading and on-time delivery, from a 1 BHK to a full villa.",
     image: "/images/household-shifting.webp",
-    alt: "Two Trans Cargo movers carrying packed cartons during a household shifting job",
+    alt: "Two Trans Cargo movers in navy uniforms carrying packed cartons through an apartment during household shifting",
     anchors: [
       "home shifting with room-by-room packing",
       "full house relocation service",
@@ -136,7 +119,7 @@ export const SERVICES: Service[] = [
     description:
       "Office relocation with minimal downtime. Furniture, IT equipment and files are packed, labelled and moved so your team is back at work fast.",
     image: "/images/office-shifting.webp",
-    alt: "Mover carrying a carton labelled office during an office relocation",
+    alt: "Trans Cargo movers carrying a bubble-wrapped office chair and a carton through an office during relocation",
     anchors: [
       "office relocation with minimal downtime",
       "commercial and corporate shifting",
@@ -159,7 +142,7 @@ export const SERVICES: Service[] = [
     description:
       "Trained packers use bubble wrap, foam, corrugated sheets and heavy-duty cartons to protect fragile, heavy and high-value items.",
     image: "/images/packing-moving.webp",
-    alt: "Packers wrapping furniture in bubble wrap before moving",
+    alt: "Trans Cargo packer wrapping a ceramic vase in bubble wrap before a move",
     anchors: [
       "professional packing for fragile items",
       "carton and bubble-wrap packing by trained packers",
@@ -182,7 +165,7 @@ export const SERVICES: Service[] = [
     description:
       "Door-to-door car shifting from Chandigarh in enclosed carriers. Your car is inspected, secured and delivered on time at a fair price.",
     image: "/images/car-transport.webp",
-    alt: "Car carrier truck transporting cars on the highway",
+    alt: "Car carrier truck transporting cars on a highway at sunset",
     anchors: [
       "door-to-door car shifting",
       "enclosed car carrier service",
@@ -205,7 +188,7 @@ export const SERVICES: Service[] = [
     description:
       "Safe bike shifting for local and long-distance moves. Fully packed, securely loaded and delivered damage-free to your new address.",
     image: "/images/bike-transport.webp",
-    alt: "Motorcycle ready for bike transportation",
+    alt: "Trans Cargo mover wrapping a motorcycle in bubble wrap and foam before bike transportation",
     anchors: [
       "bike shifting with protective packing",
       "two-wheeler transport to another city",
@@ -228,7 +211,7 @@ export const SERVICES: Service[] = [
     description:
       "Secure short and long-term storage in Chandigarh with 24/7 surveillance and climate control, for household goods or business stock.",
     image: "/images/warehousing.webp",
-    alt: "Organised warehouse racks used for secure goods storage",
+    alt: "Secure storage warehouse with racks of cartons, crates and wrapped furniture, checked by a Trans Cargo supervisor",
     anchors: [
       "household goods storage",
       "short-term storage between moves",

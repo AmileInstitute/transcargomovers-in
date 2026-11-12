@@ -8,7 +8,6 @@ export const householdShifting: ServiceContent = {
   metaTitle: "Household Shifting Services in Chandigarh | Trans Cargo",
   metaDescription:
     "Household shifting in Chandigarh from ₹4,000: room-by-room packing, insured transport and same-day local delivery. See charges by home size and get a free quote.",
-  eyebrow: "Home shifting",
   h1: "Household shifting services in Chandigarh",
   lead: "Trans Cargo packs, loads, moves and unpacks your whole home, from a 1 BHK flat to a villa. Local shifting within the Chandigarh tricity costs ₹4,000 to ₹22,000 and is normally finished in one day, with transit insurance and a written quote before any work starts.",
   points: ["Transit insurance", "Written quote, no hidden charges", "Same-day local moves"],
@@ -18,8 +17,7 @@ export const householdShifting: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "What you get",
-      title: "Your whole home moved door to door by one team",
+      title: "Door-to-door household shifting by one team",
       blocks: [
         {
           kind: "text",
@@ -56,7 +54,6 @@ export const householdShifting: ServiceContent = {
     {
       id: "process",
       nav: "Process",
-      eyebrow: "How it works",
       title: "How a household move works, step by step",
       intro: "A local move is usually packed, moved and set up within a single day. This is the order things happen in.",
       blocks: [
@@ -94,7 +91,6 @@ export const householdShifting: ServiceContent = {
     {
       id: "packing",
       nav: "Packing",
-      eyebrow: "Room by room",
       title: "How we pack each part of your home",
       intro: (
         <>
@@ -159,7 +155,6 @@ export const householdShifting: ServiceContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Household shifting charges in Chandigarh",
       intro:
         "Typical 2026 prices for a local move within Chandigarh, Mohali and Panchkula, including packing, loading, transport and unloading.",
@@ -195,7 +190,6 @@ export const householdShifting: ServiceContent = {
     {
       id: "move-types",
       nav: "Local & intercity",
-      eyebrow: "Any distance",
       title: "Local, intercity and interstate home shifting",
       blocks: [
         {
@@ -236,7 +230,6 @@ export const householdShifting: ServiceContent = {
     {
       id: "insurance",
       nav: "Insurance",
-      eyebrow: "Protection",
       title: "Transit insurance and damage claims",
       blocks: [
         {
@@ -267,7 +260,6 @@ export const householdShifting: ServiceContent = {
     {
       id: "checklist",
       nav: "Checklist",
-      eyebrow: "Before moving day",
       title: "How to get ready for moving day",
       intro: "A little preparation makes the day shorter and the bill smaller.",
       blocks: [

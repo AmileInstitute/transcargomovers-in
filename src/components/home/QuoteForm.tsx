@@ -17,7 +17,7 @@ declare global {
 function FieldError({ id, msg }: { id: string; msg?: string }) {
   if (!msg) return null;
   return (
-    <p id={id} className="mt-1.5 text-[0.78rem] text-[#ff9a73]">
+    <p id={id} className="mt-1.5 text-[0.78rem] text-[#c0362c]">
       {msg}
     </p>
   );
@@ -37,24 +37,24 @@ export default function QuoteForm() {
   if (state.status === "success") {
     const text = `Hi Trans Cargo, I just requested a quote.\nName: ${v.name ?? ""}\nFrom: ${v.from ?? ""}\nTo: ${v.to ?? ""}\nService: ${v.service ?? ""}`;
     return (
-      <div role="status" className="rounded-[4px] border border-white/10 bg-white/[0.04] p-6 sm:p-8">
-        <span className="grid size-12 place-items-center rounded-full bg-accent-bright text-white">
+      <div role="status" className="py-4 sm:py-6">
+        <span className="grid size-12 place-items-center rounded-full bg-navy-800 text-white">
           <CheckIcon className="size-6" strokeWidth={2.4} />
         </span>
-        <p className="mt-5 font-display text-2xl font-medium tracking-tight text-white">Request received</p>
-        <p className="mt-2 max-w-md text-[0.95rem] leading-relaxed text-white/75">{state.message}</p>
+        <p className="display mt-5 text-[1.8rem] text-ink">Request received.</p>
+        <p className="mt-2 max-w-md text-[0.95rem] leading-relaxed text-muted">{state.message}</p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <a
             href={whatsappLink(text)}
             target="_blank"
             rel="noopener"
-            className="inline-flex h-12 items-center justify-center gap-2 rounded-[3px] bg-whatsapp px-5 text-[0.9rem] font-semibold text-white"
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-whatsapp px-5 text-[0.9rem] font-semibold text-white"
           >
             <WhatsAppIcon className="size-4" /> Share details on WhatsApp
           </a>
           <a
             href={`tel:${SITE.phone.tel}`}
-            className="inline-flex h-12 items-center justify-center gap-2 rounded-[3px] border border-white/25 px-5 text-[0.9rem] font-semibold text-white"
+            className="inline-flex h-12 items-center justify-center gap-2 rounded-full px-5 text-[0.9rem] font-semibold text-ink ring-1 ring-inset ring-line"
           >
             <PhoneIcon className="size-4" /> {SITE.phone.display}
           </a>
@@ -64,14 +64,14 @@ export default function QuoteForm() {
   }
 
   const input =
-    "mt-2 block h-11 w-full border-0 border-b bg-transparent px-0 text-[0.95rem] text-white placeholder:text-white/35 focus:ring-0 focus:outline-none transition-colors";
+    "mt-1.5 block h-11 w-full rounded-xl border-0 bg-mist px-3.5 text-base text-ink ring-1 ring-inset placeholder:text-ink/35 focus:bg-white focus:outline-none focus:ring-2 transition sm:mt-2 sm:h-12 sm:px-4 sm:text-[0.95rem]";
 
   return (
-    <form action={formAction} noValidate className="space-y-7" aria-describedby="quote-form-note">
-      <div className="grid gap-7 sm:grid-cols-2">
+    <form action={formAction} noValidate className="space-y-4 sm:space-y-6" aria-describedby="quote-form-note">
+      <div className="grid grid-cols-2 gap-2.5 sm:gap-5">
         <div>
-          <label htmlFor="q-name" className="text-[0.8rem] font-medium text-white/85">
-            Your name <span className="text-accent-bright">*</span>
+          <label htmlFor="q-name" className="text-[0.78rem] font-medium text-ink/80 sm:text-[0.82rem]">
+            Your name <span className="text-accent">*</span>
           </label>
           <input
             id="q-name"
@@ -83,13 +83,13 @@ export default function QuoteForm() {
             defaultValue={v.name}
             aria-invalid={!!err("name")}
             aria-describedby={err("name") ? "q-name-err" : undefined}
-            className={`${input} ${err("name") ? "border-[#ff9a73]" : "border-white/20 focus:border-accent-bright"}`}
+            className={`${input} ${err("name") ? "ring-[#c0362c]" : "ring-transparent focus:ring-navy-800"}`}
           />
           <FieldError id="q-name-err" msg={err("name")} />
         </div>
         <div>
-          <label htmlFor="q-phone" className="text-[0.8rem] font-medium text-white/85">
-            Phone number <span className="text-accent-bright">*</span>
+          <label htmlFor="q-phone" className="text-[0.78rem] font-medium text-ink/80 sm:text-[0.82rem]">
+            Phone number <span className="text-accent">*</span>
           </label>
           <input
             id="q-phone"
@@ -102,13 +102,13 @@ export default function QuoteForm() {
             defaultValue={v.phone}
             aria-invalid={!!err("phone")}
             aria-describedby={err("phone") ? "q-phone-err" : undefined}
-            className={`${input} ${err("phone") ? "border-[#ff9a73]" : "border-white/20 focus:border-accent-bright"}`}
+            className={`${input} ${err("phone") ? "ring-[#c0362c]" : "ring-transparent focus:ring-navy-800"}`}
           />
           <FieldError id="q-phone-err" msg={err("phone")} />
         </div>
       </div>
 
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-3">
         {(
           [
             { f: "from", letter: "A", label: "Moving from", ph: "City, sector or PIN" },
@@ -117,15 +117,15 @@ export default function QuoteForm() {
         ).map(({ f, letter, label, ph }) => (
           <div
             key={f}
-            className={`rounded-[4px] bg-white/[0.06] px-4 pt-4 pb-2 ring-1 transition focus-within:ring-accent-bright ${
-              err(f) ? "ring-[#ff9a73]" : "ring-white/5"
+            className={`rounded-xl bg-mist px-3.5 pt-2.5 pb-0.5 ring-inset transition sm:rounded-2xl sm:px-4 sm:pt-3.5 sm:pb-1.5 focus-within:bg-white focus-within:ring-2 focus-within:ring-navy-800 ${
+              err(f) ? "ring-1 ring-[#c0362c]" : "ring-1 ring-transparent"
             }`}
           >
-            <label htmlFor={`q-${f}`} className="flex items-center gap-2 text-[0.8rem] font-medium text-white/85">
-              <span className="grid size-5 place-items-center rounded-full bg-accent-bright text-[0.65rem] font-bold text-white">
+            <label htmlFor={`q-${f}`} className="flex items-center gap-2 text-[0.78rem] font-medium text-ink/80 sm:text-[0.82rem]">
+              <span className="grid size-5 place-items-center rounded-full bg-navy-800 text-[0.65rem] font-bold text-white">
                 {letter}
               </span>
-              {label} <span className="text-accent-bright">*</span>
+              {label} <span className="text-accent">*</span>
             </label>
             <input
               id={`q-${f}`}
@@ -137,7 +137,7 @@ export default function QuoteForm() {
               defaultValue={v[f]}
               aria-invalid={!!err(f)}
               aria-describedby={err(f) ? `q-${f}-err` : undefined}
-              className="mt-1 block h-10 w-full border-0 bg-transparent px-0 text-[0.95rem] text-white placeholder:text-white/35 focus:ring-0 focus:outline-none"
+              className="mt-0.5 block h-10 w-full border-0 bg-transparent px-0 text-base text-ink placeholder:text-ink/35 focus:ring-0 focus:outline-none sm:text-[0.95rem]"
             />
             <FieldError id={`q-${f}-err`} msg={err(f)} />
           </div>
@@ -145,10 +145,10 @@ export default function QuoteForm() {
       </div>
 
       <fieldset>
-        <legend className="text-[0.8rem] font-medium text-white/85">
-          Service needed <span className="text-accent-bright">*</span>
+        <legend className="text-[0.78rem] font-medium text-ink/80 sm:text-[0.82rem]">
+          Service needed <span className="text-accent">*</span>
         </legend>
-        <div className="mt-3 flex flex-wrap gap-2">
+        <div className="mt-2 grid grid-cols-3 gap-1.5 sm:mt-3 sm:flex sm:flex-wrap sm:gap-2">
           {SERVICE_OPTIONS.map((opt) => (
             <label key={opt} className="cursor-pointer">
               <input
@@ -158,7 +158,7 @@ export default function QuoteForm() {
                 defaultChecked={(v.service ?? "Household") === opt}
                 className="peer sr-only"
               />
-              <span className="inline-flex h-9 items-center rounded-full border border-white/15 px-4 text-[0.82rem] text-white/80 transition-colors peer-checked:border-accent peer-checked:bg-accent peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent-bright hover:border-white/40">
+              <span className="flex h-10 items-center justify-center rounded-full bg-mist px-2 text-[0.8rem] font-medium sm:inline-flex sm:px-4 sm:text-[0.84rem] text-ink/80 ring-1 ring-inset ring-transparent transition-colors peer-checked:bg-navy-800 peer-checked:text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent-bright hover:ring-ink/20">
                 {opt}
               </span>
             </label>
@@ -175,14 +175,14 @@ export default function QuoteForm() {
         </label>
       </div>
 
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <p id="quote-form-note" className="text-[0.78rem] leading-relaxed text-white/55">
+      <div className="flex flex-col-reverse gap-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+        <p id="quote-form-note" className="text-center text-[0.74rem] leading-relaxed text-muted sm:text-left sm:text-[0.8rem]">
           Free, no-obligation estimate. We only call about your move.
         </p>
         <button
           type="submit"
           disabled={pending}
-          className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-[3px] bg-accent px-6 text-[0.9rem] font-semibold text-white transition-colors hover:bg-accent-600 disabled:cursor-wait disabled:opacity-70"
+          className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-navy-800 px-7 text-[0.9rem] font-semibold sm:h-[52px] sm:text-[0.92rem] text-white transition-colors hover:bg-navy-700 disabled:cursor-wait disabled:opacity-70"
         >
           {pending ? "Sending…" : "Request free quote"}
           {!pending && <ArrowRightIcon className="size-4" />}
@@ -190,7 +190,7 @@ export default function QuoteForm() {
       </div>
 
       {state.status === "error" && state.message && (
-        <p role="alert" className="text-[0.85rem] text-[#ff9a73]">
+        <p role="alert" className="text-[0.85rem] text-[#c0362c]">
           {state.message}
         </p>
       )}

@@ -7,7 +7,6 @@ export const officeShifting: ServiceContent = {
   metaTitle: "Office Shifting Services in Chandigarh | Trans Cargo",
   metaDescription:
     "Office shifting in Chandigarh with low downtime: workstations, IT equipment and files packed, labelled, moved and set up again. Book a site survey and get a quote.",
-  eyebrow: "Office relocation",
   h1: "Office shifting services in Chandigarh",
   lead: "Trans Cargo relocates offices, shops and showrooms in Chandigarh, Mohali and Panchkula. We survey your premises, pack and label every desk, computer and file, move it all in GPS-enabled vehicles and set the furniture up again, planned so your team loses as little working time as possible.",
   points: ["Site survey before the quote", "Anti-static packing for IT equipment", "Furniture dismantled and reassembled"],
@@ -16,8 +15,7 @@ export const officeShifting: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "What you get",
-      title: "An office move planned around your working hours",
+      title: "Office relocation planned around your working hours",
       blocks: [
         {
           kind: "text",
@@ -54,7 +52,6 @@ export const officeShifting: ServiceContent = {
     {
       id: "process",
       nav: "Process",
-      eyebrow: "How it works",
       title: "Our office relocation process in seven steps",
       intro: "The same sequence is followed for a ten-desk office and a full corporate floor. Only the scale changes.",
       blocks: [
@@ -96,7 +93,6 @@ export const officeShifting: ServiceContent = {
     {
       id: "what-we-move",
       nav: "What we move",
-      eyebrow: "Item by item",
       title: "What we move and how each item is handled",
       blocks: [
         {
@@ -149,8 +145,7 @@ export const officeShifting: ServiceContent = {
     {
       id: "downtime",
       nav: "Downtime",
-      eyebrow: "Business continuity",
-      title: "Four ways we keep your downtime low",
+      title: "Four ways we keep office downtime low",
       blocks: [
         {
           kind: "cards",
@@ -183,7 +178,6 @@ export const officeShifting: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      eyebrow: "Pricing",
       title: "What decides the cost of an office move",
       intro:
         "Office moves are quoted after a survey, because two offices with the same headcount can differ a lot in furniture, equipment and access.",
@@ -218,7 +212,6 @@ export const officeShifting: ServiceContent = {
     {
       id: "checklist",
       nav: "Checklist",
-      eyebrow: "For your admin team",
       title: "Office relocation checklist for your team",
       blocks: [
         {

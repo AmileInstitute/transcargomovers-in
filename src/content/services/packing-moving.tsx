@@ -7,7 +7,6 @@ export const packingMoving: ServiceContent = {
   metaTitle: "Packing and Moving Services in Chandigarh | Trans Cargo",
   metaDescription:
     "Professional packing and moving in Chandigarh: bubble wrap, foam and strong cartons for fragile items, furniture and appliances. Full service or packing only.",
-  eyebrow: "Packing and moving",
   h1: "Packing and moving services in Chandigarh",
   lead: "Trained Trans Cargo packers wrap, box and label everything in your home or office with bubble wrap, foam sheets, corrugated rolls and heavy-duty cartons, then move it and unpack it at the other end. You can book the full service or packing only.",
   points: ["Material matched to each item", "Every carton labelled", "Packing-only option"],
@@ -16,8 +15,7 @@ export const packingMoving: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "What you get",
-      title: "Good packing is what gets your goods there in one piece",
+      title: "Professional packing that gets your goods there in one piece",
       blocks: [
         {
           kind: "text",
@@ -54,7 +52,6 @@ export const packingMoving: ServiceContent = {
     {
       id: "materials",
       nav: "Materials",
-      eyebrow: "What we pack with",
       title: "Packing materials we use, and what each one is for",
       intro: "No single material protects everything. Each item gets the combination that suits its shape, weight and finish.",
       blocks: [
@@ -105,7 +102,6 @@ export const packingMoving: ServiceContent = {
     {
       id: "items",
       nav: "Fragile items",
-      eyebrow: "Item by item",
       title: "How we pack the items people worry about most",
       blocks: [
         {
@@ -159,7 +155,6 @@ export const packingMoving: ServiceContent = {
     {
       id: "options",
       nav: "Options",
-      eyebrow: "Service options",
       title: "Choose how much of the packing we do",
       blocks: [
         {
@@ -198,7 +193,6 @@ export const packingMoving: ServiceContent = {
     {
       id: "labelling",
       nav: "Labelling",
-      eyebrow: "Staying organised",
       title: "Labelling that makes unpacking easy",
       blocks: [
         {
@@ -227,7 +221,6 @@ export const packingMoving: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      eyebrow: "Pricing",
       title: "What packing and moving costs",
       intro: (
         <>
@@ -265,7 +258,6 @@ export const packingMoving: ServiceContent = {
     {
       id: "restricted",
       nav: "Not packed",
-      eyebrow: "Good to know",
       title: "What we do not pack",
       intro: "A few things should not travel in a goods vehicle, for safety or because they are better kept with you.",
       blocks: [

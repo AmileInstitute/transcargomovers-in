@@ -9,7 +9,6 @@ export const panchkula: CityContent = {
   metaTitle: "Packers and Movers in Panchkula | Trans Cargo Movers",
   metaDescription:
     "Packers and movers in Panchkula for all sectors, MDC and the trans-Ghaggar sectors. 1 BHK shifting from ₹3,500, kothi and society moves, office shifting. Free quote.",
-  eyebrow: "Panchkula, Haryana",
   h1: "Packers and movers in Panchkula",
   lead: "Trans Cargo moves homes and offices across Panchkula's sectors, Mansa Devi Complex and the sectors beyond the Ghaggar, and between Panchkula, Chandigarh and Mohali. A local 1 BHK move costs about ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, usually completed the same day.",
   points: ["All sectors, MDC and trans-Ghaggar", "Kothi floors and society flats", "About 12 km from our Chandigarh base"],
@@ -20,8 +19,7 @@ export const panchkula: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in Panchkula",
-      title: "A city of sectors, kothis and society flats",
+      title: "Moving in Panchkula: a city of sectors, kothis and society flats",
       blocks: [
         {
           kind: "text",
@@ -55,9 +53,8 @@ export const panchkula: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of Panchkula we cover",
       intro: "Every sector of Panchkula is covered, on both sides of the Ghaggar.",
       blocks: [
@@ -97,7 +94,6 @@ export const panchkula: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in Panchkula",
       intro: "Typical prices for moves that start or end in Panchkula, including packing, loading, transport and unloading.",
       blocks: [
@@ -122,7 +118,6 @@ export const panchkula: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting in Panchkula",
       blocks: [
         {
@@ -151,7 +146,6 @@ export const panchkula: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move in Panchkula",
       blocks: [
         {

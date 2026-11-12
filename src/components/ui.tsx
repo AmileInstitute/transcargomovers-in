@@ -3,87 +3,101 @@ import type { ComponentProps, ReactNode } from "react";
 
 const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(" ");
 
-/** Small label with an orange square, as used in the reference design. */
-export function Eyebrow({
-  children,
-  tone = "light",
-  className,
-  as: Tag = "p",
-}: {
-  children: ReactNode;
-  tone?: "light" | "dark";
-  className?: string;
-  as?: "p" | "span";
-}) {
-  return (
-    <Tag
-      className={cx(
-        "inline-flex items-center gap-2 text-[0.8rem] font-medium tracking-tight",
-        tone === "dark" ? "text-white/80" : "text-muted",
-        className,
-      )}
-    >
-      <span aria-hidden="true" className="size-1.5 shrink-0 rounded-[1px] bg-accent-bright" />
-      {children}
-    </Tag>
-  );
-}
-
-type Variant = "primary" | "light" | "outline" | "outline-light" | "whatsapp";
+type Variant = "primary" | "accent" | "light" | "outline" | "outline-light" | "whatsapp";
 
 const variants: Record<Variant, string> = {
-  primary: "bg-accent text-white hover:bg-accent-600 shadow-[0_8px_24px_-12px_rgba(218,61,6,0.7)]",
-  light: "bg-white text-navy-900 hover:bg-cream",
-  outline: "border border-navy-800/20 text-navy-900 hover:border-navy-800 hover:bg-navy-800 hover:text-white",
-  "outline-light": "border border-white/30 text-white hover:bg-white hover:text-navy-900",
+  primary: "bg-navy-800 text-white hover:bg-navy-700",
+  accent: "bg-accent text-white hover:bg-accent-600",
+  light: "bg-white text-ink hover:bg-mist",
+  outline: "bg-white text-ink ring-1 ring-inset ring-ink/15 hover:ring-ink/40",
+  "outline-light": "text-white ring-1 ring-inset ring-white/30 hover:bg-white hover:text-ink",
   whatsapp: "bg-whatsapp text-white hover:brightness-95",
 };
 
+// Phones get a slightly smaller button (still a 40px+ tap target); sm and up are unchanged.
+const sizes = {
+  md: "h-10 gap-1.5 px-4 text-[0.84rem] sm:h-11 sm:gap-2 sm:px-5 sm:text-[0.88rem]",
+  lg: "h-11 gap-1.5 px-3 text-[0.84rem] sm:h-[52px] sm:gap-2 sm:px-6 sm:text-[0.94rem]",
+} as const;
+
 const base =
-  "inline-flex h-12 items-center justify-center gap-2 rounded-[3px] px-5 text-[0.9rem] font-semibold tracking-tight transition-colors duration-200 whitespace-nowrap";
+  "inline-flex items-center justify-center rounded-full font-semibold tracking-tight transition-[background-color,color,box-shadow] duration-200 whitespace-nowrap";
 
 export function ButtonLink({
   variant = "primary",
+  size = "md",
   className,
   ...props
-}: ComponentProps<typeof Link> & { variant?: Variant }) {
-  return <Link className={cx(base, variants[variant], className)} {...props} />;
+}: ComponentProps<typeof Link> & { variant?: Variant; size?: keyof typeof sizes }) {
+  return <Link className={cx(base, sizes[size], variants[variant], className)} {...props} />;
 }
 
 /** For tel:, mailto: and external links (plain anchor, no prefetch). */
 export function ButtonAnchor({
   variant = "primary",
+  size = "md",
   className,
   ...props
-}: ComponentProps<"a"> & { variant?: Variant }) {
-  return <a className={cx(base, variants[variant], className)} {...props} />;
+}: ComponentProps<"a"> & { variant?: Variant; size?: keyof typeof sizes }) {
+  return <a className={cx(base, sizes[size], variants[variant], className)} {...props} />;
+}
+
+/** Text link with an arrow, used for "Learn more" style secondary actions. */
+export function TextLink({ className, children, ...props }: ComponentProps<typeof Link>) {
+  return (
+    <Link
+      className={cx(
+        "group inline-flex items-center gap-1.5 text-[0.86rem] font-semibold sm:text-[0.9rem] tracking-tight text-ink transition-colors hover:text-accent",
+        className,
+      )}
+      {...props}
+    >
+      {children}
+      <span aria-hidden="true" className="transition-transform duration-200 group-hover:translate-x-0.5">
+        &rarr;
+      </span>
+    </Link>
+  );
 }
 
 export function SectionHeading({
-  eyebrow,
   title,
+  lead,
   id,
   tone = "light",
+  align = "left",
   className,
 }: {
-  eyebrow: string;
   title: ReactNode;
+  lead?: ReactNode;
   id?: string;
   tone?: "light" | "dark";
+  align?: "left" | "center";
   className?: string;
 }) {
+  const center = align === "center";
   return (
-    <div className={className}>
-      <Eyebrow tone={tone}>{eyebrow}</Eyebrow>
+    <div className={cx(center && "mx-auto max-w-[840px] text-center", className)}>
       <h2
         id={id}
         className={cx(
-          "mt-4 text-[2rem] leading-[1.08] font-medium tracking-[-0.03em] sm:text-[2.5rem] lg:text-[2.85rem]",
+          "display text-[1.55rem] leading-[1.1] sm:text-[2.4rem] sm:leading-[1.06] lg:text-[2.75rem]",
           tone === "dark" ? "text-white" : "text-ink",
         )}
       >
         {title}
       </h2>
+      {lead && (
+        <p
+          className={cx(
+            "mt-2.5 text-[0.88rem] leading-relaxed sm:mt-4 sm:text-[1rem]",
+            center && "mx-auto max-w-[620px]",
+            tone === "dark" ? "text-white/70" : "text-muted",
+          )}
+        >
+          {lead}
+        </p>
+      )}
     </div>
   );
 }

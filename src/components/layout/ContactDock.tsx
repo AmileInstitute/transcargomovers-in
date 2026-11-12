@@ -10,31 +10,28 @@ import { PhoneIcon, WhatsAppIcon } from "@/components/icons";
 export default function ContactDock() {
   return (
     <>
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white pb-[env(safe-area-inset-bottom)] lg:hidden">
-        <div className="grid grid-cols-3">
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white px-2.5 pt-1.5 pb-[calc(0.375rem+env(safe-area-inset-bottom))] shadow-[0_-8px_24px_-16px_rgba(11,18,36,0.25)] sm:px-3 sm:pt-2 sm:pb-[calc(0.5rem+env(safe-area-inset-bottom))] lg:hidden">
+        <div className="grid grid-cols-3 gap-1.5 sm:gap-2">
           <a
             href={`tel:${SITE.phone.tel}`}
-            className="flex h-16 flex-col items-center justify-center gap-1 text-[0.75rem] font-semibold text-navy-800"
+            className="flex h-11 items-center justify-center gap-1.5 rounded-full bg-mist text-[0.8rem] font-semibold text-ink sm:h-12"
           >
-            <PhoneIcon className="size-5" />
-            Call now
+            <PhoneIcon className="size-4" />
+            Call
           </a>
           <a
             href={whatsappLink()}
             target="_blank"
             rel="noopener"
-            className="flex h-16 flex-col items-center justify-center gap-1 border-x border-line text-[0.75rem] font-semibold text-whatsapp"
+            className="flex h-11 items-center justify-center gap-1.5 rounded-full bg-whatsapp text-[0.8rem] font-semibold text-white sm:h-12"
           >
-            <WhatsAppIcon className="size-5" />
+            <WhatsAppIcon className="size-4" />
             WhatsApp
           </a>
           <Link
             href="/#quote"
-            className="flex h-16 flex-col items-center justify-center gap-1 bg-accent text-[0.75rem] font-semibold text-white"
+            className="flex h-11 items-center justify-center gap-1.5 rounded-full bg-navy-800 text-[0.8rem] font-semibold text-white sm:h-12"
           >
-            <span aria-hidden="true" className="text-lg leading-5">
-              ₹
-            </span>
             Free quote
           </Link>
         </div>

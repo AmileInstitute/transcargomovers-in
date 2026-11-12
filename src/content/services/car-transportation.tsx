@@ -6,7 +6,6 @@ export const carTransportation: ServiceContent = {
   metaTitle: "Car Transportation Services in Chandigarh | Trans Cargo",
   metaDescription:
     "Door-to-door car transport from Chandigarh in open or enclosed carriers. Condition check at pickup and delivery, transit insurance and regular updates. Free quote.",
-  eyebrow: "Car transport",
   h1: "Car transportation services in Chandigarh",
   lead: "Trans Cargo moves your car from Chandigarh to any major city in India on a car carrier, open or enclosed. The car is inspected and its condition recorded at pickup, strapped down for the journey, covered by transit insurance and checked again with you at delivery.",
   points: ["Open and enclosed carriers", "Condition recorded at pickup", "Door-to-door delivery"],
@@ -15,8 +14,7 @@ export const carTransportation: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "What you get",
-      title: "Your car is carried to the new city, not driven there",
+      title: "Car transport on a carrier, so your car is never driven there",
       blocks: [
         {
           kind: "text",
@@ -57,7 +55,6 @@ export const carTransportation: ServiceContent = {
     {
       id: "process",
       nav: "Process",
-      eyebrow: "How it works",
       title: "How we transport your car, in five steps",
       blocks: [
         {
@@ -90,7 +87,6 @@ export const carTransportation: ServiceContent = {
     {
       id: "carriers",
       nav: "Open vs enclosed",
-      eyebrow: "Carrier types",
       title: "Open or enclosed carrier: which one to choose",
       intro: "We offer both. The right one depends on the car and on how much protection you want for it.",
       blocks: [
@@ -123,7 +119,6 @@ export const carTransportation: ServiceContent = {
     {
       id: "prepare",
       nav: "Documents",
-      eyebrow: "Before pickup",
       title: "Documents and preparation before pickup",
       intro: "Ten minutes of preparation makes the inspection accurate and the handover quick.",
       blocks: [
@@ -155,7 +150,6 @@ export const carTransportation: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      eyebrow: "Pricing",
       title: "What decides car transport charges",
       intro: "The price is fixed in writing before pickup. These are the things it is built from.",
       blocks: [
@@ -186,7 +180,6 @@ export const carTransportation: ServiceContent = {
     {
       id: "insurance",
       nav: "Insurance",
-      eyebrow: "Protection",
       title: "Insurance and checking your car at delivery",
       blocks: [
         {
@@ -208,7 +201,6 @@ export const carTransportation: ServiceContent = {
     {
       id: "routes",
       nav: "Routes",
-      eyebrow: "Where we move cars",
       title: "Local, interstate and fleet car transport",
       blocks: [
         {

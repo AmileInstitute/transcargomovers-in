@@ -22,17 +22,17 @@ export default function PriceTable({
   const hasNotes = rows.some((r) => r.note);
 
   return (
-    <div className="overflow-hidden rounded-[4px] bg-white shadow-[0_30px_60px_-40px_rgba(2,10,31,0.35)]">
+    <div className="overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-line/70 sm:rounded-[var(--radius-card)]">
       <table className="w-full text-left">
-        <caption className="border-b border-line px-6 py-5 text-left text-[0.95rem] font-semibold tracking-tight text-ink sm:px-8">
+        <caption className="border-b border-line px-4 py-3.5 text-left text-[0.86rem] leading-snug font-semibold tracking-tight text-ink sm:px-8 sm:py-5 sm:text-[0.95rem] sm:leading-normal">
           {caption}
         </caption>
         <thead>
-          <tr className="text-[0.75rem] tracking-[0.08em] text-muted uppercase">
-            <th scope="col" className="px-6 py-4 font-medium sm:px-8">
+          <tr className="bg-mist/70 text-[0.72rem] text-muted sm:text-[0.76rem]">
+            <th scope="col" className="px-4 py-2.5 font-medium sm:px-8 sm:py-4">
               {labelHeading}
             </th>
-            <th scope="col" className="px-6 py-4 font-medium sm:px-8">
+            <th scope="col" className="px-4 py-2.5 font-medium sm:px-8 sm:py-4">
               {priceHeading}
             </th>
             {hasNotes && (
@@ -45,17 +45,17 @@ export default function PriceTable({
         <tbody className="divide-y divide-line">
           {rows.map((r) => (
             <tr key={r.label}>
-              <th scope="row" className="px-6 py-5 font-display text-[1.05rem] font-medium tracking-tight text-ink sm:px-8">
+              <th scope="row" className="px-4 py-3 text-[0.88rem] font-semibold tracking-[-0.015em] text-ink sm:px-8 sm:py-5 sm:text-[1rem]">
                 {r.label}
               </th>
-              <td className="px-6 py-5 text-[0.98rem] font-semibold whitespace-nowrap text-accent sm:px-8">{r.price}</td>
+              <td className="px-4 py-3 text-[0.88rem] font-semibold whitespace-nowrap text-navy-800 sm:px-8 sm:py-5 sm:text-[0.98rem]">{r.price}</td>
               {hasNotes && <td className="hidden px-8 py-5 text-[0.88rem] text-muted md:table-cell">{r.note}</td>}
             </tr>
           ))}
         </tbody>
       </table>
       {footnote && (
-        <p className="border-t border-line bg-cream/60 px-6 py-4 text-[0.8rem] leading-relaxed text-muted sm:px-8">
+        <p className="border-t border-line bg-mist/70 px-4 py-3 text-[0.72rem] leading-relaxed text-muted sm:px-8 sm:py-4 sm:text-[0.8rem]">
           {footnote}
         </p>
       )}

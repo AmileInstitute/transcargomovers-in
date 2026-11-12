@@ -1,88 +1,65 @@
-import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { SITE } from "@/lib/site";
-import { ArrowUpRightIcon, BadgeCheckIcon, CheckIcon } from "@/components/icons";
-import { Eyebrow } from "@/components/ui";
+import { CheckIcon } from "@/components/icons";
+import { TextLink } from "@/components/ui";
 
-const POINTS = ["24/7 customer assistance", "Professional moving process", "Skilled packing staff", "Damage-free handling"];
+const POINTS = ["24/7 customer assistance", "Skilled packing staff", "GPS-enabled vehicles", "Damage-free handling"];
+
+/** Inline highlighted link inside the big statement, like a tag dropped into the sentence. */
+function Chip({ href, children, tone = "navy" }: { href: string; children: ReactNode; tone?: "navy" | "accent" }) {
+  return (
+    <Link
+      href={href}
+      className={`mx-0.5 inline-block rounded-full px-2.5 py-0.5 sm:px-3.5 align-[0.08em] text-[0.82em] leading-[1.35] text-white transition-transform duration-200 hover:-translate-y-0.5 ${
+        tone === "navy" ? "bg-navy-800" : "bg-accent"
+      }`}
+    >
+      {children}
+    </Link>
+  );
+}
 
 export default function About() {
   return (
-    <section aria-labelledby="about-title" className="bg-white py-20 lg:py-28">
-      <div className="container-x relative lg:min-h-[600px]">
-        <div className="reveal relative z-10 mx-auto max-w-[640px] text-center lg:pt-16">
-          <h2 id="about-title" className="font-display">
-            <Eyebrow as="span" className="justify-center">
-              Welcome to Trans Cargo Packers &amp; Movers
-            </Eyebrow>
-            <span className="mt-5 block text-[4.2rem] leading-[0.9] font-semibold tracking-[-0.055em] text-ink sm:text-[6rem] lg:text-[7.5rem]">
-              About us
-            </span>
+    <section aria-labelledby="about-title" className="bg-white py-10 sm:py-20 lg:py-32">
+      <div className="container-x">
+        <div className="reveal mx-auto max-w-[920px] text-center">
+          <h2 id="about-title" className="display text-[1.55rem] leading-[1.1] text-ink sm:text-[2.4rem] sm:leading-[1.06] lg:text-[2.75rem]">
+            About Trans Cargo Packers and Movers Chandigarh.
           </h2>
 
-          <p className="mx-auto mt-8 max-w-[560px] text-[0.98rem] leading-[1.75] text-muted">
-            Since {SITE.foundingYear}, <strong className="font-semibold text-ink">Trans Cargo Packers and Movers Chandigarh</strong>{" "}
-            has built its name on one rule: do the job right, every single time. Our trained packers, premium packing
-            materials and GPS-enabled vehicles move homes, offices and vehicles across the Chandigarh tricity and 100+
-            cities in India, safely and on schedule. That is why families and businesses call us the movers and packers
-            in Chandigarh they trust.
+          <p className="mt-4 text-[1.18rem] leading-[1.42] font-medium tracking-[-0.025em] text-ink sm:mt-8 sm:text-[2rem] sm:leading-[1.35] lg:text-[2.35rem]">
+            Since {SITE.foundingYear} we have handled{" "}
+            <Chip href="/household-shifting-services">household shifting</Chip> for families,{" "}
+            <Chip href="/office-shifting-services">office relocation</Chip> for businesses and{" "}
+            <Chip href="/car-transportation-services" tone="accent">
+              car transport
+            </Chip>{" "}
+            <span className="text-ink/45">to 100+ cities, with trained packers and transit insurance on every move.</span>
           </p>
 
-          <ul className="mx-auto mt-8 grid max-w-[520px] grid-cols-2 gap-x-6 gap-y-3 text-left text-[0.88rem] text-ink">
+          <p className="mx-auto mt-4 max-w-[620px] text-[0.86rem] leading-[1.65] text-muted sm:mt-8 sm:text-[0.98rem] sm:leading-[1.75]">
+            <strong className="font-semibold text-ink">Trans Cargo Packers and Movers Chandigarh</strong> has built its
+            name on one rule: do the job right, every single time. Premium packing material, trained crews and
+            GPS-enabled vehicles are why families and businesses call us the movers and packers in Chandigarh they trust.
+          </p>
+
+          <ul className="mx-auto mt-5 grid max-w-[720px] grid-cols-2 gap-2 sm:mt-8 sm:flex sm:flex-wrap sm:justify-center">
             {POINTS.map((p) => (
-              <li key={p} className="flex items-center gap-2.5">
-                <span className="grid size-5 shrink-0 place-items-center rounded-full bg-accent-50 text-accent">
-                  <CheckIcon className="size-3" strokeWidth={2.6} />
-                </span>
+              <li
+                key={p}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-mist px-3 py-2.5 text-left text-[0.76rem] leading-tight font-medium text-ink sm:gap-2 sm:rounded-full sm:px-3.5 sm:py-2 sm:text-[0.84rem] sm:leading-normal"
+              >
+                <CheckIcon className="size-3.5 shrink-0 text-accent" strokeWidth={2.6} />
                 {p}
               </li>
             ))}
           </ul>
 
-          <Link
-            href="/about-us"
-            className="mt-9 inline-flex items-center gap-1.5 border-b border-ink pb-0.5 text-[0.9rem] font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
-          >
-            More about Trans Cargo <ArrowUpRightIcon className="size-4" />
-          </Link>
-        </div>
-
-        {/* Floating media & proof cards (grid on mobile, scattered on desktop like the reference) */}
-        <div className="mt-14 grid grid-cols-2 gap-3 sm:gap-4 lg:contents">
-          <figure className="relative aspect-[4/3] overflow-hidden rounded-[4px] lg:absolute lg:top-0 lg:left-[4%] lg:aspect-square lg:w-[170px] xl:left-[7%]">
-            <Image
-              src="/images/about-mover-boxes.webp"
-              alt="Smiling Trans Cargo packer with sealed moving cartons"
-              fill
-              sizes="(min-width: 1024px) 170px, 50vw"
-              className="object-cover"
-            />
-          </figure>
-
-          <div className="flex flex-col items-center justify-center rounded-[4px] bg-cream p-5 text-center lg:absolute lg:top-[16%] lg:right-[6%] lg:w-[170px] xl:right-[9%]">
-            <BadgeCheckIcon className="size-7 text-accent" />
-            <p className="mt-3 text-[0.82rem] leading-snug font-medium text-ink">
-              IBA-approved, verified &amp; trained packers
-            </p>
-          </div>
-
-          <div className="flex flex-col justify-center rounded-[4px] bg-cream p-5 lg:absolute lg:bottom-[12%] lg:left-[2%] lg:w-[180px] xl:left-[5%]">
-            <p className="flex items-start font-display text-[2.6rem] leading-none font-medium tracking-[-0.04em] text-ink">
-              7+
-              <span aria-hidden="true" className="mt-1 ml-1 size-2.5 rounded-full bg-accent-bright" />
-            </p>
-            <p className="mt-2 text-[0.82rem] font-medium text-muted">Years of moving experience</p>
-          </div>
-
-          <figure className="relative aspect-[4/3] overflow-hidden rounded-[4px] lg:absolute lg:right-[3%] lg:bottom-0 lg:aspect-[4/5] lg:w-[180px] xl:right-[6%]">
-            <Image
-              src="/images/about-fragile-box.webp"
-              alt="Mover carrying a carton labelled fragile with care"
-              fill
-              sizes="(min-width: 1024px) 180px, 50vw"
-              className="object-cover"
-            />
-          </figure>
+          <TextLink href="/about-us" className="mt-5 sm:mt-9">
+            More about Trans Cargo
+          </TextLink>
         </div>
       </div>
     </section>

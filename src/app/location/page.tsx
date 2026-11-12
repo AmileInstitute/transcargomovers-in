@@ -11,7 +11,7 @@ import { CITIES, REGIONS, citiesIn } from "@/lib/cities";
 import { serviceLink } from "@/lib/links";
 import { breadcrumbNode, faqNode, graph, itemListNode, webPageNode } from "@/lib/schema";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
-import { OFFICES, SERVICES } from "@/lib/site";
+import { HEAD_OFFICE, SERVICES, officeAddress } from "@/lib/site";
 
 const PATH = "/location";
 const TITLE = "Packers and Movers Service Areas | Trans Cargo Chandigarh";
@@ -49,7 +49,7 @@ const FAQS: FaqItem[] = [
   },
   {
     q: "Where are your offices?",
-    a: `We have ${OFFICES.length} offices in Chandigarh: ${OFFICES.map((o) => o.locality).join(", ")}. Our team is reachable on call and WhatsApp 24/7.`,
+    a: `Our head office is at ${officeAddress(HEAD_OFFICE)}. Some towns, such as Zirakpur and Kharar, also have a local office, shown on that town's page. Our team is reachable on call and WhatsApp 24/7.`,
   },
 ];
 
@@ -75,19 +75,19 @@ function CityCard({ href, name, distance, areas }: { href: string; name: string;
     <li className="reveal">
       <Link
         href={href}
-        className="group flex h-full flex-col rounded-[4px] border border-line bg-white p-6 transition-colors duration-200 hover:border-navy-800"
+        className="group flex h-full flex-col rounded-2xl bg-white p-3.5 shadow-card ring-1 ring-line/70 transition-shadow duration-300 hover:shadow-lift sm:rounded-[var(--radius-card)] sm:p-6"
       >
-        <span className="flex items-start justify-between gap-4">
-          <h3 className="text-[1.3rem] leading-tight font-medium tracking-[-0.02em] text-ink">{name}</h3>
+        <span className="flex items-start justify-between gap-2 sm:gap-4">
+          <h3 className="text-[0.98rem] leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-[1.2rem]">{name}</h3>
           <span
             aria-hidden="true"
-            className="grid size-8 shrink-0 place-items-center rounded-full bg-cream text-ink transition-colors duration-200 group-hover:bg-accent group-hover:text-white"
+            className="grid size-6 shrink-0 place-items-center rounded-full bg-mist text-ink transition-colors duration-200 group-hover:bg-navy-800 group-hover:text-white sm:size-8"
           >
-            <ArrowUpRightIcon className="size-4" />
+            <ArrowUpRightIcon className="size-3.5 sm:size-4" />
           </span>
         </span>
-        <span className="mt-2 text-[0.8rem] font-semibold tracking-tight text-accent-600">{distance}</span>
-        <span className="mt-3 text-[0.9rem] leading-relaxed text-muted">{areas}</span>
+        <span className="mt-2 w-fit rounded-xl bg-accent-50 px-2 py-0.5 text-[0.64rem] leading-snug font-semibold text-accent-600 sm:mt-3 sm:rounded-full sm:px-2.5 sm:py-1 sm:text-[0.74rem] sm:leading-normal">{distance}</span>
+        <span className="mt-2 text-[0.76rem] leading-snug text-muted sm:mt-3 sm:text-[0.9rem] sm:leading-relaxed">{areas}</span>
       </Link>
     </li>
   );
@@ -100,7 +100,6 @@ export default function LocationPage() {
 
       <PageHero
         crumbs={CRUMBS}
-        eyebrow="Areas we serve"
         title="Packers and movers service areas around Chandigarh"
         lead={
           <>
@@ -109,15 +108,15 @@ export default function LocationPage() {
           </>
         }
       >
-        <ul className="mt-10 flex flex-wrap gap-2">
+        <ul className="mt-4 flex flex-wrap justify-center gap-1.5 sm:mt-8 sm:gap-2">
           {REGIONS.map((r) => (
             <li key={r.id}>
               <a
                 href={`#${r.id}`}
-                className="inline-flex h-9 items-center gap-2 rounded-full border border-white/25 px-4 text-[0.85rem] text-white/85 transition-colors hover:bg-white hover:text-navy-900"
+                className="inline-flex h-10 items-center gap-2 rounded-full bg-mist px-3.5 text-[0.8rem] font-medium text-ink sm:h-9 sm:px-4 sm:text-[0.85rem] transition-colors hover:bg-navy-800 hover:text-white"
               >
                 {r.name}
-                <span className="text-white/50">{citiesIn(r.id).length}</span>
+                <span className="opacity-50">{citiesIn(r.id).length}</span>
               </a>
             </li>
           ))}
@@ -131,26 +130,25 @@ export default function LocationPage() {
             key={r.id}
             id={r.id}
             aria-labelledby={`${r.id}-title`}
-            className={cx("py-16 lg:py-24", i % 2 ? "bg-cream" : "bg-white")}
+            className={cx("py-9 sm:py-16 lg:py-24", i % 2 ? "bg-white" : "bg-mist")}
           >
             <div className="container-x">
-              <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
+              <div className="grid gap-3 sm:gap-6 lg:grid-cols-12 lg:items-end">
                 <SectionHeading
                   id={`${r.id}-title`}
-                  eyebrow={`${cities.length} areas`}
                   title={`Packers and movers in ${r.heading}`}
                   className="lg:col-span-7"
                 />
-                <p className="text-[0.98rem] leading-relaxed text-muted lg:col-span-5">{r.intro}</p>
+                <p className="text-[0.86rem] leading-relaxed text-muted sm:text-[0.98rem] lg:col-span-5">{r.intro}</p>
               </div>
 
-              <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
+              <ul className="mt-5 grid grid-cols-2 gap-2.5 sm:mt-10 sm:gap-4 lg:mt-14 lg:grid-cols-4">
                 {r.id === "tricity" && (
                   <CityCard
                     href="/"
                     name="Chandigarh"
                     distance="Our home base"
-                    areas="Every sector, Manimajra and the Industrial Area, from our three Chandigarh offices."
+                    areas="Every sector, Manimajra and the Industrial Area, from our head office in Manimajra."
                   />
                 )}
                 {cities.map((c) => (
@@ -168,21 +166,21 @@ export default function LocationPage() {
         );
       })}
 
-      <section aria-labelledby="beyond-title" className="bg-white py-16 lg:py-24">
-        <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
+      <section aria-labelledby="beyond-title" className="bg-white py-9 sm:py-16 lg:py-24">
+        <div className="container-x grid gap-6 sm:gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <SectionHeading id="beyond-title" eyebrow="Beyond this list" title="Moving somewhere else in India?" />
-            <p className="mt-5 text-[0.98rem] leading-relaxed text-muted">
+            <SectionHeading id="beyond-title" title="Packers and movers from Chandigarh to anywhere in India" />
+            <p className="mt-2.5 text-[0.86rem] leading-relaxed text-muted sm:mt-5 sm:text-[0.98rem]">
               These are the towns we move to most often, not the limit of where we go. We relocate households, offices,
               cars and bikes from Chandigarh to 100+ cities across India, including Delhi NCR, Mumbai, Bengaluru, Pune
               and Hyderabad.
             </p>
-            <p className="mt-4 text-[0.98rem] leading-relaxed text-muted">
+            <p className="mt-3 text-[0.86rem] leading-relaxed text-muted sm:mt-4 sm:text-[0.98rem]">
               Whatever the destination, the service is the same: trained packers, transit insurance, GPS-enabled
               vehicles and a written quote with no hidden charges.
             </p>
           </div>
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <RelatedLinks
               title="Services available in every area"
               intro="Each service can be booked on its own or combined into one move."
@@ -192,11 +190,10 @@ export default function LocationPage() {
         </div>
       </section>
 
-      <section id="faq" aria-labelledby="faq-title" className="bg-cream py-16 lg:py-24">
-        <div className="container-x grid gap-12 lg:grid-cols-12 lg:gap-16">
+      <section id="faq" aria-labelledby="faq-title" className="bg-mist py-9 sm:py-16 lg:py-24">
+        <div className="container-x grid gap-5 sm:gap-12 lg:grid-cols-12 lg:gap-16">
           <SectionHeading
             id="faq-title"
-            eyebrow="FAQs"
             title="Questions about our service areas"
             className="lg:col-span-5"
           />
@@ -207,9 +204,7 @@ export default function LocationPage() {
       </section>
 
       <QuoteSection />
-      <div className="bg-white pt-20 lg:pt-28">
-        <FinalCta />
-      </div>
+      <FinalCta />
     </>
   );
 }

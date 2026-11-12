@@ -9,10 +9,9 @@ export const zirakpur: CityContent = {
   metaTitle: "Packers and Movers in Zirakpur | Trans Cargo Movers",
   metaDescription:
     "Packers and movers in Zirakpur for VIP Road, Patiala Road, Baltana, Lohgarh and Peer Muchalla societies. Room shifting from ₹1,500, 1 BHK from ₹3,500. Free quote.",
-  eyebrow: "Zirakpur, Punjab",
   h1: "Packers and movers in Zirakpur",
   lead: "Trans Cargo shifts flats, houses and offices across Zirakpur, from the towers on VIP Road and Patiala Road to Baltana, Lohgarh and Peer Muchalla. Room shifting starts at about ₹1,500 and a 1 BHK flat costs ₹3,500 to ₹8,000, with society permissions and lift timings planned in advance.",
-  points: ["High-rise society moves", "Lift and gate permissions planned", "About 12 km from our Chandigarh base"],
+  points: ["High-rise society moves", "Lift and gate permissions planned", "Local office in Dhakoli, Zirakpur"],
   image: HERO.doorstep,
   priceRange: { low: 1500, high: 24000 },
 
@@ -20,8 +19,7 @@ export const zirakpur: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in Zirakpur",
-      title: "A town of apartment towers, where the lift sets the schedule",
+      title: "Moving in Zirakpur: apartment towers where the lift sets the schedule",
       blocks: [
         {
           kind: "text",
@@ -53,9 +51,8 @@ export const zirakpur: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of Zirakpur we cover",
       intro: "All of Zirakpur is covered, including societies that have only just been handed over.",
       blocks: [
@@ -100,7 +97,6 @@ export const zirakpur: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in Zirakpur",
       intro: "Typical prices for moves that start or end in Zirakpur, including packing, loading, transport and unloading.",
       blocks: [
@@ -122,7 +118,6 @@ export const zirakpur: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting in Zirakpur",
       blocks: [
         {
@@ -156,7 +151,6 @@ export const zirakpur: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move in Zirakpur",
       blocks: [
         {

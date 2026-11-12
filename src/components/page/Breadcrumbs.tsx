@@ -9,7 +9,7 @@ export type Crumb = { name: string; path: string };
  */
 export default function Breadcrumbs({
   crumbs,
-  tone = "dark",
+  tone = "light",
   className,
 }: {
   crumbs: Crumb[];
@@ -21,11 +21,11 @@ export default function Breadcrumbs({
 
   return (
     <nav aria-label="Breadcrumb" className={className}>
-      <ol className={cx("flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.82rem]", dark ? "text-white/60" : "text-muted")}>
+      <ol className={cx("flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[0.76rem] sm:gap-x-2 sm:text-[0.82rem]", dark ? "text-white/60" : "text-muted")}>
         {trail.map((c, i) => {
           const last = i === trail.length - 1;
           return (
-            <li key={c.path} className="flex items-center gap-2">
+            <li key={c.path} className="flex items-center gap-1.5 sm:gap-2">
               {i > 0 && (
                 <span aria-hidden="true" className={dark ? "text-white/30" : "text-ink/30"}>
                   /

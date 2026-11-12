@@ -1,6 +1,7 @@
 import Image from "next/image";
-import { TESTIMONIALS } from "@/lib/site";
-import { StarIcon } from "@/components/icons";
+import { SITE, TESTIMONIALS, whatsappLink } from "@/lib/site";
+import { PhoneIcon, StarIcon, WhatsAppIcon } from "@/components/icons";
+import { SectionHeading } from "@/components/ui";
 import QuoteForm from "./QuoteForm";
 
 const initials = (n: string) =>
@@ -10,58 +11,73 @@ const initials = (n: string) =>
     .join("")
     .slice(0, 2);
 
-const AVATAR_BG = ["bg-accent", "bg-navy-600", "bg-[#8a5a2b]", "bg-[#2f5d62]"];
+const AVATAR_BG = ["bg-navy-800", "bg-accent", "bg-navy-600", "bg-[#7a5a3a]"];
 
-export default function QuoteSection() {
+/** `place` names the town in the heading, so a city page asks for a quote in that city. */
+export default function QuoteSection({ place = "Chandigarh" }: { place?: string }) {
   return (
-    <section id="quote" aria-labelledby="quote-title" className="grid bg-navy-950 lg:grid-cols-2">
-      <div className="relative min-h-[300px] sm:min-h-[420px] lg:min-h-full">
-        <Image
-          src="/images/quote-mover-boxes.webp"
-          alt="Trans Cargo mover carrying stacked cartons from the loading bay to the truck"
-          fill
-          sizes="(min-width: 1024px) 50vw, 100vw"
-          className="object-cover object-[center_40%]"
+    <section id="quote" aria-labelledby="quote-title" className="bg-white py-10 sm:py-20 lg:py-28">
+      <div className="container-x">
+        <SectionHeading
+          id="quote-title"
+          align="center"
+          title={`Get a free shifting quote in ${place}.`}
+          lead="Tell us where you are moving. Our team calls you back with a detailed, transparent estimate, with no hidden charges."
         />
-        <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-navy-950/30" />
-      </div>
 
-      <div className="px-5 py-14 sm:px-10 lg:px-14 lg:py-20 xl:px-20">
-        <div className="max-w-[560px]">
-          <h2 id="quote-title" className="text-[1.9rem] leading-[1.1] font-medium tracking-[-0.03em] text-white sm:text-[2.3rem]">
-            Get your free shifting quote in minutes
-          </h2>
-          <p className="mt-3 text-[0.95rem] leading-relaxed text-white/65">
-            Tell us where you&rsquo;re moving. Our Chandigarh team calls you back with a detailed, transparent estimate
-            tailored to your move, with no hidden charges.
-          </p>
-
-          <div className="mt-10">
-            <QuoteForm />
-          </div>
-
-          <div className="mt-12 flex flex-col gap-6 border-t border-white/10 pt-10 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <p className="font-display text-[3.2rem] leading-none font-medium tracking-[-0.04em] text-white">2,500+</p>
-              <p className="mt-3 max-w-[260px] text-[0.88rem] leading-relaxed text-white/65">
-                Successful moves for families and businesses that chose a dependable, worry-free shift.
-              </p>
-            </div>
-            <div className="sm:text-right">
-              <div className="flex -space-x-2 sm:justify-end" aria-hidden="true">
-                {TESTIMONIALS.map((t, i) => (
+        <div className="mt-6 grid gap-3 sm:mt-12 sm:gap-4 lg:mt-14 lg:grid-cols-12 lg:gap-5">
+          <div className="relative min-h-[200px] overflow-hidden rounded-[1.25rem] bg-mist sm:min-h-[420px] sm:rounded-[1.75rem] lg:col-span-5 lg:min-h-0">
+            <Image
+              src="/images/doorstep.webp"
+              alt="Trans Cargo mover handing a sealed carton to a couple at the door of their new home"
+              fill
+              sizes="(min-width: 1024px) 460px, 100vw"
+              className="object-cover object-[center_30%]"
+            />
+            <div className="absolute right-2.5 bottom-2.5 left-2.5 flex items-center justify-between gap-4 rounded-xl bg-white/95 px-3.5 py-2.5 shadow-card backdrop-blur sm:right-auto sm:bottom-3 sm:left-3 sm:min-w-[300px] sm:rounded-2xl sm:p-4">
+              <div>
+                <p className="display text-[1.3rem] leading-none text-ink sm:text-[1.6rem]">2,500+</p>
+                <p className="mt-1 text-[0.72rem] text-muted sm:mt-1.5 sm:text-[0.78rem]">Happy, worry-free moves</p>
+              </div>
+              <div className="flex -space-x-2" aria-hidden="true">
+                {TESTIMONIALS.slice(0, 3).map((t, i) => (
                   <span
                     key={t.name}
-                    className={`grid size-10 place-items-center rounded-full border-2 border-navy-950 text-[0.75rem] font-semibold text-white ${AVATAR_BG[i % AVATAR_BG.length]}`}
+                    className={`grid size-8 place-items-center rounded-full border-2 border-white text-[0.66rem] font-semibold text-white sm:size-9 sm:text-[0.7rem] ${AVATAR_BG[i % AVATAR_BG.length]}`}
                   >
                     {initials(t.name)}
                   </span>
                 ))}
-                <span className="grid size-10 place-items-center rounded-full border-2 border-navy-950 bg-white text-accent">
-                  <StarIcon className="size-4" />
+                <span className="grid size-8 place-items-center rounded-full border-2 border-white bg-accent-50 text-accent sm:size-9">
+                  <StarIcon className="size-3.5" />
                 </span>
               </div>
-              <p className="mt-3 text-[0.8rem] text-white/60">Trusted by 2,450+ happy clients</p>
+            </div>
+          </div>
+
+          <div className="lg:col-span-7">
+            <div className="rounded-[1.25rem] bg-white p-4 shadow-lift ring-1 ring-line sm:rounded-[1.75rem] sm:p-8 lg:p-10">
+              <QuoteForm />
+            </div>
+
+            <div className="mt-3 flex flex-col gap-2.5 rounded-[1.25rem] bg-mist p-3 sm:mt-5 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:p-4 sm:px-6">
+              <p className="text-center text-[0.82rem] text-ink/75 sm:text-left sm:text-[0.88rem]">Prefer to talk? We answer 24/7.</p>
+              <div className="flex gap-2">
+                <a
+                  href={`tel:${SITE.phone.tel}`}
+                  className="inline-flex h-10 flex-1 items-center justify-center gap-2 rounded-full bg-white px-4 text-[0.84rem] font-semibold text-ink ring-1 ring-line transition-colors hover:ring-ink/30 sm:flex-none"
+                >
+                  <PhoneIcon className="size-4 text-accent" /> Call
+                </a>
+                <a
+                  href={whatsappLink()}
+                  target="_blank"
+                  rel="noopener"
+                  className="inline-flex h-10 flex-1 items-center justify-center gap-2 rounded-full bg-whatsapp px-4 text-[0.84rem] font-semibold text-white sm:flex-none"
+                >
+                  <WhatsAppIcon className="size-4" /> WhatsApp
+                </a>
+              </div>
             </div>
           </div>
         </div>

@@ -1,80 +1,64 @@
 import Image from "next/image";
 import { SITE } from "@/lib/site";
 import { ArrowRightIcon, PhoneIcon, ShieldCheckIcon } from "@/components/icons";
-import { ButtonAnchor, ButtonLink, Eyebrow } from "@/components/ui";
+import { ButtonAnchor, ButtonLink } from "@/components/ui";
 
-const TAGS = ["Insured", "On-time", "Damage-free"];
-
+/**
+ * Centered, product-style hero: short headline, one line of support copy, two
+ * actions, then a wide photo whose pale sky fades into the white page.
+ */
 export default function Hero() {
   return (
-    <section aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-navy-950 text-white">
-      <Image
-        src="/images/hero.webp"
-        alt="Trans Cargo mover handing a packed carton to a customer at her doorstep in Chandigarh"
-        fill
-        preload
-        fetchPriority="high"
-        sizes="100vw"
-        className="-z-20 object-cover object-[72%_center] lg:object-[center_30%]"
-      />
-      {/* Readability overlays: navy fade from the left, plus a bottom fade */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(2,10,31,0.92)_0%,rgba(2,10,31,0.72)_42%,rgba(2,10,31,0.15)_78%,rgba(2,10,31,0.05)_100%)] max-lg:bg-[linear-gradient(180deg,rgba(2,10,31,0.35)_0%,rgba(2,10,31,0.75)_45%,rgba(2,10,31,0.95)_100%)]"
-      />
-      <div aria-hidden="true" className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-t from-navy-950/70 to-transparent" />
+    <section aria-labelledby="hero-title" className="relative overflow-hidden bg-white">
+      <div className="container-x relative z-10 pt-7 text-center sm:pt-20 lg:pt-24">
+        <h1
+          id="hero-title"
+          className="display mx-auto max-w-[900px] text-[1.95rem] leading-[1.02] text-ink sm:text-[3.6rem] sm:leading-[0.98] lg:text-[4.6rem]"
+        >
+          Trusted packers and movers in Chandigarh.
+        </h1>
 
-      <div className="container-x flex min-h-[640px] flex-col justify-end pt-40 pb-12 sm:min-h-[680px] lg:min-h-[min(86vh,760px)] lg:justify-center lg:pt-16 lg:pb-16">
-        <div className="max-w-[720px]">
-          <Eyebrow tone="dark">Chandigarh&rsquo;s trusted movers since {SITE.foundingYear}</Eyebrow>
+        <p className="mx-auto mt-3 max-w-[540px] text-[0.9rem] leading-relaxed text-ink/70 sm:mt-6 sm:text-[1.08rem]">
+          Since {SITE.foundingYear}, insured home shifting, office relocation, car &amp; bike transport and storage,
+          handled end-to-end by trained packers. Free quote, no hidden charges.
+        </p>
 
-          <h1
-            id="hero-title"
-            className="mt-5 text-[2.5rem] leading-[1.03] font-medium tracking-[-0.035em] sm:text-[3.3rem] lg:text-[3.9rem]"
-          >
-            Trusted packers and movers in Chandigarh for local &amp; interstate moves
-          </h1>
-
-          <p className="mt-6 max-w-[520px] text-[1.02rem] leading-relaxed text-white/80">
-            Insured home shifting, office relocation, car &amp; bike transport and storage, handled end-to-end by
-            trained packers. Free quote, no hidden charges.
-          </p>
-
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="#quote" className="h-[52px] px-6">
-              Get free quote <ArrowRightIcon className="size-4" />
-            </ButtonLink>
-            <ButtonAnchor href={`tel:${SITE.phone.tel}`} variant="outline-light" className="h-[52px] px-6">
-              <PhoneIcon className="size-4" /> Call {SITE.phone.display}
-            </ButtonAnchor>
-          </div>
-
-          <ul className="mt-9 flex flex-wrap gap-x-6 gap-y-2 text-[0.85rem] text-white/75">
-            <li>
-              <strong className="font-semibold text-white">2,500+</strong> successful moves
-            </li>
-            <li>
-              <strong className="font-semibold text-white">7+ years</strong> experience
-            </li>
-            <li className="flex items-center gap-1.5">
-              <ShieldCheckIcon className="size-4 text-accent-bright" /> Transit insurance
-            </li>
-          </ul>
+        <div className="mt-5 grid grid-cols-2 gap-2 sm:mt-8 sm:flex sm:flex-row sm:items-center sm:justify-center sm:gap-3">
+          <ButtonLink href="#quote" size="lg" className="w-full sm:w-auto">
+            Get free quote <ArrowRightIcon className="size-4" />
+          </ButtonLink>
+          <ButtonAnchor href={`tel:${SITE.phone.tel}`} variant="outline" size="lg" className="w-full sm:w-auto">
+            <PhoneIcon className="size-4 text-accent" /> {SITE.phone.display}
+          </ButtonAnchor>
         </div>
 
-        <div className="mt-12 hidden max-w-[300px] self-end lg:absolute lg:right-[max(2rem,calc((100vw-1240px)/2+2rem))] lg:bottom-14 lg:mt-0 lg:block">
-          <p className="text-[0.88rem] leading-relaxed text-white/85">
-            Serving every sector of Chandigarh, Mohali, Panchkula &amp; Zirakpur, and 100+ cities across India.
-          </p>
-          <ul className="mt-4 flex gap-5 text-[0.8rem] font-medium">
-            {TAGS.map((t) => (
-              <li key={t} className="flex items-center gap-2">
-                <span aria-hidden="true" className="size-2 rounded-[1px] bg-accent-bright" />
-                {t}
-              </li>
-            ))}
-          </ul>
-        </div>
+        <ul className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[0.78rem] text-muted sm:mt-7 sm:gap-x-6 sm:gap-y-2 sm:text-[0.84rem]">
+          <li>
+            <strong className="font-semibold text-ink">2,500+</strong> moves done
+          </li>
+          <li aria-hidden="true" className="hidden size-1 rounded-full bg-ink/20 sm:block" />
+          <li>
+            <strong className="font-semibold text-ink">100+</strong> cities covered
+          </li>
+          <li aria-hidden="true" className="hidden size-1 rounded-full bg-ink/20 sm:block" />
+          <li className="flex items-center gap-1.5">
+            <ShieldCheckIcon className="size-4 text-accent" /> Transit insurance
+          </li>
+        </ul>
+      </div>
+
+      <div className="relative -mt-2 aspect-[3/2] w-full sm:-mt-8 sm:aspect-[16/8] lg:-mt-12 lg:aspect-auto lg:h-[clamp(520px,44vw,760px)]">
+        <Image
+          src="/images/hero.webp"
+          alt="Trans Cargo moving truck with a navy cab and white container on a highway near the Shivalik hills"
+          fill
+          preload
+          fetchPriority="high"
+          sizes="100vw"
+          className="object-cover object-[60%_70%]"
+        />
+        {/* Melt the pale sky into the page so the photo has no hard top edge. */}
+        <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white via-white/70 to-transparent" />
       </div>
     </section>
   );

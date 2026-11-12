@@ -6,61 +6,45 @@ import { SectionHeading } from "@/components/ui";
 
 export default function Services() {
   return (
-    <section id="services" aria-labelledby="services-title" className="bg-cream py-20 lg:py-28">
+    <section id="services" aria-labelledby="services-title" className="bg-mist py-10 sm:py-20 lg:py-28">
       <div className="container-x">
-        <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
-          <SectionHeading
-            id="services-title"
-            eyebrow="Reliable service options"
-            title="Packing and moving services in Chandigarh for homes and businesses"
-            className="lg:col-span-7"
-          />
-          <div className="lg:col-span-4 lg:col-start-9">
-            <p className="text-[0.95rem] leading-relaxed text-muted">
-              One trusted team for every part of your move, from a single room to a full office, inside the tricity or
-              across India.
-            </p>
-            <Link
-              href="/#quote"
-              className="mt-4 inline-flex items-center gap-1.5 border-b border-ink pb-0.5 text-[0.9rem] font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
-            >
-              Get a price for your move <ArrowUpRightIcon className="size-4" />
-            </Link>
-          </div>
-        </div>
+        <SectionHeading
+          id="services-title"
+          align="center"
+          title="Packing and moving services in Chandigarh."
+          lead="One trusted team for every part of your move, from a single room to a full office, inside the tricity or across India."
+        />
 
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3 lg:gap-5">
+        <ul className="mt-6 grid gap-4 max-sm:snap-row max-sm:[--snap-w:78%] sm:mt-12 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3 lg:gap-5">
           {SERVICES.map((s, i) => (
             <li key={s.slug} className="reveal">
               <Link
                 href={s.slug}
-                className="group relative flex aspect-[4/5] flex-col justify-end overflow-hidden rounded-[4px] bg-navy-900 p-6 text-white sm:aspect-[4/4.6] lg:p-7"
+                className="group flex h-full flex-col rounded-2xl bg-white p-1.5 shadow-card sm:rounded-[var(--radius-card)] sm:p-2 transition-shadow duration-300 hover:shadow-lift"
               >
-                <Image
-                  src={s.image}
-                  alt={s.alt}
-                  fill
-                  sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-700 ease-out-soft group-hover:scale-[1.05]"
-                />
-                <div
-                  aria-hidden="true"
-                  className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,10,31,0)_25%,rgba(2,10,31,0.55)_55%,rgba(2,10,31,0.94)_100%)]"
-                />
-                <span className="absolute top-5 left-6 font-display text-[0.8rem] font-medium text-white/80 lg:left-7">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span
-                  aria-hidden="true"
-                  className="absolute top-4 right-4 grid size-10 place-items-center rounded-full bg-white/15 backdrop-blur transition-colors duration-300 group-hover:bg-accent-bright"
-                >
-                  <ArrowUpRightIcon className="size-4" />
-                </span>
-                <div className="relative">
-                  <h3 className="text-[1.45rem] leading-tight font-medium tracking-[-0.02em]">
+                <div className="relative aspect-[16/11] overflow-hidden rounded-[0.8rem] bg-mist sm:aspect-[4/3] sm:rounded-[0.9rem]">
+                  <Image
+                    src={s.image}
+                    alt={s.alt}
+                    fill
+                    sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 80vw"
+                    className="object-cover transition-transform duration-700 ease-out-soft group-hover:scale-[1.04]"
+                  />
+                  <span className="absolute top-2 left-2 rounded-full bg-white/90 px-2 py-0.5 text-[0.68rem] font-medium text-ink sm:top-3 sm:left-3 sm:px-2.5 sm:py-1 sm:text-[0.72rem]">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                </div>
+                <div className="flex flex-1 flex-col px-2.5 pt-3 pb-2.5 sm:px-4 sm:pt-5 sm:pb-4">
+                  <h3 className="flex items-start justify-between gap-3 text-[1rem] leading-snug font-semibold tracking-[-0.02em] text-ink sm:text-[1.18rem]">
                     {s.title.charAt(0).toUpperCase() + s.title.slice(1)}
+                    <span
+                      aria-hidden="true"
+                      className="grid size-7 shrink-0 place-items-center rounded-full bg-mist text-ink transition-colors duration-300 group-hover:bg-navy-800 group-hover:text-white sm:size-8"
+                    >
+                      <ArrowUpRightIcon className="size-4" />
+                    </span>
                   </h3>
-                  <p className="mt-2.5 text-[0.88rem] leading-relaxed text-white/75">{s.description}</p>
+                  <p className="mt-1.5 text-[0.8rem] leading-relaxed text-muted sm:mt-2 sm:text-[0.9rem]">{s.description}</p>
                 </div>
               </Link>
             </li>

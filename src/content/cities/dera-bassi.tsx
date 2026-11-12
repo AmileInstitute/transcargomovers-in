@@ -9,7 +9,6 @@ export const deraBassi: CityContent = {
   metaTitle: "Packers and Movers in Dera Bassi | Trans Cargo Movers",
   metaDescription:
     "Packers and movers in Dera Bassi for homes on Barwala Road and the highway, and for factories and offices. Room shifting from ₹1,500, 1 BHK from ₹3,500. Free quote.",
-  eyebrow: "Dera Bassi, Mohali district",
   h1: "Packers and movers in Dera Bassi",
   lead: "Trans Cargo moves households, offices and commercial goods in Dera Bassi, on the Chandigarh–Ambala highway. Room shifting starts at about ₹1,500, a 1 BHK flat costs ₹3,500 to ₹8,000 and office shifting ₹12,000 to ₹42,000, each with a written, itemised quote.",
   points: ["Homes, offices and industrial units", "Barwala Road, Mubarakpur and the highway", "About 22 km from our Chandigarh base"],
@@ -20,8 +19,7 @@ export const deraBassi: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in Dera Bassi",
-      title: "A highway town of housing societies and factories",
+      title: "Moving in Dera Bassi: a highway town of societies and factories",
       blocks: [
         {
           kind: "text",
@@ -55,9 +53,8 @@ export const deraBassi: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of Dera Bassi we cover",
       intro: "The whole of Dera Bassi and the industrial belt around it are covered.",
       blocks: [
@@ -93,7 +90,6 @@ export const deraBassi: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in Dera Bassi",
       intro:
         "Typical prices for moves that start or end in Dera Bassi, including packing, loading, transport and unloading.",
@@ -115,7 +111,6 @@ export const deraBassi: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting in Dera Bassi",
       blocks: [
         {
@@ -152,7 +147,6 @@ export const deraBassi: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move in Dera Bassi",
       blocks: [
         {

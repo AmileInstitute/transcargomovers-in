@@ -27,7 +27,6 @@ export type Section = {
   id: string;
   /** Short label for the "On this page" strip. */
   nav: string;
-  eyebrow: string;
   title: string;
   intro?: ReactNode;
   blocks: Block[];

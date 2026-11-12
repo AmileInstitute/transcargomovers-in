@@ -8,7 +8,6 @@ export const pinjore: CityContent = {
   metaTitle: "Packers and Movers in Pinjore & Kalka | Trans Cargo",
   metaDescription:
     "Packers and movers in Pinjore and Kalka for homes near the gardens, HMT, Amravati Enclave and DLF Valley. 1 BHK from ₹3,500, hill-route moves. Free quote.",
-  eyebrow: "Pinjore, Panchkula district",
   h1: "Packers and movers in Pinjore",
   lead: "Trans Cargo moves homes and offices in Pinjore and Kalka, the last towns of the plains on the Chandigarh–Shimla road. A 1 BHK move costs about ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, and moves onward into Himachal are packed and loaded for hill roads.",
   points: ["Pinjore, Kalka and nearby townships", "Starting point for hill moves", "About 22 km from our Chandigarh base"],
@@ -19,8 +18,7 @@ export const pinjore: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in Pinjore",
-      title: "Where the plains end and the hill road begins",
+      title: "Moving in Pinjore: where the plains end and the hill road begins",
       blocks: [
         {
           kind: "text",
@@ -54,9 +52,8 @@ export const pinjore: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of Pinjore and Kalka we cover",
       intro: "The whole Pinjore–Kalka belt is covered, up to the Himachal border.",
       blocks: [
@@ -92,7 +89,6 @@ export const pinjore: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in Pinjore",
       intro: "Typical prices for moves that start or end in Pinjore or Kalka, including packing, loading, transport and unloading.",
       blocks: [
@@ -114,7 +110,6 @@ export const pinjore: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting in Pinjore and Kalka",
       blocks: [
         {
@@ -149,7 +144,6 @@ export const pinjore: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move in Pinjore",
       blocks: [
         {

@@ -5,67 +5,56 @@ import { SectionHeading } from "@/components/ui";
 
 export default function WhyChooseUs() {
   return (
-    <section aria-labelledby="why-title" className="bg-white py-20 lg:py-28">
+    <section aria-labelledby="why-title" className="bg-mist py-10 sm:py-20 lg:py-28">
       <div className="container-x">
-        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="relative lg:col-span-5">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[4px] lg:sticky lg:top-28">
-              <Image
-                src="/images/movers-sofa.webp"
-                alt="Two Trans Cargo movers carrying a sofa to the moving truck"
-                fill
-                sizes="(min-width: 1024px) 480px, 100vw"
-                className="object-cover object-[35%_center]"
-              />
-              <div className="absolute right-4 bottom-4 left-4 flex items-center gap-4 rounded-[4px] bg-white/95 p-4 shadow-lg sm:right-auto sm:max-w-[300px]">
-                <span className="grid size-11 shrink-0 place-items-center rounded-full bg-accent-50 text-accent">
-                  <ShieldCheckIcon className="size-6" />
-                </span>
-                <p className="text-[0.85rem] leading-snug text-ink">
-                  <strong className="block font-semibold">Insured &amp; damage-free</strong>
-                  Transit insurance on every local and interstate move.
-                </p>
-              </div>
+        <SectionHeading
+          id="why-title"
+          align="center"
+          title="Why choose Trans Cargo as your packers and movers in Chandigarh."
+          lead="Skilled relocation specialists, premium packing material and a process built to prevent delays and damage."
+        />
+
+        <div className="mt-6 grid gap-2.5 sm:mt-12 sm:gap-4 lg:mt-16 lg:grid-cols-2 lg:gap-5">
+          <div className="relative min-h-[220px] overflow-hidden rounded-2xl bg-white sm:min-h-[420px] sm:rounded-[var(--radius-card)]">
+            <Image
+              src="/images/team.webp"
+              alt="The Trans Cargo moving crew in navy uniforms standing in front of their moving truck in Chandigarh"
+              fill
+              sizes="(min-width: 1024px) 580px, 100vw"
+              className="object-cover"
+            />
+            <div className="absolute right-2.5 bottom-2.5 left-2.5 flex items-center gap-3 rounded-xl bg-white/95 px-3 py-2.5 shadow-card backdrop-blur sm:right-auto sm:bottom-3 sm:left-3 sm:max-w-[320px] sm:gap-3.5 sm:rounded-2xl sm:p-4">
+              <span className="grid size-8 shrink-0 place-items-center rounded-full bg-accent-50 text-accent sm:size-10">
+                <ShieldCheckIcon className="size-5" />
+              </span>
+              <p className="text-[0.76rem] leading-snug text-muted sm:text-[0.84rem]">
+                <strong className="block font-semibold text-ink">Insured &amp; damage-free</strong>
+                Transit insurance on every local and interstate move.
+              </p>
             </div>
           </div>
 
-          <div className="lg:col-span-7">
-            <SectionHeading
-              id="why-title"
-              eyebrow="Why choose us"
-              title="Why we're counted among the best packers and movers in Chandigarh"
-            />
-            <p className="mt-5 max-w-[560px] text-[0.98rem] leading-relaxed text-muted">
-              Every move is backed by skilled relocation specialists, premium packing material and a process built to
-              prevent delays and damage. The result is a move that is organised, efficient and completely stress-free.
-            </p>
-
-            <ol className="mt-10 divide-y divide-line border-y border-line">
-              {WHY_US.map((w, i) => (
-                <li key={w.title} className="reveal grid gap-2 py-6 sm:grid-cols-[72px_1fr] sm:gap-6">
-                  <span className="font-display text-[0.85rem] font-medium text-accent">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <div>
-                    <h3 className="text-[1.25rem] font-medium tracking-[-0.02em] text-ink">{w.title}</h3>
-                    <p className="mt-2 text-[0.93rem] leading-relaxed text-muted">{w.text}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-
-            <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4">
-              {STATS.map((s) => (
-                <div key={s.label} className="flex flex-col-reverse">
-                  <dt className="mt-2 text-[0.82rem] text-muted">{s.label}</dt>
-                  <dd className="font-display text-[2.2rem] leading-none font-medium tracking-[-0.04em] text-ink">
-                    {s.value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </div>
+          <ol className="grid grid-cols-2 gap-2.5 sm:gap-4">
+            {WHY_US.map((w, i) => (
+              <li key={w.title} className="reveal flex flex-col rounded-2xl bg-white p-3.5 shadow-card sm:rounded-[var(--radius-card)] sm:p-6">
+                <span className="w-fit rounded-full bg-mist px-2 py-0.5 text-[0.66rem] font-medium text-ink/70 sm:px-2.5 sm:py-1 sm:text-[0.72rem]">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h3 className="mt-3 text-[0.9rem] leading-snug font-semibold tracking-[-0.02em] text-ink sm:mt-8 sm:text-[1.12rem]">{w.title}</h3>
+                <p className="mt-1.5 text-[0.76rem] leading-snug text-muted sm:mt-2 sm:text-[0.88rem] sm:leading-relaxed">{w.text}</p>
+              </li>
+            ))}
+          </ol>
         </div>
+
+        <dl className="mt-2.5 grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-line shadow-card sm:mt-4 sm:rounded-[var(--radius-card)] lg:mt-5 lg:grid-cols-4">
+          {STATS.map((s) => (
+            <div key={s.label} className="flex flex-col-reverse bg-white px-3 py-4 text-center sm:px-6 sm:py-7">
+              <dt className="mt-1.5 text-[0.74rem] text-muted sm:mt-2 sm:text-[0.84rem]">{s.label}</dt>
+              <dd className="display text-[1.6rem] leading-none text-ink sm:text-[2.1rem] lg:text-[2.4rem]">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );

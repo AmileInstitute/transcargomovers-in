@@ -11,7 +11,6 @@ export type ServiceContent = {
   slug: string;
   metaTitle: string;
   metaDescription: string;
-  eyebrow: string;
   h1: string;
   /** Answer-first summary shown under the H1 (plain text, also used in schema). */
   lead: string;

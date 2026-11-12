@@ -3,7 +3,7 @@ import Hero from "@/components/home/Hero";
 import About from "@/components/home/About";
 import QuoteSection from "@/components/home/QuoteSection";
 import Services from "@/components/home/Services";
-import Marquee from "@/components/home/Marquee";
+import Highlights from "@/components/home/Highlights";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Process from "@/components/home/Process";
 import Pricing from "@/components/home/Pricing";
@@ -57,10 +57,10 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(homeJsonLd()) }} />
       <Hero />
+      <Highlights />
       <About />
-      <QuoteSection />
       <Services />
-      <Marquee />
+      <QuoteSection />
       <WhyChooseUs />
       <Process />
       <Pricing />

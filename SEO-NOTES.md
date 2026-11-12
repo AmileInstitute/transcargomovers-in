@@ -45,7 +45,7 @@ URL slugs of every service and location page are kept identical to the live site
 
 ## Before launch: please verify
 
-1. **NAP is inconsistent on the current site.** Footer shows Manimajra (160101); the old schema used SCO 114-115, Sector 34A (160022) and `info@transcargomovers.in`. This build uses **Manimajra as head office** and `transcargo233@gmail.com` everywhere. Make it match the Google Business Profile exactly.
+1. **NAP (updated 2026-11-12).** Main office = main Google Business Profile: Shop No. 2212, MariWala Town, Near Fouji Dhaba, Manimajra, Chandigarh - 160101 · +91 98129 14134 · transcargo233@gmail.com (`HEAD_OFFICE` in `site.ts`), used on the homepage, footer and sitewide schema. The old Sector 13 and Sector 34A addresses were removed. Town branches with their own profiles (Zirakpur/Dhakoli, Kharar, Patiala, Firozpur) are in `src/lib/branches.ts` and appear only on their own location pages. Still needed: the main profile's share link and exact pin (it did not show up in a public Google Maps search), to replace the address-search link and add `geo`.
 2. **Pricing table** (`PRICING` in `site.ts`) is split from the site's own published range (₹4,000–₹22,000 local, intercity from ₹8,000). Confirm the per-BHK ranges.
 3. **"IBA-approved"** claim (from the old gallery text) is shown on the about card. Keep it only if it is current.
 4. **Quote form:** set `QUOTE_WEBHOOK_URL` (Zapier / Make / Google Apps Script → email or Sheet). Without it, leads only go to the server log.
@@ -56,4 +56,4 @@ URL slugs of every service and location page are kept identical to the live site
 
 Images: free stock from Pexels (Pexels license, no attribution required), stored in `public/images` as WebP.
 
-Favicon: generated with ChatGPT (white moving box + orange arrow on brand navy). The 1024px master is `src/assets/favicon-source.png`. Derived files: `src/app/favicon.ico` (16/32/48, tighter crop + rounded corners for tab legibility), `src/app/icon.png` (192), `src/app/apple-icon.png` (180, full-bleed) and `public/icon-512.png`.
+Favicon: the round India-map emblem from the TCPM logo, redrawn clean in ChatGPT from `src/assets/logo.png` (same design, no rebrand). The 1024px transparent master is `src/assets/favicon-source.png`. Derived files: `src/app/favicon.ico` (16/32/48), `src/app/icon.png` (192), `src/app/apple-icon.png` (180, circle on white because iOS fills transparency with black) and `public/icon-512.png`.

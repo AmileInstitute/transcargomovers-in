@@ -8,10 +8,9 @@ export const kharar: CityContent = {
   metaTitle: "Packers and Movers in Kharar, Mohali | Trans Cargo",
   metaDescription:
     "Packers and movers in Kharar for Sunny Enclave, Landran Road, Kurali Road and the old town. Student room shifting from ₹1,500, flats from ₹3,500. Free quote.",
-  eyebrow: "Kharar, Mohali district",
   h1: "Packers and movers in Kharar",
   lead: "Trans Cargo moves families, students and offices in Kharar, from Sunny Enclave and the societies on Landran Road and Kurali Road to the old town. Room shifting starts at about ₹1,500 and a 1 BHK flat costs ₹3,500 to ₹8,000, with a written quote before the move.",
-  points: ["Sunny Enclave, Landran Road, Kurali Road", "Student and PG room shifting", "About 20 km from our Chandigarh base"],
+  points: ["Sunny Enclave, Landran Road, Kurali Road", "Student and PG room shifting", "Local office in Sunny Enclave, Kharar"],
   image: HERO.wrapping,
   priceRange: { low: 1500, high: 24000 },
 
@@ -19,8 +18,7 @@ export const kharar: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in Kharar",
-      title: "An old market town with new societies around it",
+      title: "Moving in Kharar: an old market town with new societies around it",
       blocks: [
         {
           kind: "text",
@@ -54,9 +52,8 @@ export const kharar: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of Kharar we cover",
       intro: "All of Kharar and the villages and campuses around it are covered.",
       blocks: [
@@ -93,7 +90,6 @@ export const kharar: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in Kharar",
       intro: "Typical prices for moves that start or end in Kharar, including packing, loading, transport and unloading.",
       blocks: [
@@ -115,7 +111,6 @@ export const kharar: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting in Kharar",
       blocks: [
         {
@@ -149,7 +144,6 @@ export const kharar: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move in Kharar",
       blocks: [
         {

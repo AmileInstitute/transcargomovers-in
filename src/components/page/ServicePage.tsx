@@ -37,7 +37,6 @@ export default function ServicePage({ service, content }: { service: Service; co
     <MoneyPage
       jsonLd={jsonLd}
       crumbs={crumbs}
-      eyebrow={content.eyebrow}
       h1={content.h1}
       lead={content.lead}
       points={content.points}
@@ -45,7 +44,6 @@ export default function ServicePage({ service, content }: { service: Service; co
       sections={content.sections}
       areas={{
         nav: "Areas",
-        eyebrow: "Areas we serve",
         title: content.cities.title,
         intro: content.cities.intro,
         hubLink: `See every area we cover for ${service.name.toLowerCase()}`,

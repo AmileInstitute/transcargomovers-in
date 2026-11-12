@@ -8,7 +8,6 @@ export const mohali: CityContent = {
   metaTitle: "Packers and Movers in Mohali | Trans Cargo Movers",
   metaDescription:
     "Packers and movers in Mohali for Phases 1–11, Sectors 66–91, Aerocity and IT City. Flat shifting from ₹4,000, office moves, car and bike transport. Free quote.",
-  eyebrow: "Mohali (SAS Nagar), Punjab",
   h1: "Packers and movers in Mohali",
   lead: "Trans Cargo shifts homes, offices and vehicles across Mohali, from the older phases to the high-rise societies on Airport Road, Aerocity and IT City. A local 1 BHK move costs about ₹4,000 to ₹10,000 and is normally finished in one day, with transit insurance and a written quote.",
   points: ["All phases and sectors covered", "Society and lift permissions coordinated", "About 10 km from our Chandigarh base"],
@@ -19,8 +18,7 @@ export const mohali: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "Moving in Mohali",
-      title: "Old phases, new towers and an IT corridor",
+      title: "Moving in Mohali: old phases, new towers and an IT corridor",
       blocks: [
         {
           kind: "text",
@@ -54,9 +52,8 @@ export const mohali: CityContent = {
       ],
     },
     {
-      id: "areas",
+      id: "localities",
       nav: "Areas",
-      eyebrow: "Localities",
       title: "Areas of Mohali we cover",
       intro: "Every phase and sector of Mohali is covered. This is what a move in each part usually involves.",
       blocks: [
@@ -92,7 +89,6 @@ export const mohali: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      eyebrow: "Transparent pricing",
       title: "Packers and movers charges in Mohali",
       intro: "Typical prices for moves that start or end in Mohali, including packing, loading, transport and unloading.",
       blocks: [
@@ -123,7 +119,6 @@ export const mohali: CityContent = {
     {
       id: "local",
       nav: "Local know-how",
-      eyebrow: "What is different here",
       title: "What to know before shifting in Mohali",
       blocks: [
         {
@@ -152,7 +147,6 @@ export const mohali: CityContent = {
     {
       id: "plan",
       nav: "Planning",
-      eyebrow: "Before moving day",
       title: "Planning your move in Mohali",
       blocks: [
         {

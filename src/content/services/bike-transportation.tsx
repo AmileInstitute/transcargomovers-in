@@ -7,7 +7,6 @@ export const bikeTransportation: ServiceContent = {
   metaTitle: "Bike Transportation Services in Chandigarh | Trans Cargo",
   metaDescription:
     "Bike transport from Chandigarh with full protective packing, door-to-door pickup and delivery, transit insurance and updates. Scooters to superbikes. Free quote.",
-  eyebrow: "Bike transport",
   h1: "Bike transportation services in Chandigarh",
   lead: "Trans Cargo packs and transports motorcycles and scooters from Chandigarh to cities across India. Your bike is photographed, wrapped in bubble wrap, foam and corrugated sheet, strapped upright in the carrier, covered by transit insurance and delivered to your door.",
   points: ["Full protective packing", "Photos taken before pickup", "Door-to-door delivery"],
@@ -16,8 +15,7 @@ export const bikeTransportation: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      eyebrow: "What you get",
-      title: "Send your bike to another city without riding it there",
+      title: "Bike transport to another city, without riding it there",
       blocks: [
         {
           kind: "text",
@@ -55,7 +53,6 @@ export const bikeTransportation: ServiceContent = {
     {
       id: "process",
       nav: "Process",
-      eyebrow: "How it works",
       title: "How we transport your bike, in six steps",
       blocks: [
         {
@@ -92,7 +89,6 @@ export const bikeTransportation: ServiceContent = {
     {
       id: "packing",
       nav: "Packing",
-      eyebrow: "Part by part",
       title: "How your bike is packed for transport",
       intro: "Scratches on a bike happen at the parts that stick out. Those are the parts that get the most protection.",
       blocks: [
@@ -126,7 +122,6 @@ export const bikeTransportation: ServiceContent = {
     {
       id: "types",
       nav: "Bike types",
-      eyebrow: "What we move",
       title: "Two-wheelers we transport, and how you can book",
       blocks: [
         {
@@ -168,7 +163,6 @@ export const bikeTransportation: ServiceContent = {
     {
       id: "prepare",
       nav: "Documents",
-      eyebrow: "Before pickup",
       title: "Documents and preparation before pickup",
       blocks: [
         {
@@ -203,7 +197,6 @@ export const bikeTransportation: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      eyebrow: "Pricing",
       title: "What decides bike transport charges",
       intro: "You get a fixed price in writing before pickup. It is made up of these factors.",
       blocks: [

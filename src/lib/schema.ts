@@ -1,4 +1,5 @@
-import { ALL_PLACES, FAQS, OFFICES, SERVICES, SITE, type Office } from "./site";
+import type { Branch } from "./branches";
+import { ALL_PLACES, FAQS, HEAD_OFFICE, SERVICES, SITE, mapsLink, type Office } from "./site";
 
 const ID = {
   org: `${SITE.url}/#organization`,
@@ -22,8 +23,6 @@ const sameAs = Object.values(SITE.social);
 
 /** JSON-LD @graph for the homepage. */
 export function homeJsonLd() {
-  const [head, ...branches] = OFFICES;
-
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -74,8 +73,8 @@ export function homeJsonLd() {
         priceRange: "₹4,000 – ₹22,000",
         currenciesAccepted: "INR",
         foundingDate: String(SITE.foundingYear),
-        address: postal(head),
-        hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${SITE.name} ${head.locality} Chandigarh`)}`,
+        address: postal(HEAD_OFFICE),
+        hasMap: mapsLink(HEAD_OFFICE),
         openingHoursSpecification: {
           "@type": "OpeningHoursSpecification",
           dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -89,14 +88,6 @@ export function homeJsonLd() {
           { "@type": "State", name: "Haryana" },
           { "@type": "State", name: "Himachal Pradesh" },
         ],
-        department: branches.map((b) => ({
-          "@type": "MovingCompany",
-          "@id": `${SITE.url}/#${b.id}`,
-          name: `Trans Cargo Packers and Movers – ${b.locality}, Chandigarh`,
-          telephone: SITE.phone.tel,
-          address: postal(b),
-          parentOrganization: { "@id": ID.org },
-        })),
         parentOrganization: { "@id": ID.org },
         sameAs,
         knowsAbout: [
@@ -255,6 +246,7 @@ export function serviceNode({
   image,
   areas,
   priceRange,
+  provider = REF.business,
 }: {
   path: string;
   name: string;
@@ -263,6 +255,8 @@ export function serviceNode({
   image: string;
   areas: string[];
   priceRange?: { low: number; high: number };
+  /** Who provides it: the Chandigarh business by default, or a local branch. */
+  provider?: Node;
 }): Node {
   return {
     "@type": "Service",
@@ -272,7 +266,7 @@ export function serviceNode({
     description,
     url: abs(path),
     image: abs(image),
-    provider: REF.business,
+    provider,
     areaServed: areas.map((a) => ({ "@type": "City", name: a })),
     mainEntityOfPage: { "@id": `${abs(path)}#webpage` },
     ...(priceRange && {
@@ -283,6 +277,41 @@ export function serviceNode({
         highPrice: priceRange.high,
       },
     }),
+  };
+}
+
+const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;
+
+/** Reference to a branch office entity (see branchNode). */
+export const branchRef = (b: Branch) => ({ "@id": `${SITE.url}/#branch-${b.id}` });
+
+/**
+ * A local branch as its own MovingCompany, matching its Google Business Profile
+ * (same name, address, phone and map link). Same @id on every page that shows it.
+ */
+export function branchNode(b: Branch, opts: { areas: string[]; priceRange?: { low: number; high: number } }): Node {
+  return {
+    "@type": "MovingCompany",
+    ...branchRef(b),
+    name: b.name,
+    url: abs(b.pages[0]),
+    telephone: b.phone.tel,
+    image: abs("/images/team.webp"),
+    logo: { "@id": ID.logo },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: b.postal.street,
+      addressLocality: b.postal.locality,
+      addressRegion: b.postal.region,
+      postalCode: b.postal.postalCode,
+      addressCountry: "IN",
+    },
+    geo: { "@type": "GeoCoordinates", latitude: b.geo.lat, longitude: b.geo.lng },
+    hasMap: b.mapsUrl,
+    ...(opts.priceRange && { priceRange: `${inr(opts.priceRange.low)} – ${inr(opts.priceRange.high)}` }),
+    currenciesAccepted: "INR",
+    areaServed: opts.areas.map((a) => ({ "@type": "City", name: a })),
+    parentOrganization: REF.org,
   };
 }
 
