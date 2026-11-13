@@ -75,7 +75,7 @@ function CityCard({ href, name, distance, areas }: { href: string; name: string;
     <li className="reveal">
       <Link
         href={href}
-        className="group flex h-full flex-col rounded-2xl bg-white p-3.5 shadow-card ring-1 ring-line/70 transition-shadow duration-300 hover:shadow-lift sm:rounded-[var(--radius-card)] sm:p-6"
+        className="group flex h-full flex-col rounded-2xl bg-white p-3.5 shadow-card ring-1 ring-line/70 lift sm:rounded-[var(--radius-card)] sm:p-6"
       >
         <span className="flex items-start justify-between gap-2 sm:gap-4">
           <h3 className="text-[0.98rem] leading-tight font-semibold tracking-[-0.02em] text-ink sm:text-[1.2rem]">{name}</h3>

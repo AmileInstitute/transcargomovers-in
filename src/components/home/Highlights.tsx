@@ -38,7 +38,7 @@ export default function Highlights() {
           {CARDS.map((c) => (
             <li
               key={c.tag}
-              className="reveal grid grid-cols-[6.5rem_1fr] items-center gap-x-3 rounded-2xl bg-white p-3.5 shadow-card sm:flex sm:flex-col sm:items-stretch sm:rounded-[var(--radius-card)] sm:p-6 lg:p-7"
+              className="reveal lift grid grid-cols-[6.5rem_1fr] items-center gap-x-3 rounded-2xl bg-white p-3.5 shadow-card sm:flex sm:flex-col sm:items-stretch sm:rounded-[var(--radius-card)] sm:p-6 lg:p-7"
             >
               <span className="col-start-2 w-fit rounded-full bg-mist px-2 py-0.5 text-[0.66rem] font-medium text-ink/70 sm:px-2.5 sm:py-1 sm:text-[0.72rem]">
                 {c.tag}

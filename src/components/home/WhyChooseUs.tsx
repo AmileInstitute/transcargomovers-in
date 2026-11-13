@@ -36,7 +36,7 @@ export default function WhyChooseUs() {
 
           <ol className="grid grid-cols-2 gap-2.5 sm:gap-4">
             {WHY_US.map((w, i) => (
-              <li key={w.title} className="reveal flex flex-col rounded-2xl bg-white p-3.5 shadow-card sm:rounded-[var(--radius-card)] sm:p-6">
+              <li key={w.title} className="reveal lift flex flex-col rounded-2xl bg-white p-3.5 shadow-card sm:rounded-[var(--radius-card)] sm:p-6">
                 <span className="w-fit rounded-full bg-mist px-2 py-0.5 text-[0.66rem] font-medium text-ink/70 sm:px-2.5 sm:py-1 sm:text-[0.72rem]">
                   {String(i + 1).padStart(2, "0")}
                 </span>

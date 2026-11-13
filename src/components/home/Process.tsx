@@ -26,9 +26,9 @@ export default function Process() {
 
         <ol className="mt-2.5 grid grid-cols-2 gap-2.5 sm:mt-12 sm:gap-4 lg:mt-14 lg:grid-cols-4">
           {PROCESS.map((p, i) => (
-            <li key={p.title} className="reveal relative flex flex-col rounded-2xl bg-mist p-3.5 sm:rounded-[var(--radius-card)] sm:p-6 lg:min-h-[260px] lg:p-7">
+            <li key={p.title} className="reveal lift group relative flex flex-col rounded-2xl bg-mist p-3.5 sm:rounded-[var(--radius-card)] sm:p-6 lg:min-h-[260px] lg:p-7">
               <span className="flex items-center gap-1.5 text-[0.7rem] font-medium text-ink/60 sm:gap-2 sm:text-[0.76rem]">
-                <span className="grid size-6 place-items-center rounded-full bg-navy-800 text-[0.68rem] font-semibold text-white sm:size-7 sm:text-[0.72rem]">
+                <span className="grid size-6 place-items-center rounded-full bg-navy-800 transition-[background-color,scale] duration-300 group-hover:scale-110 group-hover:bg-accent text-[0.68rem] font-semibold text-white sm:size-7 sm:text-[0.72rem]">
                   {i + 1}
                 </span>
                 Step {String(i + 1).padStart(2, "0")}

@@ -89,7 +89,7 @@ function BlockView({ block }: { block: Block }) {
       return (
         <ul className="grid gap-4 max-sm:snap-row max-sm:[--snap-w:80%] sm:grid-cols-2">
           {block.items.map((c) => (
-            <li key={c.title} className="rounded-2xl bg-white p-4 shadow-card ring-1 ring-line/70 sm:rounded-[var(--radius-card)] sm:p-6">
+            <li key={c.title} className="reveal lift rounded-2xl bg-white p-4 shadow-card ring-1 ring-line/70 sm:rounded-[var(--radius-card)] sm:p-6">
               <span aria-hidden="true" className="block size-2 rounded-full bg-accent-bright" />
               <h3 className="mt-3 text-[0.95rem] leading-snug font-semibold tracking-[-0.02em] text-ink sm:mt-5 sm:text-[1.08rem]">{c.title}</h3>
               <p className="mt-1.5 text-[0.84rem] leading-relaxed text-muted sm:mt-2.5 sm:text-[0.93rem]">{c.text}</p>
@@ -104,7 +104,7 @@ function BlockView({ block }: { block: Block }) {
           {block.items.map((s, i) => (
             <li
               key={s.title}
-              className="grid grid-cols-[2rem_1fr] gap-x-3 rounded-2xl bg-white p-3.5 shadow-card ring-1 ring-line/70 sm:grid-cols-[2.5rem_1fr] sm:gap-x-4 sm:rounded-[var(--radius-card)] sm:p-6"
+              className="reveal lift grid grid-cols-[2rem_1fr] gap-x-3 rounded-2xl bg-white p-3.5 shadow-card ring-1 ring-line/70 sm:grid-cols-[2.5rem_1fr] sm:gap-x-4 sm:rounded-[var(--radius-card)] sm:p-6"
             >
               <span
                 aria-hidden="true"

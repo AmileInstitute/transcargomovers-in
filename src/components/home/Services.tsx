@@ -20,7 +20,7 @@ export default function Services() {
             <li key={s.slug} className="reveal">
               <Link
                 href={s.slug}
-                className="group flex h-full flex-col rounded-2xl bg-white p-1.5 shadow-card sm:rounded-[var(--radius-card)] sm:p-2 transition-shadow duration-300 hover:shadow-lift"
+                className="group flex h-full flex-col rounded-2xl bg-white p-1.5 shadow-card sm:rounded-[var(--radius-card)] sm:p-2 lift"
               >
                 <div className="relative aspect-[16/11] overflow-hidden rounded-[0.8rem] bg-mist sm:aspect-[4/3] sm:rounded-[0.9rem]">
                   <Image
@@ -39,7 +39,7 @@ export default function Services() {
                     {s.title.charAt(0).toUpperCase() + s.title.slice(1)}
                     <span
                       aria-hidden="true"
-                      className="grid size-7 shrink-0 place-items-center rounded-full bg-mist text-ink transition-colors duration-300 group-hover:bg-navy-800 group-hover:text-white sm:size-8"
+                      className="grid size-7 shrink-0 place-items-center rounded-full bg-mist text-ink transition-[background-color,color,rotate] duration-300 group-hover:rotate-45 group-hover:bg-navy-800 group-hover:text-white sm:size-8"
                     >
                       <ArrowUpRightIcon className="size-4" />
                     </span>

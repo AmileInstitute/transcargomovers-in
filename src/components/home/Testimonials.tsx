@@ -18,7 +18,7 @@ export default function Testimonials() {
         <ul className="mt-6 grid gap-4 max-sm:snap-row max-sm:[--snap-w:84%] sm:mt-12 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
           {TESTIMONIALS.map((t, i) => (
             <li key={t.name} className="reveal">
-              <figure className="flex h-full flex-col rounded-2xl bg-white p-4 shadow-card sm:rounded-[var(--radius-card)] sm:p-6">
+              <figure className="lift flex h-full flex-col rounded-2xl bg-white p-4 shadow-card sm:rounded-[var(--radius-card)] sm:p-6">
                 <div className="flex gap-0.5 text-accent-bright" role="img" aria-label="Rated 5 out of 5">
                   {Array.from({ length: 5 }).map((_, s) => (
                     <StarIcon key={s} className="size-3.5 sm:size-4" />

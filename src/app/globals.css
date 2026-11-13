@@ -180,6 +180,18 @@
   }
 }
 
+/* Grid cards come in one after another instead of all at once. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 640px) {
+    .reveal:nth-child(3n + 2) {
+      animation-range: entry 5% entry 42%;
+    }
+    .reveal:nth-child(3n + 3) {
+      animation-range: entry 10% entry 50%;
+    }
+  }
+}
+
 @keyframes reveal-up {
   from {
     opacity: 0;
@@ -191,8 +203,216 @@
   }
 }
 
+/* ------------------------------------------------------------------ */
+/* Motion: buttons, cards, header, hero.                               */
+/* Uses the `translate` / `scale` properties so it never fights the    */
+/* `transform` that the reveal and float keyframes animate.            */
+/* ------------------------------------------------------------------ */
+
+@layer components {
+.btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    box-shadow 0.3s var(--ease-out-soft),
+    translate 0.3s var(--ease-out-soft);
+}
+
+/* A soft band of light sweeps across the button on hover. */
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.22) 50%, transparent 70%);
+  translate: -110% 0;
+  transition: translate 0.6s var(--ease-out-soft);
+  pointer-events: none;
+}
+
+.btn > svg {
+  transition: translate 0.3s var(--ease-out-soft);
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    translate: 0 -2px;
+    box-shadow: 0 12px 24px -12px rgb(0 26 79 / 0.45);
+  }
+  .btn:hover::after {
+    translate: 110% 0;
+  }
+  /* Nudge a trailing arrow forward. */
+  .btn:hover > svg:last-child:not(:first-child) {
+    translate: 3px 0;
+  }
+}
+
+.btn:active {
+  translate: 0 0;
+  box-shadow: none;
+}
+}
+
+/* Cards rise a little and their shadow deepens on hover. */
+@utility lift {
+  transition:
+    translate 0.4s var(--ease-out-soft),
+    box-shadow 0.4s var(--ease-out-soft);
+
+  @media (hover: hover) {
+    &:hover {
+      translate: 0 -6px;
+      box-shadow: var(--shadow-lift);
+    }
+  }
+}
+
+@layer components {
+/* Header links: an orange underline grows from the centre. */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 3px;
+  width: calc(100% - 1.5rem);
+  height: 2px;
+  border-radius: 2px;
+  background: var(--color-accent-bright);
+  translate: -50% 0;
+  scale: 0 1;
+  transition: scale 0.3s var(--ease-out-soft);
+}
+.nav-link:hover::after,
+.group:focus-within > .nav-link::after,
+.group:hover > .nav-link::after {
+  scale: 1 1;
+}
+}
+
+/* Little ring wiggle on the phone icon when its link is hovered. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .group:hover .phone-ring {
+    animation: phone-ring 0.7s ease-in-out;
+  }
+}
+
+@keyframes phone-ring {
+  0%, 100% { rotate: 0deg; }
+  20% { rotate: -14deg; }
+  40% { rotate: 12deg; }
+  60% { rotate: -8deg; }
+  80% { rotate: 5deg; }
+}
+
+/* Header gains a shadow once the page has scrolled a little (no JS). */
+@supports (animation-timeline: scroll()) {
+  .site-header {
+    animation: header-raise linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 120px;
+  }
+}
+
+@keyframes header-raise {
+  to {
+    box-shadow: 0 10px 30px -18px rgb(11 18 36 / 0.25);
+    border-bottom-color: transparent;
+  }
+}
+
+/* Navy quote band: two soft glows so the flat colour has some depth. */
+.quote-band::before,
+.quote-band::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 9999px;
+  filter: blur(80px);
+  pointer-events: none;
+}
+.quote-band::before {
+  width: 520px;
+  height: 520px;
+  top: -220px;
+  left: -160px;
+  background: rgb(29 60 128 / 0.75);
+}
+.quote-band::after {
+  width: 420px;
+  height: 420px;
+  bottom: -220px;
+  right: -120px;
+  background: rgb(248 65 10 / 0.18);
+}
+/* When the closing CTA follows straight after, a hairline keeps the two bands apart. */
+.quote-band + section {
+  border-top: 1px solid rgb(255 255 255 / 0.08);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Hero copy and cards rise in on load; `--d` staggers them. */
+  .hero-in {
+    animation: hero-in 0.8s var(--ease-out-soft) both;
+    animation-delay: var(--d, 0ms);
+  }
+
+  /* The hero photo settles from a slight zoom (transform only, so LCP is unaffected). */
+  .hero-zoom {
+    animation: hero-zoom 1.6s var(--ease-out-soft) both;
+  }
+
+  /* Floating hero cards bob gently; `--float-delay` desyncs them. */
+  .float-y {
+    animation: float-y 6s ease-in-out infinite;
+    animation-delay: var(--float-delay, 0s);
+  }
+}
+
+/* Starts at a hair above 0 so the headline still counts as painted for LCP. */
+@keyframes hero-in {
+  from {
+    opacity: 0.01;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes float-y {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .btn,
+  .btn::after,
+  .lift,
+  .nav-link::after {
+    transition: none;
   }
 }

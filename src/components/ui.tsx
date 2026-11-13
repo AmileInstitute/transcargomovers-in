@@ -20,8 +20,9 @@ const sizes = {
   lg: "h-11 gap-1.5 px-3 text-[0.84rem] sm:h-[52px] sm:gap-2 sm:px-6 sm:text-[0.94rem]",
 } as const;
 
+// `btn` (globals.css) adds the hover lift, the light sweep and the arrow nudge.
 const base =
-  "inline-flex items-center justify-center rounded-full font-semibold tracking-tight transition-[background-color,color,box-shadow] duration-200 whitespace-nowrap";
+  "btn inline-flex items-center justify-center rounded-full font-semibold tracking-tight whitespace-nowrap";
 
 export function ButtonLink({
   variant = "primary",
@@ -77,7 +78,7 @@ export function SectionHeading({
 }) {
   const center = align === "center";
   return (
-    <div className={cx(center && "mx-auto max-w-[840px] text-center", className)}>
+    <div className={cx("reveal", center && "mx-auto max-w-[840px] text-center", className)}>
       <h2
         id={id}
         className={cx(
