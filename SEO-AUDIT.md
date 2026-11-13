@@ -163,7 +163,7 @@ The cards are built at build time from each page's own data (`src/lib/og.tsx`; r
 ## 8. Launch day checklist (domain switch)
 
 1. Deploy, then make `https://www.transcargomovers.in` the only host: `http://` → `https://` and `transcargomovers.in` → `www` as single 301 hops at the host/DNS level.
-2. Set `NEXT_PUBLIC_GSC_VERIFICATION` and `NEXT_PUBLIC_GTM_ID`, redeploy.
+2. Set `NEXT_PUBLIC_GSC_VERIFICATION`, redeploy. (GTM container GTM-MN4ZDXD3 is already in the code.) In GTM, publish a GA4 tag and a `generate_lead` conversion trigger.
 3. Search Console: submit `/sitemap.xml`; URL-inspect `/`, one service, one town, one post and request indexing; run the **Rich Results Test** on those four plus `/branches`.
 4. Before switching, export 16 months of Search Console queries per page. Every post and page has a new title: where an old title brings real clicks for its exact wording, put that wording back (SITE-PLAN.md, Phase 6 notes).
 5. Search Console → Pages → "Not found (404)": add a redirect in `next.config.ts` for any old URL that still gets impressions (old `.aspx` pages in particular).

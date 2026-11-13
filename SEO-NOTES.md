@@ -49,7 +49,7 @@ URL slugs of every service and location page are kept identical to the live site
 2. **Pricing table** (`PRICING` in `site.ts`) is split from the site's own published range (₹4,000–₹22,000 local, intercity from ₹8,000). Confirm the per-BHK ranges.
 3. **"IBA-approved"** claim (from the old gallery text) is shown on the about card. Keep it only if it is current.
 4. **Quote form:** connected to Web3Forms (access key in `src/lib/quote.ts`); every submission is emailed to transcargo233@gmail.com with one-tap call and WhatsApp links. In the Web3Forms dashboard, optionally restrict the key to the transcargomovers.in domain.
-5. **GTM / Google Ads:** set `NEXT_PUBLIC_GTM_ID=GTM-WZG7H44P` on production only. The form pushes a `generate_lead` dataLayer event for conversion tracking.
+5. **GTM / Google Ads:** container GTM-MN4ZDXD3 is installed sitewide in `src/app/layout.tsx` (Google's current snippet; init runs first, gtm.js loads in idle time after page load so it does not slow LCP). The form pushes a `generate_lead` dataLayer event for conversion tracking.
 6. Add exact `geo` coordinates from the Google Business Profile to `schema.ts` (left out rather than guessed).
 7. Inner pages (services, locations, blog, about, contact) still need to be built. Until then their links 404 and Next.js prefetch logs 404s in the console.
 8. After the domain switch: submit `sitemap.xml` in Search Console, test with the Rich Results Test, and 301-redirect any old URL that changes.

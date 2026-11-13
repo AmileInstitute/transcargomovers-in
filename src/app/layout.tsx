@@ -15,7 +15,15 @@ const archivo = Archivo({
   display: "swap",
 });
 
-const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
+/**
+ * Google Tag Manager container, installed with Google's current snippet (async gtm.js +
+ * gtag('js') init, no noscript part). Split for speed: the one-line init runs before the
+ * framework code, so `dataLayer` exists (and queues events such as the quote form's
+ * "generate_lead") from the start; gtm.js (~117 KB even with no tags) loads once the page
+ * has finished loading, in idle time. Measured with Lighthouse mobile: loading it right
+ * after hydration pushed LCP from ~3 s to 4.5 s; loading it lazily keeps LCP unchanged.
+ */
+const GTM_ID = "GTM-MN4ZDXD3";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -83,11 +91,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <ContactDock />
 
-        {GTM_ID && (
-          <Script id="gtm" strategy="afterInteractive">
-            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');`}
-          </Script>
-        )}
+        <Script id="gtm-init" strategy="beforeInteractive">
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());`}
+        </Script>
+        <Script id="gtm" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} strategy="lazyOnload" />
       </body>
     </html>
   );
