@@ -6,9 +6,9 @@ import type { CityContent } from "./types";
 
 export const deraBassi: CityContent = {
   slug: "/dera-bassi",
-  metaTitle: "Packers and Movers in Dera Bassi | Trans Cargo Movers",
+  metaTitle: "Packers and Movers Dera Bassi | 1 BHK ₹3,500+ | Trans Cargo",
   metaDescription:
-    "Packers and movers in Dera Bassi for homes on Barwala Road and the highway, and for factories and offices. Room shifting from ₹1,500, 1 BHK from ₹3,500. Free quote.",
+    "Packers and movers in Dera Bassi for homes on Barwala Road and the highway, factories and offices. Rooms from ₹1,500, 1 BHK from ₹3,500. Free quote.",
   h1: "Packers and movers in Dera Bassi",
   lead: "Trans Cargo moves households, offices and commercial goods in Dera Bassi, on the Chandigarh–Ambala highway. Room shifting starts at about ₹1,500, a 1 BHK flat costs ₹3,500 to ₹8,000 and office shifting ₹12,000 to ₹42,000, each with a written, itemised quote.",
   points: ["Homes, offices and industrial units", "Barwala Road, Mubarakpur and the highway", "About 22 km from our Chandigarh base"],
@@ -169,7 +169,7 @@ export const deraBassi: CityContent = {
     },
   ],
 
-  servicesIntro: "All six services are available at any address in Dera Bassi, on their own or combined in one booking.",
+  servicesIntro: "All seven services are available at any address in Dera Bassi, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Dera Bassi",
   faqs: [

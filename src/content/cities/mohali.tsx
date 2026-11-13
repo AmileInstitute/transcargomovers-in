@@ -5,9 +5,9 @@ import type { CityContent } from "./types";
 
 export const mohali: CityContent = {
   slug: "/mohali",
-  metaTitle: "Packers and Movers in Mohali | Trans Cargo Movers",
+  metaTitle: "Packers and Movers Mohali | 1 BHK ₹4,000+ | Trans Cargo",
   metaDescription:
-    "Packers and movers in Mohali for Phases 1–11, Sectors 66–91, Aerocity and IT City. Flat shifting from ₹4,000, office moves, car and bike transport. Free quote.",
+    "Packers and movers in Mohali for Phases 1–11, Sectors 66–91, Aerocity and IT City. Flats from ₹4,000, office moves, car and bike transport. Free quote.",
   h1: "Packers and movers in Mohali",
   lead: "Trans Cargo shifts homes, offices and vehicles across Mohali, from the older phases to the high-rise societies on Airport Road, Aerocity and IT City. A local 1 BHK move costs about ₹4,000 to ₹10,000 and is normally finished in one day, with transit insurance and a written quote.",
   points: ["All phases and sectors covered", "Society and lift permissions coordinated", "About 10 km from our Chandigarh base"],
@@ -170,7 +170,7 @@ export const mohali: CityContent = {
   ],
 
   servicesIntro:
-    "All six services are available at any address in Mohali, on their own or combined in one booking.",
+    "All seven services are available at any address in Mohali, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Mohali",
   faqs: [

@@ -1,4 +1,4 @@
-export const SERVICE_OPTIONS = ["Household", "Office", "Car", "Bike", "Packing", "Storage"] as const;
+export const SERVICE_OPTIONS = ["Household", "Office", "Car", "Bike", "Packing", "Storage", "Pet"] as const;
 
 export type QuoteField = "name" | "phone" | "from" | "to" | "service";
 

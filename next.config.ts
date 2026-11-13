@@ -35,6 +35,8 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: [
+          // HTTPS only for a year. No includeSubDomains/preload: other subdomains (mail etc.) are not ours to force.
+          { key: "Strict-Transport-Security", value: "max-age=31536000" },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },

@@ -6,7 +6,7 @@ export const packingMoving: ServiceContent = {
   slug: "/packing-moving-services",
   metaTitle: "Packing and Moving Services in Chandigarh | Trans Cargo",
   metaDescription:
-    "Professional packing and moving in Chandigarh: bubble wrap, foam and strong cartons for fragile items, furniture and appliances. Full service or packing only.",
+    "Packing and moving in Chandigarh with bubble wrap, foam and strong cartons for fragile items, furniture and appliances. Full service or packing only.",
   h1: "Packing and moving services in Chandigarh",
   lead: "Trained Trans Cargo packers wrap, box and label everything in your home or office with bubble wrap, foam sheets, corrugated rolls and heavy-duty cartons, then move it and unpack it at the other end. You can book the full service or packing only.",
   points: ["Material matched to each item", "Every carton labelled", "Packing-only option"],

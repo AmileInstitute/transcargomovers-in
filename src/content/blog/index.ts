@@ -1,0 +1,76 @@
+import { baddiGuide } from "./baddi";
+import { beforeHiring } from "./before-hiring";
+import { bestQuote } from "./best-quote";
+import { booksDocuments } from "./books";
+import { budgetMove } from "./budget";
+import { oneDay3bhk } from "./case-3bhk";
+import { clothesPacking } from "./clothes";
+import { costGuide } from "./cost-guide";
+import { damageClaim } from "./damage-claim";
+import { deraBassiBike } from "./dera-bassi-bike";
+import { dhakoliCharges } from "./dhakoli";
+import { dharamshalaGuide } from "./dharamshala";
+import { kangraGuide } from "./kangra";
+import { kitchenPacking } from "./kitchen";
+import { localVsIntercity } from "./local-vs-intercity";
+import { mohaliVsChandigarh } from "./mohali-vs-chandigarh";
+import { nalagarhGuide } from "./nalagarh";
+import { offSeason } from "./off-season";
+import { panchkulaCharges } from "./panchkula-charges";
+import { panchkulaChoose } from "./panchkula-top10";
+import { movingPlants } from "./plants";
+import { bestSectors } from "./sectors";
+import { trustedMovers } from "./trusted";
+import { tvPacking } from "./tv";
+import type { BlogContent } from "./types";
+import { zirakpurPrice } from "./zirakpur-price";
+import { zirakpurSociety } from "./zirakpur-society";
+
+/**
+ * Every blog post that has been written. A post exists (and is in the sitemap) as soon as it is
+ * listed here. Order follows the blog map in src/lib/blog.ts; the index page sorts by that map anyway.
+ */
+export const BLOG_CONTENT: BlogContent[] = [
+  /* Costs and planning */
+  costGuide,
+  budgetMove,
+  trustedMovers,
+  beforeHiring,
+  bestQuote,
+  localVsIntercity,
+  offSeason,
+  oneDay3bhk,
+  bestSectors,
+
+  /* Packing and claims */
+  kitchenPacking,
+  tvPacking,
+  clothesPacking,
+  booksDocuments,
+  movingPlants,
+  damageClaim,
+
+  /* Tricity guides */
+  mohaliVsChandigarh,
+  panchkulaCharges,
+  panchkulaChoose,
+  zirakpurPrice,
+  zirakpurSociety,
+  dhakoliCharges,
+  deraBassiBike,
+
+  /* Himachal guides */
+  dharamshalaGuide,
+  kangraGuide,
+  nalagarhGuide,
+  baddiGuide,
+];
+
+/* Build-time guard: every written post must match exactly one slug in the blog map, once. */
+{
+  const seen = new Set<string>();
+  for (const c of BLOG_CONTENT) {
+    if (seen.has(c.slug)) throw new Error(`Blog post listed twice: ${c.slug}`);
+    seen.add(c.slug);
+  }
+}

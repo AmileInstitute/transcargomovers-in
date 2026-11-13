@@ -6,9 +6,9 @@ import type { CityContent } from "./types";
 
 export const panchkula: CityContent = {
   slug: "/panchkula",
-  metaTitle: "Packers and Movers in Panchkula | Trans Cargo Movers",
+  metaTitle: "Packers and Movers Panchkula | 1 BHK ₹3,500+ | Trans Cargo",
   metaDescription:
-    "Packers and movers in Panchkula for all sectors, MDC and the trans-Ghaggar sectors. 1 BHK shifting from ₹3,500, kothi and society moves, office shifting. Free quote.",
+    "Packers and movers in Panchkula for every sector, MDC and trans-Ghaggar. 1 BHK shifting from ₹3,500, kothi and society moves, office shifting. Free quote.",
   h1: "Packers and movers in Panchkula",
   lead: "Trans Cargo moves homes and offices across Panchkula's sectors, Mansa Devi Complex and the sectors beyond the Ghaggar, and between Panchkula, Chandigarh and Mohali. A local 1 BHK move costs about ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, usually completed the same day.",
   points: ["All sectors, MDC and trans-Ghaggar", "Kothi floors and society flats", "About 12 km from our Chandigarh base"],
@@ -169,7 +169,7 @@ export const panchkula: CityContent = {
   ],
 
   servicesIntro:
-    "All six services are available at any address in Panchkula, on their own or combined in one booking.",
+    "All seven services are available at any address in Panchkula, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Panchkula",
   faqs: [

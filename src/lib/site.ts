@@ -35,6 +35,14 @@ export const SITE = {
   twitterHandle: "@transcargomover",
 } as const;
 
+/**
+ * Homepage title and description (also the layout defaults). Title under 60 characters
+ * with the primary keyword first; description under 155 characters so it is not cut.
+ */
+export const HOME_TITLE = "Packers and Movers Chandigarh | Trans Cargo, Since 2018";
+export const HOME_DESCRIPTION =
+  "Trans Cargo Packers and Movers Chandigarh: insured household shifting, office relocation, car and bike transport and storage. 2,500+ moves. Free quote.";
+
 export type Office = {
   label: string;
   street: string;
@@ -103,7 +111,13 @@ export const SERVICES: Service[] = [
       "1 BHK to villa shifting",
       "door-to-door household goods moving",
       "our family home shifting team",
+      "full home shifting for the rest of your household",
       "household shifting services in Chandigarh",
+      "complete house shifting in Chandigarh",
+      "packing and moving your whole home",
+      "local and interstate home relocation",
+      "shifting a flat or independent house",
+      "household goods moving with unpacking",
     ],
     inCity: [
       "household shifting in {city}",
@@ -126,7 +140,13 @@ export const SERVICES: Service[] = [
       "IT equipment and workstation moving",
       "shop, showroom and office moving",
       "business relocation service",
+      "corporate relocation for transferred staff",
       "office shifting services in Chandigarh",
+      "office relocation across the tricity",
+      "moving desks, files and IT equipment",
+      "shop and showroom shifting",
+      "corporate office moves from Chandigarh",
+      "small business relocation",
     ],
     inCity: [
       "office shifting in {city}",
@@ -149,7 +169,13 @@ export const SERVICES: Service[] = [
       "safe packing for furniture and appliances",
       "packing and unpacking service",
       "packing-only help for your move",
+      "full-home packing by trained packers",
       "packing and moving services in Chandigarh",
+      "fragile item packing with bubble wrap and foam",
+      "labelled room-by-room packing",
+      "packing help from trained packers",
+      "safe packing for TVs, glass and crockery",
+      "professional packers in Chandigarh",
     ],
     inCity: [
       "packing and moving in {city}",
@@ -172,7 +198,13 @@ export const SERVICES: Service[] = [
       "car transport to another city",
       "insured car relocation",
       "vehicle shifting for cars and SUVs",
+      "car carrier transport for the family car",
       "car transportation services from Chandigarh",
+      "car shifting on an enclosed carrier",
+      "shipping a car from Chandigarh",
+      "door-to-door vehicle transport",
+      "moving your car to a new city",
+      "car carrier service in Chandigarh",
     ],
     inCity: [
       "car transport from {city}",
@@ -195,7 +227,13 @@ export const SERVICES: Service[] = [
       "scooter and motorcycle shifting",
       "insured bike relocation",
       "long-distance bike transport from Chandigarh",
+      "bike shipping to your new city",
       "bike transportation services",
+      "motorcycle shifting from Chandigarh",
+      "scooter transport between cities",
+      "packed two-wheeler shifting",
+      "bike moving with door pickup",
+      "safe bike transport across India",
     ],
     inCity: [
       "bike transport from {city}",
@@ -218,13 +256,48 @@ export const SERVICES: Service[] = [
       "secure storage with 24/7 surveillance",
       "long-term storage for furniture and stock",
       "our storage and warehousing facility",
+      "storage while you find a pet-friendly rental",
       "warehousing services in Chandigarh",
+      "storage space for household goods in Chandigarh",
+      "storing furniture during a move",
+      "monthly storage for goods",
+      "secure warehouse storage near Chandigarh",
+      "storage for business stock and files",
     ],
     inCity: [
       "storage for moves from {city}",
       "warehousing for {city} customers",
       "household storage near {city}",
       "{city} goods storage",
+    ],
+  },  {
+    slug: "/pet-moving-services",
+    name: "Pet Relocation",
+    title: "Pet relocation services",
+    description:
+      "Dogs and cats travel from Chandigarh in their own air-conditioned car, apart from the goods truck, with stops planned for water and walks.",
+    // TEMP: swap for a pet photo (/images/pet-relocation.webp) once it is generated.
+    image: "/images/truck-side.webp",
+    alt: "Navy and white Trans Cargo moving truck on a highway near the Shivalik hills",
+    anchors: [
+      "moving your dog or cat on the same booking",
+      "pet relocation for families on a job transfer",
+      "pet shifting with travel crates and vet paperwork",
+      "pet transport by road from Chandigarh",
+      "dog and cat relocation to another city",
+      "pet moving services",
+      "pet relocation services in Chandigarh",
+      "door-to-door pet relocation by road",
+      "safe pet transport for dogs and cats",
+      "moving a dog to a new city by car",
+      "cat relocation from Chandigarh",
+      "dog and cat transport in an AC car",
+    ],
+    inCity: [
+      "pet relocation from {city}",
+      "dog and cat shifting in {city}",
+      "pet transport from {city}",
+      "{city} pet moving",
     ],
   },
 ];

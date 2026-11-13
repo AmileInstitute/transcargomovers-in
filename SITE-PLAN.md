@@ -241,7 +241,115 @@ To confirm with the owner:
 - Locality names and descriptions (for example Sector 20 societies in Panchkula, Sunny Enclave in Kharar, Amravati Enclave near Pinjore) are from general knowledge of the area.
 - The live pages carry named customer reviews per city. They were not copied, because they cannot be verified. Add real reviews when available.
 
-Built: 16 of 68 pages (`/`, `/location`, 6 services, 8 tricity cities).
+**`/pet-moving-services` done (2026-11-13).** Built as the 7th service after the owner confirmed the service. About 3,400 words on the page, written against the top results for "pet relocation services in Chandigarh" (strongest: petrelocation.in, ~2,000 words, no real route or document detail). Covers road vs train vs air from Chandigarh, route table with drive times, season planning (heat, fog, hills, monsoon), documents by mode, IRCTC and Akasa Air rules with links to the official sources, crate sizing, and the Chandigarh pet bye-laws. Adding a 7th service gave every service a 7th anchor (index 5, used by the pet page) so the anchors on hub, city and blog pages did not change; the homepage grid now spans cards 1 and 7 so no row ends with one card; city pages say "All seven services".
+
+To confirm with the owner (pet page):
+- The service model described: a separate AC car (never the goods truck), owner or a team member rides with the pet, stops every 2 to 3 hours, updates by call/WhatsApp, cats as well as dogs.
+- Real prices, if they want a price table (none published yet; cost-factor table only).
+- Hero/card photo: currently the truck photo as a stand-in (`image` in `SERVICES`, marked TEMP). Generate `/images/pet-relocation.webp`.
+- Airline rules (Akasa, Air India, IndiGo) and the 2025 Chandigarh bye-laws were checked on 2026-11-13 from public sources; recheck before launch.
+
+**Phase 3 done (2026-11-13): 8 trust and conversion pages.**
+
+| Piece | File |
+| --- | --- |
+| Layout for company pages (hero, optional custom top block, sections, links, FAQ, quote form) | `src/components/page/InfoPage.tsx` |
+| Section renderer and "On this page" strip, now shared with MoneyPage | `src/components/page/Sections.tsx` |
+| The 8 pages | `src/app/{about-us,contact,request-quote,branches,testimonial,faq,why-choose-us,working-process}/page.tsx` |
+
+- Facts come from the live site (checked 2026-11-13): founded 2018 (live schema; owner confirmed), 2,500+ moves, 50+ team, 100+ cities, book 3 to 7 days ahead locally and about 2 weeks for long distance, same-day on availability, no minimum load, free survey and quote, unpacking included.
+- `/branches` is the one page that lists every office's NAP together (owner approved 2026-11-13). It carries a MovingCompany node per branch plus an ItemList.
+- `/testimonial` shows the 4 existing testimonials and links to each office's Google profile. No Review or AggregateRating markup: no verified rating exists, and self-published testimonials are not eligible.
+- `/faq` has 20 questions in 6 groups. Each answer links to the page that covers the topic in full.
+- Each service anchor bank now has 12 anchors, so every company page that links to all services (`/location`, about, contact, testimonial, why-choose-us, working-process) uses its own wording (`HUB_PAGES` in `links.ts`).
+- The quote form now records the page it was sent from (`source: quote-form:/path`), offers "Pet", and the closing CTA button links to `/request-quote`.
+
+To confirm with the owner (Phase 3):
+- Advance amount, payment methods (UPI, bank transfer, cash), cancellation and rescheduling terms, whether GST is charged and a GST invoice issued, and who issues transit insurance and at what cost. None of this is published anywhere yet, so the pages do not answer it. Each is a common customer question worth adding once confirmed.
+- Real Google rating and review count for the main profile, and the main profile's share link (the testimonial page links to a Maps search for the head office until then).
+- More customer reviews with the city and type of move.
+- Live-site leftovers to retire at launch: the old Sector 13 and Sector 34A addresses, the 9988811099 number and info@transcargomovers.in (only transcargo233@gmail.com is used now).
+
+**Phase 4 done (2026-11-13): 12 Himachal city pages.**
+
+| Piece | File |
+| --- | --- |
+| Climate chart block (temperature range and rainfall as two panels on one month axis, hover/focus values, table view, IMD source) | `src/components/page/ClimateChart.tsx` |
+| Route strip block (Chandigarh to the town, stop by stop, with leg distances) | `src/components/page/RouteStrip.tsx` |
+| Town photos from Wikimedia Commons with credit under the hero and `ImageObject` schema (creator, licence, acquireLicensePage) | `src/content/cities/images.ts` (`TOWN`), `imageNode` in `src/lib/schema.ts` |
+| Content of the 12 pages | `src/content/cities/{shimla,solan,dharampur,baddi,nalagarh,mandi,kullu,manali,hamirpur,palampur,dharamshala,kangra}.tsx` |
+| Himachal price tables (copied from each live page) and `hillCostFactors` for towns with no published prices | `src/content/cities/pricing.ts` |
+
+- Research for each town (localities, routes, road closures with dates, vehicle rules, institutions, IMD 1991 to 2020 normals) is listed with sources at the top of each content file. Highlights no competitor has: Shimla's stairs-only neighbourhoods and sealed roads, the 6 pm heavy-vehicle curfew on the Dharamshala to McLeod Ganj bypass, Manali's ₹500 green tax for goods vehicles, the Kiratpur–Nerchowk tunnels, NH-105's stalled four-laning.
+- Each page: one H1, 1,700 to 2,200 words, 79 to 92 percent of its prose not shared with any other city page (charts and price tables excluded), WebPage + BreadcrumbList + Service + ImageObject + FAQPage schema.
+- Prices: published only where the live page had them (Shimla, Solan, Baddi, Nalagarh, Mandi, Manali, Palampur, Dharamshala). Dharampur, Kullu, Hamirpur and Kangra show cost factors. Hamirpur's live page carried Palampur's prices, so they were dropped.
+- Live-site bugs fixed: `/mandi` title said "Manali"; Dhalpur (a Kullu locality) was listed under Mandi.
+- Baddi and Nalagarh use the brand truck photos (no usable Commons photo of either town).
+- Distances in `cities.ts` were corrected from sources (Shimla 116, Solan 69, Dharampur 51, Baddi 40, Nalagarh 49, Mandi 164, Kullu 229, Manali 270, Hamirpur 159, Palampur 229, Dharamshala 252, Kangra 237 km).
+
+To confirm with the owner (Phase 4):
+- Prices for Dharampur, Kullu, Hamirpur and Kangra, and whether the other Himachal prices from the live site are still current.
+- Whether quotes for company-paid moves (Baddi, Nalagarh) come with a GST invoice.
+- Brand photos of a Trans Cargo truck in the hills would make good second images on these pages.
+
+**Phase 5 done (2026-11-13): 4 Punjab/Haryana city pages.**
+
+| Piece | File |
+| --- | --- |
+| Content of the 4 pages | `src/content/cities/{patiala,ambala-cantt,firozpur,fazilka}.tsx` |
+| Patiala price table (copied from the live page) and `plainsCostFactors` for towns with no published table | `src/content/cities/pricing.ts` |
+| Town photos (Moti Bagh Palace, Ambala Cantt station, Hussainiwala memorial, Fazilka Jn), Wikimedia Commons, CC BY-SA 4.0 | `src/content/cities/images.ts` (`TOWN`) |
+
+- Each page: one H1, 2,150 to 2,600 words, 80 to 82 percent of its text not shared with any other city page, WebPage + BreadcrumbList + Service + ImageObject + FAQPage schema. Patiala and Firozpur also carry their branch (office section, map, MovingCompany node) automatically.
+- What the top results miss and these pages cover, with sources at the top of each file:
+  - Patiala: the district's recurring 8 am to 8 pm heavy-vehicle ban (order of 6 Nov 2026, valid to 12 Jan 2027) and a truck plan per area, walled-city access, the route with tolls, IMD climate.
+  - Ambala Cantt: City vs Cantt, the 7th CPC transfer-allowance table (rates per km after the June 2024 revision, CTG, 60-day claim limit), Tangri floods of 2023 and 2025 by colony, the new Mohali–Ambala expressway, IMD climate.
+  - Firozpur: City (152002) vs Cantt (152001), Army, BSF and railway transfers (Firozpur/Jammu division split of 2025), Sutlej floods, a season table (no IMD normals exist for Firozpur, so no chart).
+  - Fazilka: honest "no office here, nearest is Firozpur 85 km" with how a long-distance move runs, Abohar and Jalalabad, no direct train to Chandigarh, NH-7 four-laning, climate from Sri Ganganagar (nearest IMD station).
+- Fazilka distance in `cities.ts` corrected from 300 to 310 km.
+- Prices: only Patiala had a live table. Ambala uses the two figures the live page states (room from ₹1,500; another city ₹9,000 to ₹22,000+). Firozpur and Fazilka show cost factors only.
+
+To confirm with the owner (Phase 5):
+- Prices for Ambala, Firozpur and Fazilka (local and to Chandigarh), and whether Patiala's live table is current.
+- Whether the bill format suits government transfer claims (GST invoice, consignment note). The pages tell customers to mention a transfer claim when booking.
+- Whether moves are quoted from photos/WhatsApp lists for far towns like Fazilka (the page says so).
+- The Patiala truck-ban order is time-bound (to 12 Jan 2027): recheck the dates before launch and when it is renewed.
+
+**Phase 6 done (2026-11-13): `/blog` index + 26 posts, all at the live site's exact slugs.**
+
+| Piece | File |
+| --- | --- |
+| Post layout (category pill, answer-first lead, byline + updated date, "In this guide" list, sections, FAQ, navy "next step" box pointing at the post's money page, up to 4 related guides) | `src/components/page/BlogArticle.tsx` |
+| Blog index (posts grouped by the 4 categories, ItemList schema) and post route (slugs with `,` `&` `--` decoded; unknown slugs 404) | `src/app/blog/page.tsx`, `src/app/blog/[slug]/page.tsx` |
+| Content model and the 26 posts, one file each; `BLOG_CONTENT` lists them (a post enters the sitemap once listed) | `src/content/blog/types.ts`, `src/content/blog/*.tsx`, `src/content/blog/index.ts` |
+
+- Each post: one H1, about 1,300 to 1,800 words rendered, WebPage + BreadcrumbList + BlogPosting + FAQPage schema, 5 to 6 FAQs, canonical = its own URL.
+- Linking (section 4 rule 5): in every post the first contextual link goes to its target money page inside the first section; then 1 or 2 related posts and at most one more money page (2 to 4 body links). No anchor text is repeated for the same target. Every post now has at least 3 inbound links from other pages besides `/blog`, except the Dhakoli charges post (2).
+- Every post lists its sources and a SERP check of its main query at the top of its file. The SERP checks ran on a US-based search tool, so recheck the India results for the posts that matter most once Search Console data is in.
+- Fixed during the check: the climate chart's hidden month tooltips made every page with a chart (15 city pages + the off-season post) 18 px wider than a phone screen. Edge months now anchor their tooltip inwards (`src/components/page/ClimateChart.tsx`). All 68 pages checked at 360 and 375 px: no sideways scroll.
+- Every post has a new meta title and H1 (slugs did not change). Section 5 said title changes on posts that already rank should wait for Search Console data: before launch, compare against Search Console and put back the old title on any post that brings real clicks for its current wording.
+
+To confirm with the owner (Phase 6):
+- The 3 BHK one-day case study (Sector 35, move to Pune, crew of 7, one 24-foot truck, 6 am to 2:30 pm): details are from the live post. Real photos of that job would make it far stronger.
+- Intercity figures (Chandigarh to Delhi by BHK, car transport), the per-floor staircase charge, the 15 to 25 percent peak-season premium and the busy months (May and June, month-ends): all from the live posts.
+- The trusted-movers post tells readers to ask for payment terms in writing. Once advance, payment and cancellation terms are confirmed (Phase 3 list), add them there and on `/faq`.
+
+Built: 68 of 68 pages (`/`, `/location`, 7 services, 24 cities, 8 trust pages, `/blog` + 26 posts). `sitemap.xml` lists exactly 68 URLs.
+
+**Phase 7 done (2026-11-13): launch check + technical, on-page and schema audit.** Full report with scores, before/after numbers, the old-vs-new title table and the launch-day checklist: [SEO-AUDIT.md](SEO-AUDIT.md).
+
+| Piece | File |
+| --- | --- |
+| Share card per page (1200×630 JPEG, page headline + photo), built at build time | `src/lib/og.tsx`, `opengraph-image.tsx` in `src/app`, `src/app/[slug]`, `src/app/blog/[slug]` and each company-page folder |
+| Site entities (Organization, WebSite, head-office MovingCompany) added to every page's JSON-LD graph | `src/lib/schema.ts` (`graph`, `orgNode`, `websiteNode`, `businessNode`) |
+| Homepage title/description constants (also the layout defaults) | `src/lib/site.ts` (`HOME_TITLE`, `HOME_DESCRIPTION`) |
+| Sitemap with per-URL lastmod and image entries | `src/lib/seo.ts` (`LIVE_ROUTES`, `SITE_UPDATED`), `src/app/sitemap.ts` |
+| `/llms.txt` | `src/app/llms.txt/route.ts` |
+| ₹ drawn with the device font (saves an 84 KB font file on 38 pages) | `src/app/globals.css` (`Rupee` font-face) |
+
+Result: all 65 live URLs present with identical slugs, 0 broken links, 0 schema errors, every page with its own share image, titles ≤60 and descriptions ≤155 characters, Lighthouse mobile accessibility, best practices and SEO 100. Rich Results Test and real-user Core Web Vitals can only run after deploy (SEO-AUDIT.md section 8). When content changes, bump `SITE_UPDATED` in `src/lib/seo.ts` (blog posts use their own `updated` date).
+
+Next: the domain switch, following the launch-day checklist in SEO-AUDIT.md.
 
 ## 8. Needed from the owner before writing city and service copy
 

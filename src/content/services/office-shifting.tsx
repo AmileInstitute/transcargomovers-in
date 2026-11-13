@@ -6,7 +6,7 @@ export const officeShifting: ServiceContent = {
   slug: "/office-shifting-services",
   metaTitle: "Office Shifting Services in Chandigarh | Trans Cargo",
   metaDescription:
-    "Office shifting in Chandigarh with low downtime: workstations, IT equipment and files packed, labelled, moved and set up again. Book a site survey and get a quote.",
+    "Office shifting in Chandigarh with low downtime: workstations, IT and files packed, labelled, moved and set up again. Book a free site survey and quote.",
   h1: "Office shifting services in Chandigarh",
   lead: "Trans Cargo relocates offices, shops and showrooms in Chandigarh, Mohali and Panchkula. We survey your premises, pack and label every desk, computer and file, move it all in GPS-enabled vehicles and set the furniture up again, planned so your team loses as little working time as possible.",
   points: ["Site survey before the quote", "Anti-static packing for IT equipment", "Furniture dismantled and reassembled"],

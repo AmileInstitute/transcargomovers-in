@@ -45,6 +45,12 @@ export function cityLink(target: City, from: string): TextLink {
 }
 
 /**
+ * Company pages that link to every service. Each one gets its own anchor from the
+ * service's bank (in this order), so no two of them use the same wording.
+ */
+const HUB_PAGES = ["/location", "/about-us", "/contact", "/testimonial", "/why-choose-us", "/working-process"];
+
+/**
  * Any page -> a service page, using the service's own anchor bank.
  * Each of the other service pages gets its own anchor; every other source page
  * (hub, city, blog) draws from the anchors left over.
@@ -54,7 +60,11 @@ export function serviceLink(service: Service, from: string): TextLink {
   const i = others.findIndex((s) => s.slug === from);
   if (i >= 0) return { href: service.slug, text: service.anchors[i] };
   const spare = service.anchors.slice(others.length);
-  return { href: service.slug, text: spare[hash(from) % spare.length] };
+  const h = HUB_PAGES.indexOf(from);
+  if (h >= 0) return { href: service.slug, text: spare[h] };
+  // Blog posts and other pages: the anchors left after the hub pages, when there are any.
+  const pool = spare.length > HUB_PAGES.length ? spare.slice(HUB_PAGES.length) : spare;
+  return { href: service.slug, text: pool[hash(from) % pool.length] };
 }
 
 const fill = (template: string, city: City) => template.replace("{city}", city.name);
@@ -102,8 +112,9 @@ function validate() {
   }
   for (const s of SERVICES) {
     if (new Set(s.anchors).size !== s.anchors.length) problems.push(`${s.slug}: duplicate anchor`);
-    if (s.anchors.length < SERVICES.length) {
-      problems.push(`${s.slug}: needs at least ${SERVICES.length} anchors (has ${s.anchors.length})`);
+    const need = SERVICES.length - 1 + HUB_PAGES.length;
+    if (s.anchors.length < need) {
+      problems.push(`${s.slug}: needs at least ${need} anchors (has ${s.anchors.length})`);
     }
     if (s.inCity.length < 4) problems.push(`${s.slug}: needs 4 inCity templates`);
     if (s.inCity.some((t) => !t.includes("{city}"))) problems.push(`${s.slug}: inCity template without {city}`);

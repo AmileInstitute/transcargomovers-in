@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import type { FigureData } from "@/content/types";
 import { SITE } from "@/lib/site";
 import { ArrowRightIcon, PhoneIcon } from "@/components/icons";
 import { ButtonAnchor, ButtonLink } from "@/components/ui";
@@ -22,7 +23,11 @@ export default function PageHero({
   crumbs: Crumb[];
   title: string;
   lead: ReactNode;
-  image?: { src: string; alt: string };
+  /**
+   * `credit` adds a visible photo credit under the image (openly licensed photos).
+   * `focus` is a CSS object-position for photos whose subject is not near the centre.
+   */
+  image?: { src: string; alt: string; credit?: FigureData["credit"]; focus?: string };
   /** Where "Get free quote" goes. Defaults to the quote form further down the page. */
   quoteHref?: string;
   /** Number on the call button. Location pages with a local office pass that office's number. */
@@ -67,8 +72,22 @@ export default function PageHero({
               fetchPriority="high"
               sizes="(min-width: 1200px) 1136px, 100vw"
               className="object-cover object-[center_40%]"
+              style={image.focus ? { objectPosition: image.focus } : undefined}
             />
           </div>
+          {image.credit && (
+            <p className="mt-2 text-right text-[0.7rem] text-muted sm:text-[0.76rem]">
+              Photo:{" "}
+              <a href={image.credit.sourceUrl} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-accent">
+                {image.credit.author}
+              </a>
+              ,{" "}
+              <a href={image.credit.licenseUrl} target="_blank" rel="noopener license" className="underline underline-offset-2 hover:text-accent">
+                {image.credit.license}
+              </a>
+              , via Wikimedia Commons
+            </p>
+          )}
         </div>
       ) : (
         <div className="pb-8 sm:pb-14 lg:pb-20" />

@@ -1,8 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ComponentProps } from "react";
 import type { Block } from "@/content/types";
 import { CheckIcon } from "@/components/icons";
+import ClimateChart from "./ClimateChart";
 import PriceTable from "./PriceTable";
+import RouteStrip from "./RouteStrip";
 
 /** Inline contextual link for body copy. */
 export function A(props: ComponentProps<typeof Link>) {
@@ -131,6 +134,40 @@ function BlockView({ block }: { block: Block }) {
           rows={block.rows}
           footnote={block.footnote}
         />
+      );
+
+    case "climate":
+      return <ClimateChart {...block} />;
+
+    case "route":
+      return <RouteStrip {...block} />;
+
+    case "figure":
+      return (
+        <figure className="overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-line/70 sm:rounded-[var(--radius-card)]">
+          <Image
+            src={block.src}
+            alt={block.alt}
+            width={block.width}
+            height={block.height}
+            sizes="(min-width: 1024px) 640px, 100vw"
+            className="h-auto w-full"
+          />
+          <figcaption className="px-4 py-3 sm:px-6 sm:py-4">
+            <span className="block text-[0.84rem] leading-relaxed text-ink/80 sm:text-[0.92rem]">{block.caption}</span>
+            <span className="mt-1 block text-[0.7rem] text-muted sm:text-[0.76rem]">
+              Photo:{" "}
+              <a href={block.credit.sourceUrl} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-accent">
+                {block.credit.author}
+              </a>
+              ,{" "}
+              <a href={block.credit.licenseUrl} target="_blank" rel="noopener license" className="underline underline-offset-2 hover:text-accent">
+                {block.credit.license}
+              </a>
+              , via Wikimedia Commons
+            </span>
+          </figcaption>
+        </figure>
       );
 
     case "note":

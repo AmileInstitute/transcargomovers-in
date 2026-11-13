@@ -35,6 +35,10 @@
   --color-line: #e6e6e2;
   --color-whatsapp: #13843f;
 
+  /* Chart marks (validated with the dataviz palette checker, light surface). */
+  --color-chart-temp: #da3d06;
+  --color-chart-rain: #2f62c9;
+
   --radius-card: 1.25rem;
 
   --shadow-card: 0 1px 2px rgba(11, 18, 36, 0.04), 0 12px 32px -18px rgba(11, 18, 36, 0.16);
@@ -43,9 +47,21 @@
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/*
+ * The rupee sign (₹, U+20B9) is the only character on the site outside Archivo's basic
+ * Latin file. Without this rule, every page with a price (38 of 68) downloads a second
+ * 84 KB font file (latin-ext) for that one glyph. Every phone and PC font has ₹, so it is
+ * taken from the device instead. If no listed font is found, Archivo still draws it.
+ */
+@font-face {
+  font-family: "Rupee";
+  src: local("Roboto"), local("Segoe UI"), local("Noto Sans"), local("Helvetica Neue"), local("Arial");
+  unicode-range: U+20B9;
+}
+
 @theme inline {
-  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Rupee", var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Rupee", var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {

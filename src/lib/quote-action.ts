@@ -31,7 +31,9 @@ export async function requestQuote(_prev: QuoteState, formData: FormData): Promi
     return { status: "error", message: "Please check the highlighted fields.", errors, values };
   }
 
-  const lead = { ...values, source: "homepage-quote-form", submittedAt: new Date().toISOString() };
+  // The page the form was sent from, so leads can be traced to the page that produced them.
+  const page = get("page").startsWith("/") ? get("page") : "/";
+  const lead = { ...values, source: `quote-form:${page}`, submittedAt: new Date().toISOString() };
 
   // Forward the lead to email/CRM/Google Sheet via a webhook (Zapier, Make, Apps Script, etc.).
   const webhook = process.env.QUOTE_WEBHOOK_URL;

@@ -5,7 +5,7 @@ import type { CityContent } from "./types";
 
 export const newChandigarh: CityContent = {
   slug: "/new-chandigarh",
-  metaTitle: "Packers and Movers in New Chandigarh (Mullanpur) | Trans Cargo",
+  metaTitle: "Packers and Movers New Chandigarh (Mullanpur) | Trans Cargo",
   metaDescription:
     "Packers and movers in New Chandigarh (Mullanpur) for Omaxe, Eco City, DLF Hyde Park and Medicity. 1 BHK from ₹3,500, villa moves and storage. Free quote.",
   h1: "Packers and movers in New Chandigarh",
@@ -161,7 +161,7 @@ export const newChandigarh: CityContent = {
   ],
 
   servicesIntro:
-    "All six services are available at any address in New Chandigarh, on their own or combined in one booking.",
+    "All seven services are available at any address in New Chandigarh, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in New Chandigarh",
   faqs: [

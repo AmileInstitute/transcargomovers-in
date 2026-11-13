@@ -15,7 +15,7 @@ import { HEAD_OFFICE, SERVICES, officeAddress } from "@/lib/site";
 
 const PATH = "/location";
 const TITLE = "Packers and Movers Service Areas | Trans Cargo Chandigarh";
-const DESCRIPTION = `Trans Cargo serves ${CITIES.length} towns from Chandigarh: Mohali, Panchkula, Zirakpur, Shimla, Solan, Baddi, Manali, Patiala and more. Find your area and get a free quote.`;
+const DESCRIPTION = `Trans Cargo serves ${CITIES.length} towns from Chandigarh: Mohali, Panchkula, Zirakpur, Shimla, Solan, Baddi, Manali, Patiala and more. Find your area, get a free quote.`;
 const CRUMBS = [{ name: "Service areas", path: PATH }];
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });

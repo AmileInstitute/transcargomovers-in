@@ -185,7 +185,7 @@ export const CITIES: City[] = [
     slug: "/shimla",
     name: "Shimla",
     region: "himachal",
-    km: 113,
+    km: 116,
     areas: "Sanjauli, New Shimla, Chhota Shimla and the steep, narrow lanes off the main roads.",
     near: ["/solan", "/mandi", "/dharampur"],
     anchors: [
@@ -201,7 +201,7 @@ export const CITIES: City[] = [
     slug: "/solan",
     name: "Solan",
     region: "himachal",
-    km: 67,
+    km: 69,
     areas: "Solan town, Saproon and Chambaghat on the Kalka–Shimla highway.",
     near: ["/dharampur", "/shimla", "/baddi"],
     anchors: [
@@ -217,7 +217,7 @@ export const CITIES: City[] = [
     slug: "/baddi",
     name: "Baddi",
     region: "himachal",
-    km: 45,
+    km: 40,
     areas: "The Baddi–Barotiwala industrial belt, with pharma and factory staff housing.",
     near: ["/nalagarh", "/pinjore", "/solan"],
     anchors: [
@@ -233,7 +233,7 @@ export const CITIES: City[] = [
     slug: "/nalagarh",
     name: "Nalagarh",
     region: "himachal",
-    km: 60,
+    km: 49,
     areas: "Nalagarh town and the industrial units on the Baddi–Nalagarh road.",
     near: ["/baddi", "/solan", "/new-chandigarh"],
     anchors: [
@@ -249,7 +249,7 @@ export const CITIES: City[] = [
     slug: "/dharampur",
     name: "Dharampur",
     region: "himachal",
-    km: 52,
+    km: 51,
     areas: "Dharampur in Solan district, on the Kalka–Shimla highway near the Kasauli turn.",
     near: ["/solan", "/pinjore", "/shimla"],
     anchors: [
@@ -265,7 +265,7 @@ export const CITIES: City[] = [
     slug: "/mandi",
     name: "Mandi",
     region: "himachal",
-    km: 190,
+    km: 164,
     areas: "Mandi town on the Chandigarh–Manali highway, and the IIT Mandi campus at Kamand.",
     near: ["/kullu", "/hamirpur", "/shimla"],
     anchors: [
@@ -281,7 +281,7 @@ export const CITIES: City[] = [
     slug: "/kullu",
     name: "Kullu",
     region: "himachal",
-    km: 250,
+    km: 229,
     areas: "Kullu town, Dhalpur and Bhuntar in the Kullu valley.",
     near: ["/manali", "/mandi"],
     anchors: [
@@ -297,7 +297,7 @@ export const CITIES: City[] = [
     slug: "/manali",
     name: "Manali",
     region: "himachal",
-    km: 290,
+    km: 270,
     areas: "Manali town and Old Manali: homes, cottages, homestays and hotels.",
     near: ["/kullu", "/mandi"],
     anchors: [
@@ -313,7 +313,7 @@ export const CITIES: City[] = [
     slug: "/hamirpur",
     name: "Hamirpur",
     region: "himachal",
-    km: 185,
+    km: 159,
     areas: "Hamirpur town and the NIT Hamirpur campus area.",
     near: ["/mandi", "/palampur", "/dharamshala"],
     anchors: [
@@ -329,7 +329,7 @@ export const CITIES: City[] = [
     slug: "/palampur",
     name: "Palampur",
     region: "himachal",
-    km: 245,
+    km: 229,
     areas: "Palampur town, the tea-garden belt and the agricultural university area.",
     near: ["/dharamshala", "/kangra", "/hamirpur"],
     anchors: [
@@ -345,7 +345,7 @@ export const CITIES: City[] = [
     slug: "/dharamshala",
     name: "Dharamshala",
     region: "himachal",
-    km: 240,
+    km: 252,
     areas: "Lower Dharamshala, Kotwali Bazaar, Sidhbari and McLeod Ganj.",
     near: ["/kangra", "/palampur"],
     anchors: [
@@ -361,7 +361,7 @@ export const CITIES: City[] = [
     slug: "/kangra",
     name: "Kangra",
     region: "himachal",
-    km: 225,
+    km: 237,
     areas: "Kangra town and Gaggal, a short drive below Dharamshala.",
     near: ["/dharamshala", "/palampur", "/hamirpur"],
     anchors: [
@@ -427,7 +427,7 @@ export const CITIES: City[] = [
     slug: "/fazilka",
     name: "Fazilka",
     region: "punjab-haryana",
-    km: 300,
+    km: 310,
     areas: "Fazilka town, the far south-west corner of Punjab.",
     near: ["/firozpur"],
     anchors: [

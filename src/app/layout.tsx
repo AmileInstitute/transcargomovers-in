@@ -4,7 +4,7 @@ import Script from "next/script";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import ContactDock from "@/components/layout/ContactDock";
-import { SITE } from "@/lib/site";
+import { HOME_DESCRIPTION, HOME_TITLE, SITE } from "@/lib/site";
 import "./globals.css";
 
 // One variable font (weight + width axes) for body copy and the wide display headings.
@@ -20,11 +20,10 @@ const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Packers and Movers Chandigarh | Trans Cargo – Trusted Since 2018",
+    default: HOME_TITLE,
     template: `%s | ${SITE.name}`,
   },
-  description:
-    "Trans Cargo Packers and Movers Chandigarh offers insured household shifting, office relocation, car & bike transport and storage. 2,500+ moves. Get a free quote!",
+  description: HOME_DESCRIPTION,
   applicationName: SITE.name,
   authors: [{ name: SITE.name, url: SITE.url }],
   creator: SITE.name,

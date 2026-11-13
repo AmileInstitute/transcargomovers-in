@@ -7,7 +7,7 @@ export const householdShifting: ServiceContent = {
   slug: "/household-shifting-services",
   metaTitle: "Household Shifting Services in Chandigarh | Trans Cargo",
   metaDescription:
-    "Household shifting in Chandigarh from ₹4,000: room-by-room packing, insured transport and same-day local delivery. See charges by home size and get a free quote.",
+    "Household shifting in Chandigarh from ₹4,000: room-by-room packing, insured transport and same-day local delivery. Charges by home size, free quote.",
   h1: "Household shifting services in Chandigarh",
   lead: "Trans Cargo packs, loads, moves and unpacks your whole home, from a 1 BHK flat to a villa. Local shifting within the Chandigarh tricity costs ₹4,000 to ₹22,000 and is normally finished in one day, with transit insurance and a written quote before any work starts.",
   points: ["Transit insurance", "Written quote, no hidden charges", "Same-day local moves"],
@@ -273,7 +273,11 @@ export const householdShifting: ServiceContent = {
             "Pack one bag of essentials: medicines, chargers, a change of clothes and toiletries.",
             "Use up or give away LPG, fuel, paint and other flammable items. They cannot go in the truck.",
             "Keep valuables and original documents in your own bag or car.",
-            "Arrange for someone to look after children and pets while the truck is being loaded.",
+            <>
+              Arrange for someone to look after children and pets while the truck is being loaded. If your pet is
+              coming to the new city too, read how we handle{" "}
+              <A href="/pet-moving-services">moving a dog or cat to another city</A>.
+            </>,
           ],
         },
         {

@@ -167,7 +167,7 @@ export const pinjore: CityContent = {
   ],
 
   servicesIntro:
-    "All six services are available at any address in Pinjore and Kalka, on their own or combined in one booking.",
+    "All seven services are available at any address in Pinjore and Kalka, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Pinjore",
   faqs: [

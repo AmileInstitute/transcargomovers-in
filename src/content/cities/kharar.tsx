@@ -7,7 +7,7 @@ export const kharar: CityContent = {
   slug: "/kharar-mohali",
   metaTitle: "Packers and Movers in Kharar, Mohali | Trans Cargo",
   metaDescription:
-    "Packers and movers in Kharar for Sunny Enclave, Landran Road, Kurali Road and the old town. Student room shifting from ₹1,500, flats from ₹3,500. Free quote.",
+    "Packers and movers in Kharar for Sunny Enclave, Landran Road, Kurali Road and the old town. Student rooms from ₹1,500, flats from ₹3,500. Free quote.",
   h1: "Packers and movers in Kharar",
   lead: "Trans Cargo moves families, students and offices in Kharar, from Sunny Enclave and the societies on Landran Road and Kurali Road to the old town. Room shifting starts at about ₹1,500 and a 1 BHK flat costs ₹3,500 to ₹8,000, with a written quote before the move.",
   points: ["Sunny Enclave, Landran Road, Kurali Road", "Student and PG room shifting", "Local office in Sunny Enclave, Kharar"],
@@ -166,7 +166,7 @@ export const kharar: CityContent = {
     },
   ],
 
-  servicesIntro: "All six services are available at any address in Kharar, on their own or combined in one booking.",
+  servicesIntro: "All seven services are available at any address in Kharar, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Kharar",
   faqs: [

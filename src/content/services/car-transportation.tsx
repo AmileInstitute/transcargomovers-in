@@ -5,7 +5,7 @@ export const carTransportation: ServiceContent = {
   slug: "/car-transportation-services",
   metaTitle: "Car Transportation Services in Chandigarh | Trans Cargo",
   metaDescription:
-    "Door-to-door car transport from Chandigarh in open or enclosed carriers. Condition check at pickup and delivery, transit insurance and regular updates. Free quote.",
+    "Door-to-door car transport from Chandigarh in open or enclosed carriers, with a condition check at both ends, transit insurance and updates. Free quote.",
   h1: "Car transportation services in Chandigarh",
   lead: "Trans Cargo moves your car from Chandigarh to any major city in India on a car carrier, open or enclosed. The car is inspected and its condition recorded at pickup, strapped down for the journey, covered by transit insurance and checked again with you at delivery.",
   points: ["Open and enclosed carriers", "Condition recorded at pickup", "Door-to-door delivery"],

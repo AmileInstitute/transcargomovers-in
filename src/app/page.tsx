@@ -12,50 +12,18 @@ import Testimonials from "@/components/home/Testimonials";
 import Faq from "@/components/home/Faq";
 import FinalCta from "@/components/home/FinalCta";
 import { homeJsonLd, jsonLdString } from "@/lib/schema";
-import { SITE } from "@/lib/site";
+import { pageMetadata } from "@/lib/seo";
+import { HOME_DESCRIPTION, HOME_TITLE } from "@/lib/site";
 
-const TITLE = "Packers and Movers Chandigarh | Trans Cargo – Trusted Since 2018";
-const DESCRIPTION =
-  "Trans Cargo Packers and Movers Chandigarh offers insured household shifting, office relocation, car & bike transport and storage. 2,500+ moves. Get a free quote!";
+// No meta keywords: Google ignores them and they only hand competitors the keyword list.
+export const metadata: Metadata = pageMetadata({ title: HOME_TITLE, description: HOME_DESCRIPTION, path: "/" });
 
-export const metadata: Metadata = {
-  title: { absolute: TITLE },
-  description: DESCRIPTION,
-  keywords: [
-    "packers and movers Chandigarh",
-    "movers and packers Chandigarh",
-    "best packers and movers in Chandigarh",
-    "household shifting services in Chandigarh",
-    "office shifting services Chandigarh",
-    "car transportation services Chandigarh",
-    "bike transportation Chandigarh",
-    "warehousing services Chandigarh",
-    "packers and movers Chandigarh charges",
-    "packers and movers Mohali Panchkula Zirakpur",
-  ],
-  alternates: { canonical: `${SITE.url}/` },
-  // Page-level openGraph/twitter objects replace the layout's, so repeat the shared fields.
-  openGraph: {
-    type: "website",
-    locale: "en_IN",
-    siteName: SITE.name,
-    url: `${SITE.url}/`,
-    title: TITLE,
-    description: DESCRIPTION,
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: SITE.twitterHandle,
-    creator: SITE.twitterHandle,
-    title: TITLE,
-    description: DESCRIPTION,
-  },
-};
+const jsonLd = homeJsonLd({ title: HOME_TITLE, description: HOME_DESCRIPTION });
 
 export default function HomePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(homeJsonLd()) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <Hero />
       <Highlights />
       <About />

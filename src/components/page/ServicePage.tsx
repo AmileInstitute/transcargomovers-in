@@ -19,7 +19,7 @@ export default function ServicePage({ service, content }: { service: Service; co
   });
 
   const jsonLd = graph(
-    webPageNode({ path, name: content.metaTitle, description: content.metaDescription }),
+    webPageNode({ path, name: content.metaTitle, description: content.metaDescription, image: service.image }),
     breadcrumbNode(path, crumbs),
     serviceNode({
       path,

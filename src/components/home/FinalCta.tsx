@@ -16,7 +16,7 @@ export default function FinalCta() {
           our experts handle every detail of yours, safely and stress-free.
         </p>
         <div className="mt-5 grid grid-cols-2 gap-2 sm:mt-9 sm:flex sm:flex-row sm:justify-center sm:gap-3">
-          <ButtonLink href="/#quote" variant="accent" size="lg" className="col-span-2">
+          <ButtonLink href="/request-quote" variant="accent" size="lg" className="col-span-2">
             Get your free quote <ArrowRightIcon className="size-4" />
           </ButtonLink>
           <ButtonAnchor href={`tel:${SITE.phone.tel}`} variant="light" size="lg">

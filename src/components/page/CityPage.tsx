@@ -3,7 +3,7 @@ import { postLinksFor } from "@/lib/blog";
 import { branchForPage } from "@/lib/branches";
 import { cityBySlug, type City } from "@/lib/cities";
 import { neighbourLinks, serviceLinksForCity } from "@/lib/links";
-import { branchNode, branchRef, breadcrumbNode, faqNode, graph, serviceNode, webPageNode } from "@/lib/schema";
+import { branchNode, branchRef, breadcrumbNode, faqNode, figureNodes, graph, imageNode, serviceNode, webPageNode } from "@/lib/schema";
 import MoneyPage from "./MoneyPage";
 
 /** A city page. Content comes from src/content/cities/*, layout from MoneyPage. */
@@ -29,7 +29,7 @@ export default function CityPage({ city, content }: { city: City; content: CityC
     : content.faqs;
 
   const jsonLd = graph(
-    webPageNode({ path, name: content.metaTitle, description: content.metaDescription }),
+    webPageNode({ path, name: content.metaTitle, description: content.metaDescription, image: content.image.src }),
     breadcrumbNode(path, crumbs),
     serviceNode({
       path,
@@ -49,6 +49,19 @@ export default function CityPage({ city, content }: { city: City; content: CityC
           }),
         ]
       : []),
+    ...(content.image.credit && content.image.width && content.image.height
+      ? [
+          imageNode(path, {
+            src: content.image.src,
+            alt: content.image.alt,
+            width: content.image.width,
+            height: content.image.height,
+            caption: content.image.caption ?? content.image.alt,
+            credit: content.image.credit,
+          }),
+        ]
+      : []),
+    ...figureNodes(path, content.sections),
     faqNode(path, faqs),
   );
 

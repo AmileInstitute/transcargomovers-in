@@ -9,11 +9,15 @@
  * (Phase 6), after checking Search Console for what each post already ranks for.
  */
 
+export const BLOG_CATEGORIES = ["Costs and planning", "Packing and claims", "Tricity guides", "Himachal guides"] as const;
+export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
+
 export type BlogPost = {
   slug: string;
   title: string;
   target: string;
   also?: string;
+  category: BlogCategory;
 };
 
 export const BLOG_BASE = "/blog";
@@ -22,46 +26,55 @@ export const BLOG_POSTS: BlogPost[] = [
   /* Chandigarh: cost and planning */
   {
     slug: "what-does-it-actually-cost-to-hire-packers-and-movers-in-chandigarh",
+    category: "Costs and planning",
     title: "Packers and Movers Charges in Chandigarh: Real Costs",
     target: "/",
   },
   {
     slug: "moving-on-a-budget--shifting-in-chandigarh-under-rupees-10000",
+    category: "Costs and planning",
     title: "Moving on a Budget: Chandigarh Shifting Under Rs 10,000",
     target: "/household-shifting-services",
   },
   {
     slug: "trusted-packers-in-chandigarh-for-reliable-shifting-services-at-best-price",
+    category: "Costs and planning",
     title: "Trusted Packers and Movers in Chandigarh at Best Price",
     target: "/",
   },
   {
     slug: "top-10-things-to-do-before-hiring-packers-and-movers-in-chandigarh",
+    category: "Costs and planning",
     title: "10 Things to Do Before Hiring Packers in Chandigarh",
     target: "/request-quote",
   },
   {
     slug: "how-to-get-the-best-quote-from-packers-and-movers-near-you",
+    category: "Costs and planning",
     title: "How to Get the Best Quote from Packers and Movers Near You",
     target: "/request-quote",
   },
   {
     slug: "local-vs-intercity-same-day-packers-and-movers-chandigarh",
+    category: "Costs and planning",
     title: "Local vs Intercity Same Day Packers and Movers Chandigarh",
     target: "/",
   },
   {
     slug: "reasons-why-moving-during-the-off-season-in-chandigarh-saves-your-money",
+    category: "Costs and planning",
     title: "Why Off-Season Moving in Chandigarh Saves You Money",
     target: "/request-quote",
   },
   {
     slug: "we-moved-a-3bhk-in-chandigarh-in-one-day-here-is-how",
+    category: "Costs and planning",
     title: "We Moved a 3BHK in Chandigarh in One Day: Here Is How",
     target: "/household-shifting-services",
   },
   {
     slug: "best-sectors-in-chandigarh-for-families-students",
+    category: "Costs and planning",
     title: "Best Sectors in Chandigarh for Families and Students",
     target: "/",
     also: "/mohali",
@@ -70,31 +83,37 @@ export const BLOG_POSTS: BlogPost[] = [
   /* Packing how-tos */
   {
     slug: "how-to-pack-and-move-a-full-kitchen-without-breaking-anything",
+    category: "Packing and claims",
     title: "How to Pack and Move a Kitchen Without Breaking Anything",
     target: "/packing-moving-services",
   },
   {
     slug: "how-to-safely-pack-and-transport-your-tv-and-home-theatre-system",
+    category: "Packing and claims",
     title: "How to Safely Pack and Move Your TV and Home Theatre",
     target: "/packing-moving-services",
   },
   {
     slug: "how-to-pack-clothes-efficiently-for-a-house-move-trans-cargo-movers",
+    category: "Packing and claims",
     title: "How to Pack Clothes Efficiently for a House Move",
     target: "/packing-moving-services",
   },
   {
     slug: "how-to-pack-books,-documents,-and-important-files-for-a-move",
+    category: "Packing and claims",
     title: "How to Pack Books, Documents, and Important Files for a Move",
     target: "/office-shifting-services",
   },
   {
     slug: "how-to-move-plants-during-relocation-dos-and-donts",
+    category: "Packing and claims",
     title: "How to Move Plants During Relocation: Dos and Don'ts",
     target: "/household-shifting-services",
   },
   {
     slug: "how-to-file-a-claim-if-goods-are-damaged-during-shifting",
+    category: "Packing and claims",
     title: "How to File a Claim if Goods Are Damaged During Shifting",
     target: "/household-shifting-services",
     also: "/faq",
@@ -103,36 +122,43 @@ export const BLOG_POSTS: BlogPost[] = [
   /* Tricity */
   {
     slug: "local-shifting-packers-and-movers-in-mohali-vs-chandigarh-which-is-better",
+    category: "Tricity guides",
     title: "Packers and Movers in Mohali vs Chandigarh: Which Is Better",
     target: "/mohali",
   },
   {
     slug: "packers-and-movers-panchkula-reviews-and-charges-2026",
+    category: "Tricity guides",
     title: "Packers and Movers Panchkula Reviews and Charges 2026",
     target: "/panchkula",
   },
   {
     slug: "top-10-packers-and-movers-in-panchkula",
+    category: "Tricity guides",
     title: "Top 10 Packers and Movers in Panchkula",
     target: "/panchkula",
   },
   {
     slug: "packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
+    category: "Tricity guides",
     title: "Packers and Movers Price in Zirakpur",
     target: "/zirakpur",
   },
   {
     slug: "why-choosing-the-best-packes-and-movers-in-zirakpur-matters",
+    category: "Tricity guides",
     title: "Why Choosing the Best Packers and Movers in Zirakpur Matters",
     target: "/zirakpur",
   },
   {
     slug: "how-much-do-packers-and-movers-charge-in-dhakoli-zirakpur",
+    category: "Tricity guides",
     title: "How Much Do Packers and Movers Charge in Dhakoli Zirakpur",
     target: "/dhakoli",
   },
   {
     slug: "why-bike-transportation-in-dera-bassi-needs-its-own-plan",
+    category: "Tricity guides",
     title: "Why Bike Transportation in Dera Bassi Needs Its Own Plan",
     target: "/bike-transportation-services",
     also: "/dera-bassi",
@@ -141,21 +167,25 @@ export const BLOG_POSTS: BlogPost[] = [
   /* Himachal */
   {
     slug: "best-packers-and-movers-services-in-dharamshala-charges,-process-&-tips-2026",
+    category: "Himachal guides",
     title: "Packers and Movers in Dharamshala: Charges & Tips 2026",
     target: "/dharamshala",
   },
   {
     slug: "packers-and-movers-in-kangra-complete-guide-to-household-shifting-services",
+    category: "Himachal guides",
     title: "Packers and Movers in Kangra: Household Shifting Guide",
     target: "/kangra",
   },
   {
     slug: "packers-and-movers-in-nalagarh--a-complete-relocation-guide",
+    category: "Himachal guides",
     title: "Packers and Movers in Nalagarh: A Complete Relocation Guide",
     target: "/nalagarh",
   },
   {
     slug: "relocating-to-baddi-with-transcargo-packers-and-movers-baddi",
+    category: "Himachal guides",
     title: "Relocating to Baddi with Transcargo Packers and Movers Baddi",
     target: "/baddi",
   },

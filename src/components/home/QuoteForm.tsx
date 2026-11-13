@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useActionState, useEffect } from "react";
 import { requestQuote } from "@/lib/quote-action";
 import { SERVICE_OPTIONS, type QuoteField, type QuoteState } from "@/lib/quote";
@@ -25,14 +26,15 @@ function FieldError({ id, msg }: { id: string; msg?: string }) {
 
 export default function QuoteForm() {
   const [state, formAction, pending] = useActionState(requestQuote, initialState);
+  const pathname = usePathname();
   const v = state.values ?? {};
   const err = (f: QuoteField) => state.errors?.[f];
 
   useEffect(() => {
     if (state.status === "success") {
-      window.dataLayer?.push({ event: "generate_lead", form_id: "home_quote" });
+      window.dataLayer?.push({ event: "generate_lead", form_id: "quote_form", page_path: pathname });
     }
-  }, [state]);
+  }, [state, pathname]);
 
   if (state.status === "success") {
     const text = `Hi Trans Cargo, I just requested a quote.\nName: ${v.name ?? ""}\nFrom: ${v.from ?? ""}\nTo: ${v.to ?? ""}\nService: ${v.service ?? ""}`;
@@ -172,6 +174,7 @@ export default function QuoteForm() {
         <label>
           Company
           <input type="text" name="company" tabIndex={-1} autoComplete="off" />
+          <input type="hidden" name="page" value={pathname} />
         </label>
       </div>
 

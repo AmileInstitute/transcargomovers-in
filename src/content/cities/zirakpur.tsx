@@ -6,9 +6,9 @@ import type { CityContent } from "./types";
 
 export const zirakpur: CityContent = {
   slug: "/zirakpur",
-  metaTitle: "Packers and Movers in Zirakpur | Trans Cargo Movers",
+  metaTitle: "Packers and Movers Zirakpur | 1 BHK ₹3,500+ | Trans Cargo",
   metaDescription:
-    "Packers and movers in Zirakpur for VIP Road, Patiala Road, Baltana, Lohgarh and Peer Muchalla societies. Room shifting from ₹1,500, 1 BHK from ₹3,500. Free quote.",
+    "Packers and movers in Zirakpur for VIP Road, Patiala Road, Baltana, Lohgarh and Peer Muchalla societies. Rooms from ₹1,500, 1 BHK from ₹3,500. Free quote.",
   h1: "Packers and movers in Zirakpur",
   lead: "Trans Cargo shifts flats, houses and offices across Zirakpur, from the towers on VIP Road and Patiala Road to Baltana, Lohgarh and Peer Muchalla. Room shifting starts at about ₹1,500 and a 1 BHK flat costs ₹3,500 to ₹8,000, with society permissions and lift timings planned in advance.",
   points: ["High-rise society moves", "Lift and gate permissions planned", "Local office in Dhakoli, Zirakpur"],
@@ -174,7 +174,7 @@ export const zirakpur: CityContent = {
   ],
 
   servicesIntro:
-    "All six services are available at any address in Zirakpur, on their own or combined in one booking.",
+    "All seven services are available at any address in Zirakpur, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Zirakpur",
   faqs: [

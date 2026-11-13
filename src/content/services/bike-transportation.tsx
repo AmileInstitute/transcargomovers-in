@@ -6,7 +6,7 @@ export const bikeTransportation: ServiceContent = {
   slug: "/bike-transportation-services",
   metaTitle: "Bike Transportation Services in Chandigarh | Trans Cargo",
   metaDescription:
-    "Bike transport from Chandigarh with full protective packing, door-to-door pickup and delivery, transit insurance and updates. Scooters to superbikes. Free quote.",
+    "Bike transport from Chandigarh: protective packing, door-to-door pickup and delivery, transit insurance and updates. Scooters to superbikes. Free quote.",
   h1: "Bike transportation services in Chandigarh",
   lead: "Trans Cargo packs and transports motorcycles and scooters from Chandigarh to cities across India. Your bike is photographed, wrapped in bubble wrap, foam and corrugated sheet, strapped upright in the carrier, covered by transit insurance and delivered to your door.",
   points: ["Full protective packing", "Photos taken before pickup", "Door-to-door delivery"],

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SERVICES } from "@/lib/site";
 import { ArrowUpRightIcon } from "@/components/icons";
-import { SectionHeading } from "@/components/ui";
+import { SectionHeading, cx } from "@/components/ui";
 
 export default function Services() {
   return (
@@ -16,18 +16,32 @@ export default function Services() {
         />
 
         <ul className="mt-6 grid gap-4 max-sm:snap-row max-sm:[--snap-w:78%] sm:mt-12 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3 lg:gap-5">
-          {SERVICES.map((s, i) => (
-            <li key={s.slug} className="reveal">
+          {SERVICES.map((s, i) => {
+            // Seven cards: the first and last span two columns on desktop (2+1 / 3 / 1+2),
+            // and the last spans the full row on tablets, so no row ends with a lone card.
+            const first = i === 0;
+            const last = i === SERVICES.length - 1 && SERVICES.length % 2 === 1;
+            return (
+            <li
+              key={s.slug}
+              className={cx("reveal", first && "lg:col-span-2", last && "sm:col-span-2")}
+            >
               <Link
                 href={s.slug}
                 className="group flex h-full flex-col rounded-2xl bg-white p-1.5 shadow-card sm:rounded-[var(--radius-card)] sm:p-2 lift"
               >
-                <div className="relative aspect-[16/11] overflow-hidden rounded-[0.8rem] bg-mist sm:aspect-[4/3] sm:rounded-[0.9rem]">
+                <div
+                  className={cx(
+                    "relative aspect-[16/11] overflow-hidden rounded-[0.8rem] bg-mist sm:aspect-[4/3] sm:rounded-[0.9rem]",
+                    first && "lg:aspect-[8/3]",
+                    last && "sm:aspect-[8/3]",
+                  )}
+                >
                   <Image
                     src={s.image}
                     alt={s.alt}
                     fill
-                    sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 80vw"
+                    sizes={first || last ? "(min-width: 1024px) 780px, (min-width: 640px) 100vw, 80vw" : "(min-width: 1024px) 380px, (min-width: 640px) 50vw, 80vw"}
                     className="object-cover transition-transform duration-700 ease-out-soft group-hover:scale-[1.04]"
                   />
                   <span className="absolute top-2 left-2 rounded-full bg-white/90 px-2 py-0.5 text-[0.68rem] font-medium text-ink sm:top-3 sm:left-3 sm:px-2.5 sm:py-1 sm:text-[0.72rem]">
@@ -48,7 +62,8 @@ export default function Services() {
                 </div>
               </Link>
             </li>
-          ))}
+            );
+          })}
         </ul>
       </div>
     </section>
