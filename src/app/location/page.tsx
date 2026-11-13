@@ -2,7 +2,7 @@ import Link from "next/link";
 import QuoteSection from "@/components/home/QuoteSection";
 import FinalCta from "@/components/home/FinalCta";
 import { ArrowUpRightIcon } from "@/components/icons";
-import FaqList, { type FaqItem } from "@/components/page/FaqList";
+import FaqList from "@/components/page/FaqList";
 import JsonLd from "@/components/page/JsonLd";
 import PageHero from "@/components/page/PageHero";
 import RelatedLinks from "@/components/page/RelatedLinks";
@@ -11,47 +11,10 @@ import { CITIES, REGIONS, citiesIn } from "@/lib/cities";
 import { serviceLink } from "@/lib/links";
 import { breadcrumbNode, faqNode, graph, itemListNode, webPageNode } from "@/lib/schema";
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
-import { HEAD_OFFICE, SERVICES, officeAddress } from "@/lib/site";
-
-const PATH = "/location";
-const TITLE = "Packers and Movers Service Areas | Trans Cargo Chandigarh";
-const DESCRIPTION = `Trans Cargo serves ${CITIES.length} towns from Chandigarh: Mohali, Panchkula, Zirakpur, Shimla, Solan, Baddi, Manali, Patiala and more. Find your area, get a free quote.`;
-const CRUMBS = [{ name: "Service areas", path: PATH }];
+import { SERVICES } from "@/lib/site";
+import { PATH, TITLE, DESCRIPTION, CRUMBS, FAQS, H1, LEAD } from "@/content/pages/location";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
-
-const FAQS: FaqItem[] = [
-  {
-    q: "Which areas do Trans Cargo packers and movers cover?",
-    a: `We cover every sector of Chandigarh and ${CITIES.length} surrounding towns: ${citiesIn("tricity")
-      .map((c) => c.name)
-      .join(", ")} around the tricity; ${citiesIn("himachal")
-      .map((c) => c.name)
-      .join(", ")} in Himachal Pradesh; and ${citiesIn("punjab-haryana")
-      .map((c) => c.name)
-      .join(", ")} in Punjab and Haryana.`,
-  },
-  {
-    q: "My town is not on this list. Can you still move me?",
-    a: "Yes. The towns listed here are the ones we move to most often. We also relocate households, offices and vehicles from Chandigarh to 100+ cities across India. Call or WhatsApp us with both addresses and we will confirm availability and price.",
-  },
-  {
-    q: "Do you only move out of Chandigarh, or into it as well?",
-    a: "Both. We shift homes and offices out of the tricity, into it, and between the towns listed here, for example from Mohali to Shimla or from Solan back to Chandigarh. Share your pickup and delivery addresses to get a quote for your exact route.",
-  },
-  {
-    q: "Does it cost more to move to a hill town in Himachal?",
-    a: "Usually yes, compared with the same distance on plain roads. Hill routes take longer, need a vehicle suited to steep and narrow roads, and sometimes goods must be carried by hand where a truck cannot reach the door. Your written quote shows the full cost before you book.",
-  },
-  {
-    q: "How long does delivery take?",
-    a: "Local moves inside the Chandigarh tricity are normally packed, moved and delivered on the same day. For Himachal, Punjab and Haryana, the delivery date depends on distance, road conditions and the size of your move, and it is confirmed in your quote.",
-  },
-  {
-    q: "Where are your offices?",
-    a: `Our head office is at ${officeAddress(HEAD_OFFICE)}. Some towns, such as Zirakpur and Kharar, also have a local office, shown on that town's page. Our team is reachable on call and WhatsApp 24/7.`,
-  },
-];
 
 const jsonLd = graph(
   webPageNode({
@@ -100,13 +63,8 @@ export default function LocationPage() {
 
       <PageHero
         crumbs={CRUMBS}
-        title="Packers and movers service areas around Chandigarh"
-        lead={
-          <>
-            Trans Cargo moves homes, offices and vehicles across every sector of Chandigarh and {CITIES.length} towns
-            in the tricity, Himachal Pradesh, Punjab and Haryana. Pick your town to see how we work there.
-          </>
-        }
+        title={H1}
+        lead={LEAD}
       >
         <ul className="mt-4 flex flex-wrap justify-center gap-1.5 sm:mt-8 sm:gap-2">
           {REGIONS.map((r) => (

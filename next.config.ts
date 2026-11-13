@@ -24,6 +24,9 @@ const nextConfig: NextConfig = {
       { source: "/index.php", destination: "/", permanent: true },
       { source: "/nalagrh", destination: "/nalagarh", permanent: true },
       { source: "/about.aspx", destination: "/about-us", permanent: true },
+      // Common alternative names for the llms-full.txt file.
+      { source: "/full-llms.txt", destination: "/llms-full.txt", permanent: true },
+      { source: "/llms_full.txt", destination: "/llms-full.txt", permanent: true },
     ];
   },
   async headers() {

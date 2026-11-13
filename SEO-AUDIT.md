@@ -77,7 +77,7 @@ What changed in this audit, in one line each:
 
 ### AI search / GEO
 
-- **Added `/llms.txt`**: plain-text map of the site (business facts, main pages, 7 services, 24 towns by region, 26 guides with one-line summaries), generated from the same data as the pages so it never lists a missing page.
+- **`/llms.txt` and `/llms-full.txt`**: a curated map with key facts, and the full text of all 68 pages as Markdown, both generated from the same data as the pages (details and the GEO score in [GEO-ANALYSIS.md](GEO-ANALYSIS.md)). AI crawlers are named in robots.txt; IndexNow is ready for Bing (which feeds ChatGPT search and Copilot).
 - AI crawlers are allowed. Each page answers its main question in the first two sentences, FAQs answer in 40 to 60 words, and facts carry sources: good material for AI Overviews, ChatGPT search and Perplexity.
 
 ## 4. On-page SEO
@@ -169,7 +169,7 @@ The cards are built at build time from each page's own data (`src/lib/og.tsx`; r
 5. Search Console → Pages → "Not found (404)": add a redirect in `next.config.ts` for any old URL that still gets impressions (old `.aspx` pages in particular).
 6. Update the website link on each Google Business Profile: main profile → `/`, Zirakpur/Dhakoli → `/zirakpur`, Kharar → `/kharar-mohali`, Patiala → `/patiala`, Firozpur → `/firozpur`.
 7. Retire old NAP everywhere it is listed (Justdial, Sulekha, IndiaMART, Facebook "About"): only Shop No. 2212, MariWala Town, Manimajra, +91 98129 14134, transcargo233@gmail.com.
-8. Bing Webmaster Tools: import from Search Console, submit the sitemap.
+8. Bing Webmaster Tools: import from Search Console, submit the sitemap, then run `node scripts/indexnow.mjs` to push every URL to Bing (ChatGPT search and Copilot use Bing).
 9. Share 3 pages on WhatsApp/Facebook and check the preview cards (Facebook Sharing Debugger can refresh a cached preview).
 10. After 28 days: Core Web Vitals report in Search Console (real users), and Search Console clicks per page against the old site.
 
