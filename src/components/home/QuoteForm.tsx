@@ -1,9 +1,8 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { useActionState, useEffect } from "react";
-import { requestQuote } from "@/lib/quote-action";
-import { SERVICE_OPTIONS, type QuoteField, type QuoteState } from "@/lib/quote";
+import { useEffect, useState, type FormEvent } from "react";
+import { SERVICE_OPTIONS, WEB3FORMS, sendLead, validateQuote, type QuoteField, type QuoteState } from "@/lib/quote";
 import { SITE, whatsappLink } from "@/lib/site";
 import { ArrowRightIcon, CheckIcon, PhoneIcon, WhatsAppIcon } from "@/components/icons";
 
@@ -24,11 +23,56 @@ function FieldError({ id, msg }: { id: string; msg?: string }) {
   );
 }
 
+/**
+ * The quote form on every page. With JavaScript it validates in the browser and sends the
+ * lead to Web3Forms by fetch, then shows the thank-you panel in place. Without JavaScript
+ * (or if it is sent before the page finishes loading) the browser posts the same fields
+ * straight to Web3Forms, so a lead is never lost. Delivery details: src/lib/quote.ts.
+ */
 export default function QuoteForm() {
-  const [state, formAction, pending] = useActionState(requestQuote, initialState);
+  const [state, setState] = useState<QuoteState>(initialState);
+  const [pending, setPending] = useState(false);
   const pathname = usePathname();
   const v = state.values ?? {};
   const err = (f: QuoteField) => state.errors?.[f];
+
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (pending) return;
+    const formData = new FormData(e.currentTarget);
+
+    // Honeypot: real users never tick this hidden box. Show success, send nothing.
+    if (formData.get("botcheck")) {
+      setState({ status: "success", message: "Thank you! We will call you shortly." });
+      return;
+    }
+
+    const { values, errors } = validateQuote(formData);
+    if (errors && Object.keys(errors).length) {
+      setState({ status: "error", message: "Please check the highlighted fields.", errors, values });
+      return;
+    }
+
+    setPending(true);
+    try {
+      await sendLead(values, { path: pathname, url: window.location.href.split("#")[0] });
+      const firstName = values.name.split(/\s+/)[0];
+      setState({
+        status: "success",
+        message: `Thanks ${firstName}! Our moving expert will call you shortly with your free quote.`,
+        values,
+      });
+    } catch (error) {
+      console.error("[quote] delivery failed", error);
+      setState({
+        status: "error",
+        message: "We couldn't send your request right now. Please call or WhatsApp us and we'll help immediately.",
+        values,
+      });
+    } finally {
+      setPending(false);
+    }
+  }
 
   useEffect(() => {
     if (state.status === "success") {
@@ -69,7 +113,18 @@ export default function QuoteForm() {
     "mt-1.5 block h-11 w-full rounded-xl border-0 bg-mist px-3.5 text-base text-ink ring-1 ring-inset placeholder:text-ink/35 focus:bg-white focus:outline-none focus:ring-2 transition sm:mt-2 sm:h-12 sm:px-4 sm:text-[0.95rem]";
 
   return (
-    <form action={formAction} noValidate className="space-y-4 sm:space-y-6" aria-describedby="quote-form-note">
+    <form
+      action={WEB3FORMS.endpoint}
+      method="POST"
+      onSubmit={handleSubmit}
+      noValidate
+      className="space-y-4 sm:space-y-6"
+      aria-describedby="quote-form-note"
+    >
+      {/* Read by Web3Forms when the browser posts the form itself (no JavaScript). */}
+      <input type="hidden" name="access_key" value={WEB3FORMS.accessKey} />
+      <input type="hidden" name="subject" value={WEB3FORMS.fallbackSubject} />
+      <input type="hidden" name="from_name" value={WEB3FORMS.fromName} />
       <div className="grid grid-cols-2 gap-2.5 sm:gap-5">
         <div>
           <label htmlFor="q-name" className="text-[0.78rem] font-medium text-ink/80 sm:text-[0.82rem]">
@@ -169,13 +224,10 @@ export default function QuoteForm() {
         <FieldError id="q-service-err" msg={err("service")} />
       </fieldset>
 
-      {/* Honeypot */}
-      <div aria-hidden="true" className="hidden">
-        <label>
-          Company
-          <input type="text" name="company" tabIndex={-1} autoComplete="off" />
-          <input type="hidden" name="page" value={pathname} />
-        </label>
+      {/* Honeypot (Web3Forms also drops any submission with "botcheck" ticked) and the page path. */}
+      <div aria-hidden="true" className="hidden" style={{ display: "none" }}>
+        <input type="checkbox" name="botcheck" tabIndex={-1} autoComplete="off" />
+        <input type="hidden" name="page" value={pathname} />
       </div>
 
       <div className="flex flex-col-reverse gap-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4">

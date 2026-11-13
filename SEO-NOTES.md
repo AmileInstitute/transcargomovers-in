@@ -19,7 +19,7 @@ Copy `.env.example` to `.env.local` and fill it in (see "Before launch").
 | Title / description / OG / Twitter / canonical | `src/app/page.tsx`, `src/app/layout.tsx` |
 | Social share image (1200×630, generated) | `src/app/opengraph-image.tsx` |
 | robots.txt, sitemap.xml, web manifest | `src/app/robots.ts`, `sitemap.ts`, `manifest.ts` |
-| Quote form server action | `src/lib/quote-action.ts` |
+| Quote form delivery (Web3Forms → transcargo233@gmail.com) | `src/lib/quote.ts`, `src/components/home/QuoteForm.tsx` |
 | Homepage sections | `src/components/home/*` |
 | Header / footer / mobile Call-WhatsApp-Quote dock | `src/components/layout/*` |
 
@@ -48,7 +48,7 @@ URL slugs of every service and location page are kept identical to the live site
 1. **NAP (updated 2026-11-12).** Main office = main Google Business Profile: Shop No. 2212, MariWala Town, Near Fouji Dhaba, Manimajra, Chandigarh - 160101 · +91 98129 14134 · transcargo233@gmail.com (`HEAD_OFFICE` in `site.ts`), used on the homepage, footer and sitewide schema. The old Sector 13 and Sector 34A addresses were removed. Town branches with their own profiles (Zirakpur/Dhakoli, Kharar, Patiala, Firozpur) are in `src/lib/branches.ts` and appear only on their own location pages. Still needed: the main profile's share link and exact pin (it did not show up in a public Google Maps search), to replace the address-search link and add `geo`.
 2. **Pricing table** (`PRICING` in `site.ts`) is split from the site's own published range (₹4,000–₹22,000 local, intercity from ₹8,000). Confirm the per-BHK ranges.
 3. **"IBA-approved"** claim (from the old gallery text) is shown on the about card. Keep it only if it is current.
-4. **Quote form:** set `QUOTE_WEBHOOK_URL` (Zapier / Make / Google Apps Script → email or Sheet). Without it, leads only go to the server log.
+4. **Quote form:** connected to Web3Forms (access key in `src/lib/quote.ts`); every submission is emailed to transcargo233@gmail.com with one-tap call and WhatsApp links. In the Web3Forms dashboard, optionally restrict the key to the transcargomovers.in domain.
 5. **GTM / Google Ads:** set `NEXT_PUBLIC_GTM_ID=GTM-WZG7H44P` on production only. The form pushes a `generate_lead` dataLayer event for conversion tracking.
 6. Add exact `geo` coordinates from the Google Business Profile to `schema.ts` (left out rather than guessed).
 7. Inner pages (services, locations, blog, about, contact) still need to be built. Until then their links 404 and Next.js prefetch logs 404s in the console.
