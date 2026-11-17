@@ -170,6 +170,15 @@ export const mohaliVsChandigarh: BlogContent = {
               title: "Address on your documents",
               text: "Update Aadhaar first. Most other offices accept it as proof of the new address.",
             },
+            {
+              title: "Papers for the truck",
+              text: (
+                <>
+                  Crossing into Punjab does not make your goods taxable freight. Read about the{" "}
+                  <A href={blogHref("e-way-bill-household")}>e-way bill and paperwork for a Chandigarh–Mohali move</A>.
+                </>
+              ),
+            },
           ],
         },
         {

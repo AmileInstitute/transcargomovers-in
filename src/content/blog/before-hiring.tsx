@@ -173,6 +173,8 @@ export const beforeHiring: BlogContent = {
               Filled LPG cylinders, fuel, paint and other flammable items cannot go in the truck, so use them up or
               hand them over before the day. For the files and books that do go on the truck, read about{" "}
               <A href={blogHref("how-to-pack-books,-documents")}>packing certificates, files and books safely</A>.
+              Moving between Chandigarh, Mohali and Panchkula? These are the{" "}
+              <A href={blogHref("e-way-bill-household")}>documents that travel with the truck across the tricity</A>.
             </>,
           ],
         },

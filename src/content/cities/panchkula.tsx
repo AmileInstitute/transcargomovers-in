@@ -157,6 +157,10 @@ export const panchkula: CityContent = {
             "Settle electricity, water and society dues, and collect a clearance if your society issues one.",
             "Defrost the fridge and drain the washing machine a day before.",
             "Carry valuables, documents and a day-one bag with you, not in the truck.",
+            <>
+              Coming from Chandigarh or Mohali? Keep the packing list and your self-declaration with the driver: see{" "}
+              <A href={blogHref("e-way-bill-household")}>why used household goods need no e-way bill</A>.
+            </>,
           ],
         },
         {

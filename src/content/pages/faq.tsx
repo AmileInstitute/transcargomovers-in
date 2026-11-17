@@ -97,6 +97,11 @@ export const GROUPS: Group[] = [
         more: { href: "/household-shifting-services", text: "Getting your home ready for moving day" },
       },
       {
+        q: "Do I need an e-way bill to shift household goods within the tricity?",
+        a: "No. Used personal and household effects are exempt from the e-way bill under GST Rule 138(14), even on a move from Chandigarh to Mohali or Panchkula. The truck carries a packing list, the consignment note and your self-declaration instead. New goods with a shop invoice over ₹50,000 are the exception.",
+        more: { href: blogHref("e-way-bill-household"), text: "E-way bill rules for a tricity house move" },
+      },
+      {
         q: "How long does a local move take?",
         a: "Most local moves inside the Chandigarh tricity are packed, moved and delivered on the same day. A large house with full packing can take longer, and the timing is planned with you when the quote is prepared.",
         more: { href: "/working-process", text: "How a move runs from packing to delivery" },

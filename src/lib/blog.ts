@@ -127,6 +127,13 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/mohali",
   },
   {
+    slug: "e-way-bill-household-goods-chandigarh-mohali-panchkula",
+    category: "Tricity guides",
+    title: "E-Way Bill for Household Shifting: Chandigarh, Mohali, Panchkula",
+    target: "/",
+    also: "/household-shifting-services",
+  },
+  {
     slug: "packers-and-movers-panchkula-reviews-and-charges-2026",
     category: "Tricity guides",
     title: "Packers and Movers Panchkula Reviews and Charges 2026",

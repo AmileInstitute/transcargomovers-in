@@ -10,6 +10,7 @@ import { damageClaim } from "./damage-claim";
 import { deraBassiBike } from "./dera-bassi-bike";
 import { dhakoliCharges } from "./dhakoli";
 import { dharamshalaGuide } from "./dharamshala";
+import { eWayBillHousehold } from "./e-way-bill";
 import { kangraGuide } from "./kangra";
 import { kitchenPacking } from "./kitchen";
 import { localVsIntercity } from "./local-vs-intercity";
@@ -52,6 +53,7 @@ export const BLOG_CONTENT: BlogContent[] = [
 
   /* Tricity guides */
   mohaliVsChandigarh,
+  eWayBillHousehold,
   panchkulaCharges,
   panchkulaChoose,
   zirakpurPrice,

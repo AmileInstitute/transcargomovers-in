@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { HERO } from "./images";
 import { priceBlock } from "./pricing";
 import type { CityContent } from "./types";
@@ -158,6 +159,10 @@ export const mohali: CityContent = {
             "Tell us the floor and lift details at both ends when you ask for the quote.",
             "Keep an ID ready for gate entry at the new society.",
             "Carry valuables, documents and a day-one bag with you, not in the truck.",
+            <>
+              Moving in from Chandigarh? No e-way bill is needed; here are{" "}
+              <A href={blogHref("e-way-bill-household")}>the papers a household truck carries from Chandigarh</A>.
+            </>,
           ],
         },
         {
