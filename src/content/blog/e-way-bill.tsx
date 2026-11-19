@@ -143,7 +143,14 @@ export const eWayBillHousehold: BlogContent = {
             },
             {
               title: "Shop stock and office goods",
-              text: "Stock for sale, office computers and machinery are business goods, so the normal ₹50,000 rule applies and the business generates the bill. Keep them off the household packing list.",
+              text: (
+                <>
+                  Stock for sale, office computers and machinery are business goods, so the normal ₹50,000 rule
+                  applies and the business generates the bill. Keep them off the household packing list. Moving a
+                  whole office? See{" "}
+                  <A href={blogHref("weekend-office-move")}>the papers and plan for an IT Park office move</A>.
+                </>
+              ),
             },
             {
               title: "Gold and jewellery",

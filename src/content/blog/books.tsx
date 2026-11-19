@@ -186,7 +186,8 @@ export const booksDocuments: BlogContent = {
             </>,
             <>
               In an office, scan the active files your team will need in the first week, so work does not wait for
-              cartons to be opened.
+              cartons to be opened. For the rest of a weekend office move, from lift slots to servers, follow{" "}
+              <A href={blogHref("weekend-office-move")}>the 48-hour plan for an office in Chandigarh IT Park</A>.
             </>,
           ],
         },

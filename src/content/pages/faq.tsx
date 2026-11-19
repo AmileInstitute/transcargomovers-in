@@ -48,6 +48,11 @@ export const GROUPS: Group[] = [
         more: { href: "/request-quote", text: "Ask for a same-day quote" },
       },
       {
+        q: "Can you shift an office over a weekend?",
+        a: "Yes. Packing can start on Friday evening once your IT team has shut the systems down, and the office is moved, set up and ready for testing by Sunday, so staff start work on Monday. Tell us the building's permitted hours for goods movement when you ask for the quote.",
+        more: { href: blogHref("weekend-office-move"), text: "A 48-hour plan for an IT Park office move" },
+      },
+      {
         q: "Are the survey and the quote free?",
         a: "Yes. Seeing your goods and preparing a written quote costs nothing, and you are under no obligation to book after receiving it.",
         more: { href: "/working-process", text: "What happens at each stage of a move" },

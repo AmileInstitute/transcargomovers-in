@@ -17,7 +17,7 @@ import type { Block, Section } from "@/content/types";
 import { BLOG_CATEGORIES, BLOG_POSTS, postPath } from "./blog";
 import { BRANCHES, branchForPage } from "./branches";
 import { CITIES, REGIONS, cityBySlug, citiesIn } from "./cities";
-import { SITE_UPDATED } from "./seo";
+import { LIVE_ROUTES, SITE_UPDATED } from "./seo";
 import {
   FAQS,
   HEAD_OFFICE,
@@ -38,7 +38,7 @@ import {
  * following llmstxt.org:
  *
  * - /llms.txt       a short, curated map: who we are, key facts, and every page with a one-line summary.
- * - /llms-full.txt  the full text of all 68 pages in one file, in the same order.
+ * - /llms-full.txt  the full text of every page in one file, in the same order.
  *
  * Both are built from the same content files as the pages themselves, so they can never
  * drift from what the site says or list a page that does not exist.
@@ -429,7 +429,7 @@ export function llmsTxt() {
     "",
     "## Optional",
     "",
-    entry("Full text of every page", "/llms-full.txt", "All 68 pages as Markdown in one file, for loading the whole site at once."),
+    entry("Full text of every page", "/llms-full.txt", `All ${LIVE_ROUTES.length} pages as Markdown in one file, for loading the whole site at once.`),
     entry("Guides index", "/blog", byPath("/blog").summary),
     entry("XML sitemap", "/sitemap.xml", "Every URL with its last-modified date."),
     "",

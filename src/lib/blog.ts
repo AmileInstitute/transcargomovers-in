@@ -134,6 +134,13 @@ export const BLOG_POSTS: BlogPost[] = [
     also: "/household-shifting-services",
   },
   {
+    slug: "weekend-office-move-chandigarh-it-park",
+    category: "Tricity guides",
+    title: "Weekend Office Move in Chandigarh IT Park: 48-Hour Plan",
+    target: "/office-shifting-services",
+    also: "/mohali",
+  },
+  {
     slug: "packers-and-movers-panchkula-reviews-and-charges-2026",
     category: "Tricity guides",
     title: "Packers and Movers Panchkula Reviews and Charges 2026",

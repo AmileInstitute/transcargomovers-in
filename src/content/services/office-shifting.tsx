@@ -152,7 +152,13 @@ export const officeShifting: ServiceContent = {
           items: [
             {
               title: "Move outside working hours",
-              text: "An evening or weekend move means your team leaves one office on Friday and walks into the other on Monday. Ask for this at the quote stage.",
+              text: (
+                <>
+                  An evening or weekend move means your team leaves one office on Friday and walks into the other on
+                  Monday. Ask for this at the quote stage, and see{" "}
+                  <A href={blogHref("weekend-office-move")}>an hour-by-hour weekend plan for an IT Park office</A>.
+                </>
+              ),
             },
             {
               title: "Shift in phases",

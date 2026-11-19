@@ -139,7 +139,13 @@ export const mohali: CityContent = {
             },
             {
               title: "Office moves after hours",
-              text: "For IT and corporate offices we plan the move from Friday evening, so desks and systems are in place at the new address by Monday morning.",
+              text: (
+                <>
+                  For IT and corporate offices we plan the move from Friday evening, so desks and systems are in place
+                  at the new address by Monday morning. Here is{" "}
+                  <A href={blogHref("weekend-office-move")}>the Friday-to-Monday plan for a move from Chandigarh IT Park</A>.
+                </>
+              ),
             },
           ],
         },
