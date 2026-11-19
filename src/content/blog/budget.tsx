@@ -25,7 +25,7 @@ export const budgetMove: BlogContent = {
   h1: "Moving on a budget: shifting in Chandigarh under ₹10,000",
   lead: "A PG room, a 1 RK, a 1 BHK and a lightly furnished 2 BHK can all be moved inside the Chandigarh tricity for less than ₹10,000. A room costs about ₹1,500 to ₹4,000 and a 1 BHK about ₹4,000 to ₹8,000, so they fit easily. A 2 BHK runs ₹7,000 to ₹12,000, and for that flat the tactics below decide which side of ₹10,000 you land on.",
   excerpt: "Which small moves fit under ₹10,000 in the tricity, what pushes them over, and the tactics that keep the bill down.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/household-shifting.webp",
     alt: "Two Trans Cargo movers in navy uniforms carrying packed cartons through an apartment",

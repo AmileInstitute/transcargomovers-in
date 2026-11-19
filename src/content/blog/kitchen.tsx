@@ -33,7 +33,7 @@ export const kitchenPacking: BlogContent = {
   lead: "Pack the kitchen over five to seven days: rarely used utensils and glass first, everyday steel last, and the fridge switched off 24 hours before the truck comes. The LPG cylinder never goes in the moving truck. Sort it out with your gas distributor, who will update your address, give you a transfer voucher or take the cylinder back against a termination voucher, depending on where you are moving.",
   excerpt:
     "A week-long plan for an Indian kitchen: steel and glass, pressure cookers, the mixer-grinder, the gas connection, the fridge and the masala dabba.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/packing-moving.webp",
     alt: "Trans Cargo packer wrapping a ceramic vase in bubble wrap",

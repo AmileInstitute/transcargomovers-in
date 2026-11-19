@@ -32,7 +32,7 @@ export const zirakpurPrice: BlogContent = {
   lead: "Inside Zirakpur, room or PG shifting costs about ₹1,500 to ₹4,000, a 1 BHK flat ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, and the same bands apply to moves to Chandigarh, Mohali or Panchkula. A household move to another city in Punjab, Haryana or Himachal costs about ₹9,000 to ₹24,000. In Zirakpur the floor, the lift and the traffic move the price more than the kilometres do.",
   excerpt:
     "Zirakpur moving rates by home size and route, where a tower flat lands in each band, and the floor, lift and traffic details that change the price.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/truck-side.webp",
     alt: "Navy and white Trans Cargo moving truck on a highway near the Shivalik hills",

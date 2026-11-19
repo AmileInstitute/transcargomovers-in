@@ -32,7 +32,7 @@ export const dharamshalaGuide: BlogContent = {
   lead: "A move to Dharamshala is planned around two things: the rain, which tops 3,000 mm a year and peaks in July and August, and the 600 m climb from the lower town to McLeod Ganj, where trucks are off the bypass from 6 pm. Pick October or November if you can, pack for a full day of hill road, and get a quote that says how the goods reach the door. A 1 BHK within Dharamshala costs about ₹6,000 to ₹15,000.",
   excerpt:
     "Rain-proofing your home, packing for the hill road, getting goods up to McLeod Ganj and the questions to ask a mover before a Dharamshala move.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/truck-highway.webp",
     alt: "Trans Cargo truck on a highway through the hills",

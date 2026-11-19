@@ -31,7 +31,7 @@ export const baddiGuide: BlogContent = {
   lead: "Before you book movers for a job in Baddi, ask HR four things: how much of the move the company pays, how many quotes it wants, whether it pays the mover directly or reimburses you, and which documents the claim needs. Collect those documents on the day, not afterwards. Then plan the first month around the joining date, the summer heat and the slow evening traffic on NH-105.",
   excerpt:
     "What to ask HR about a company-paid move to Baddi, the papers to collect, where plant staff live, what to bring and a week-by-week first month.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/survey.webp",
     alt: "Trans Cargo moving consultant planning a move with a homeowner in her living room",

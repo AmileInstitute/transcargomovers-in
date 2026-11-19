@@ -41,7 +41,7 @@ export const damageClaim: BlogContent = {
   h1: "How to file a claim if goods are damaged during shifting",
   lead: "Check every item before you sign the delivery receipt, write any damage on the receipt itself, photograph it with the packing still around it, and report it to the mover in writing the same day. If you bought transit insurance, the insurer sends a surveyor and decides on the claim. If the mover or insurer does not settle, you can call the National Consumer Helpline on 1915 and then file a complaint on the e-Jagriti portal, free of fee for most house moves.",
   excerpt: "What to do from the moment a damaged carton is opened: proof, written notice, the insurance survey, and the consumer helpline and commission if a claim stalls.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/packing-moving.webp",
     alt: "Trans Cargo packer wrapping a ceramic vase in bubble wrap",

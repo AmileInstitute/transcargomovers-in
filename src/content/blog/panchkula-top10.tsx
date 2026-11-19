@@ -28,7 +28,7 @@ export const panchkulaChoose: BlogContent = {
   lead: "The surest way to choose packers and movers in Panchkula is to put the same ten checks to every company on your shortlist. Ask whether they know your sector, how they handle kothi staircases and Sector 20 lifts, whether they will survey the home, and whether the quote, insurance and storage terms come in writing. A mover who answers all ten clearly is a safe choice.",
   excerpt:
     "Ten Panchkula-specific checks for picking a mover: sectors, kothi stairs, society lifts, the survey, the written quote, insurance and storage.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/survey.webp",
     alt: "Trans Cargo moving consultant planning a move with a homeowner in her living room",

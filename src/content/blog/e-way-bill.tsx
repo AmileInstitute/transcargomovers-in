@@ -43,7 +43,7 @@ export const eWayBillHousehold: BlogContent = {
   lead: `No. Used household goods need no e-way bill when you shift from Chandigarh to Mohali or Panchkula, whatever they are worth. GST Rule 138(14) lists "used personal and household effects" among goods that never need one, so a family move across the tricity border is exempt. The truck still carries a packing list, the mover's consignment note and your signed self-declaration. Only new goods with a shop invoice over ₹50,000 follow the normal e-way bill rule.`,
   excerpt:
     "Used household goods need no e-way bill on a Chandigarh, Mohali or Panchkula move. The papers the truck should carry, the exceptions, and room, 1 BHK and 2 BHK costs.",
-  updated: "2026-11-17",
+  updated: "2026-11-17T09:53:00+05:30",
   image: {
     src: "/images/movers-sofa.webp",
     alt: "Two Trans Cargo movers carrying a stretch-wrapped sofa to the moving truck",

@@ -7,6 +7,7 @@ import { SectionHeading, cx } from "@/components/ui";
 import { tone } from "@/components/page/Sections";
 import { BLOG_CONTENT } from "@/content/blog";
 import { BLOG_BASE, BLOG_CATEGORIES, BLOG_POSTS, postPath } from "@/lib/blog";
+import { displayDateTime } from "@/lib/date";
 import { breadcrumbNode, graph, itemListNode, webPageNode } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -84,6 +85,9 @@ export default function BlogIndex() {
                         {content.h1}
                       </h3>
                       <p className="mt-2 text-[0.84rem] leading-relaxed text-muted sm:text-[0.92rem]">{content.excerpt}</p>
+                      <p className="mt-auto pt-3 text-[0.74rem] text-muted sm:pt-4 sm:text-[0.8rem]">
+                        Updated <time dateTime={content.updated}>{displayDateTime(content.updated)}</time>
+                      </p>
                     </div>
                   </Link>
                 </li>

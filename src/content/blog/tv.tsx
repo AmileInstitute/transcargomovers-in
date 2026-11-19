@@ -30,7 +30,7 @@ export const tvPacking: BlogContent = {
   lead: "Unplug and photograph every cable, take the TV off its wall bracket or stand with two people, and pack it in its original box or a rigid custom carton with foam over the screen. It must travel upright, never lying flat, because a flat panel bends under its own weight on a bumpy road. Switch it on and test every input before you sign the delivery note.",
   excerpt:
     "Wall-mounted or on a stand, in the original box or a custom carton: how to move a flat TV, soundbar and subwoofer, and what to check before you sign.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/household-shifting.webp",
     alt: "Two Trans Cargo movers in navy uniforms carrying packed cartons through an apartment",

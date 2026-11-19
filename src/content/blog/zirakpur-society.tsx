@@ -35,7 +35,7 @@ export const zirakpurSociety: BlogContent = {
   lead: "In a Zirakpur high-rise, most moving-day delays start in the society: a missing NOC or no-dues letter, a lift nobody booked, a truck with nowhere to stand, or a move that runs past the permitted hours. Every society sets its own rules, so get them in writing from the office first, then hire packers and movers who have worked inside those rules before.",
   excerpt:
     "Moving in or out of a Zirakpur society: the NOC, dues, lift booking, move hours, parking and deposits, and the questions that show whether a mover has done it before.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/household-shifting.webp",
     alt: "Two Trans Cargo movers in navy uniforms carrying packed cartons through an apartment",

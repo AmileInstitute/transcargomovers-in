@@ -7,6 +7,7 @@ import { ButtonLink } from "@/components/ui";
 import type { BlogContent } from "@/content/blog/types";
 import { BLOG_BASE, BLOG_POSTS, postPath, type BlogPost } from "@/lib/blog";
 import { cityBySlug } from "@/lib/cities";
+import { displayDateTime } from "@/lib/date";
 import { breadcrumbNode, blogPostingNode, faqNode, graph, webPageNode } from "@/lib/schema";
 import { SERVICES } from "@/lib/site";
 import Blocks from "./Blocks";
@@ -14,10 +15,6 @@ import Breadcrumbs from "./Breadcrumbs";
 import FaqList from "./FaqList";
 import JsonLd from "./JsonLd";
 import RelatedLinks from "./RelatedLinks";
-
-/** Display date, e.g. "13 November 2026". */
-const longDate = (iso: string) =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 /** What the post's main money page is, for the "next step" box at the end of the article. */
 function nextStep(target: string): { title: string; text: string; label: string } {
@@ -115,7 +112,7 @@ export default function BlogArticle({
                 {content.lead}
               </p>
               <p className="mt-4 text-[0.78rem] text-muted sm:mt-6 sm:text-[0.84rem]">
-                By the Trans Cargo team · Updated <time dateTime={content.updated}>{longDate(content.updated)}</time>
+                By the Trans Cargo team · Updated <time dateTime={content.updated}>{displayDateTime(content.updated)}</time>
               </p>
             </div>
           </div>

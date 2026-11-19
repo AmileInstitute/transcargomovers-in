@@ -37,7 +37,7 @@ export const bestSectors: BlogContent = {
   h1: "Best sectors in Chandigarh for families and students",
   lead: "Pick a Chandigarh sector by what you will travel to every day. Students at Panjab University mostly live in and around Sectors 14 and 15, or in the PG-heavy Sectors 22 and 32 to 36. Families usually choose the low-density northern sectors near the school cluster in Sector 26, Carmel Convent in 9B and the hospitals in Sectors 12 and 32. This guide maps what is where, with a table to compare.",
   excerpt: "Which sectors are near Panjab University, PGIMER, GMCH, the big schools and the IT Park, and what moving into each one involves.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/doorstep.webp",
     alt: "Trans Cargo mover handing a sealed carton to a couple at the door of their new home",

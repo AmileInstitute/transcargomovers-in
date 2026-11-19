@@ -36,7 +36,7 @@ export const panchkulaCharges: BlogContent = {
   lead: "A local move in Panchkula costs about ₹1,500 to ₹4,000 for a room, ₹3,500 to ₹8,000 for a 1 BHK and ₹6,500 to ₹15,000 for a 2 or 3 BHK, and moves to Chandigarh, Mohali or Zirakpur fall in the same bands. Where you land inside a band depends mostly on the house: a second-floor kothi set costs more to clear than a Sector 20 flat with a working lift.",
   excerpt:
     "Panchkula moving costs for 2026 by home size and house type, moves across the tricity and towards Morni, and how to tell a useful review from a planted one.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/quote-mover-boxes.webp",
     alt: "Trans Cargo mover carrying cartons up the ramp into a moving truck",

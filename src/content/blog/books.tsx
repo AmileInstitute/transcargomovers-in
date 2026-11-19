@@ -32,7 +32,7 @@ export const booksDocuments: BlogContent = {
   lead: "Pack books in small cartons kept under about 15 to 18 kg, hardbacks standing with the spine against the side and paperbacks flat. Carry property papers, certificates and passports yourself in one waterproof folder; they never go in the truck. Office files travel in numbered, sealed cartons listed on an index sheet, so every file returns to the right cabinet and nothing confidential is opened on the way.",
   excerpt:
     "Small cartons for books, a carry-yourself folder for the papers that matter, and a numbering and index system for office records.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/office-shifting.webp",
     alt: "Trans Cargo movers carrying a bubble-wrapped office chair and a carton through an office during relocation",

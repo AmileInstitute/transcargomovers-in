@@ -32,7 +32,7 @@ export const movingPlants: BlogContent = {
   h1: "How to move plants when you shift house: dos and don'ts",
   lead: "Move your plants last and unpack them first. Water them two or three days before the move, not on the day, swap clay pots for light plastic ones, and carry the plants you care about in your own car rather than the truck. In May and June keep them out of a parked car, and in winter, when moving to a hill town, wrap them and keep them above about 10°C.",
   excerpt: "Two weeks of prep, car or truck, and how to get potted plants through Chandigarh's summer and a hill-town winter.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/quote-mover-boxes.webp",
     alt: "Trans Cargo mover carrying cartons up the ramp into a moving truck",

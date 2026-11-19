@@ -22,7 +22,7 @@ export const costGuide: BlogContent = {
   h1: "Packers and movers charges in Chandigarh: what a move really costs",
   lead: "A local move inside the Chandigarh tricity costs about ₹4,000 to ₹8,000 for a 1 BHK, ₹7,000 to ₹12,000 for a 2 BHK, ₹10,000 to ₹16,000 for a 3 BHK and ₹15,000 to ₹22,000 for a 4 BHK or villa. Moving to another city starts at about ₹8,000 and rises with distance. This guide explains what sits inside those numbers and why two quotes for the same home can be thousands apart.",
   excerpt: "Local rates by home size, intercity prices, what a quote includes and the things that push a Chandigarh bill up.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/survey.webp",
     alt: "Trans Cargo moving consultant planning a move with a homeowner in her living room",

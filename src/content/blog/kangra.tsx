@@ -34,7 +34,7 @@ export const kangraGuide: BlogContent = {
   lead: "The best months for a household move to Kangra are October and November, when the Gaggal weather station records barely 11 mm of rain a month, against more than 600 mm in July and over 800 mm in August. Kangra gets no snow, so winter is a fair second choice. Many people fly into Gaggal airport while their goods come about 237 km by road from Chandigarh, which works well if the flight and the truck are timed together.",
   excerpt:
     "When to move to Kangra, how to fly in while your goods come by road, which papers to carry and what to sort out in the first week.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/doorstep.webp",
     alt: "Trans Cargo mover handing a sealed carton to a couple at the door of their new home",

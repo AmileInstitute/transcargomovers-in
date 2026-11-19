@@ -33,7 +33,7 @@ export const nalagarhGuide: BlogContent = {
   lead: "If you are moving to Nalagarh for a job in the Baddi-Barotiwala-Nalagarh industrial belt, choose your house by its distance from the plant gate. The 17 km of NH-105 between Nalagarh and Baddi is still being four-laned and can take over an hour in the evening. Rent near your work, bring only what you need for the first year or two, and load in the morning.",
   excerpt:
     "Where to live, how the NH-105 commute works, what to bring and what to buy locally when you move to Nalagarh for an industrial job.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/quote-mover-boxes.webp",
     alt: "Trans Cargo mover carrying cartons up the ramp into a moving truck",

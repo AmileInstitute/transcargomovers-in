@@ -33,7 +33,7 @@ export const beforeHiring: BlogContent = {
   h1: "10 things to do before hiring packers and movers in Chandigarh",
   lead: "Before you call any mover, fix your dates, cut what you will not take, list and measure what is left, and check the moving rules at both buildings. Then start the address changes for electricity, gas, Aadhaar, bank and vehicle papers, and set aside the documents and valuables that will travel with you. With those ten steps done, the quote you get is accurate and moving day has fewer surprises.",
   excerpt: "The ten things to sort out yourself before calling movers in Chandigarh, from measuring the sofa to transferring the gas connection.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/survey.webp",
     alt: "Trans Cargo moving consultant planning a move with a homeowner in her living room",

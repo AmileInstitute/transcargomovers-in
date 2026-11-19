@@ -33,7 +33,7 @@ export const dhakoliCharges: BlogContent = {
   lead: "A move within Dhakoli costs about ₹1,500 to ₹4,000 for a room or PG, ₹3,500 to ₹8,000 for a 1 BHK and ₹6,500 to ₹15,000 for a 2 or 3 BHK. Moves from Dhakoli to Panchkula, Chandigarh, Mohali or the rest of Zirakpur fall in the same bands, because the drive is short and most of the bill is packing and labour.",
   excerpt:
     "Dhakoli moving charges for rooms and flats, what a short move's bill is made of, routes to Panchkula, Chandigarh and Mohali, and costs tenants should plan for.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/packing-moving.webp",
     alt: "Trans Cargo packer wrapping a ceramic vase in bubble wrap",

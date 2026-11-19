@@ -29,7 +29,7 @@ export const offSeason: BlogContent = {
   h1: "The cheapest time to move in Chandigarh, month by month",
   lead: "The cheapest and easiest time to shift in Chandigarh is a mid-month weekday in November, February or early March, when demand for movers is low and the weather is dry and mild. April to June, October and the last week of every month are the busy periods, and in summer prices can run 15 to 25 percent higher. The monsoon and the foggy weeks of winter are also quiet, but they need a little more planning.",
   excerpt: "A month-by-month calendar of moving demand and weather in Chandigarh, and how to book the quiet windows.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/team.webp",
     alt: "The Trans Cargo moving crew in navy uniforms standing in front of their moving truck in Chandigarh",

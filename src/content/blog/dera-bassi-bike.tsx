@@ -38,7 +38,7 @@ export const deraBassiBike: BlogContent = {
   lead: "To ship a bike or scooter from Dera Bassi, keep the RC, a valid insurance policy, a PUC certificate and your photo ID ready, run the tank nearly empty and photograph the bike before it is loaded. If you will keep it in another state for more than twelve months, you also need an NOC from the Punjab transport department and a new registration in that state. Because Dera Bassi sits where Punjab, Haryana and Chandigarh meet, even a short move can count as an interstate one.",
   excerpt:
     "Documents, NOC rules, fuel, packing and delivery checks for sending a bike or scooter to or from Dera Bassi, a Punjab town a few kilometres from Haryana.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/bike-transport.webp",
     alt: "Trans Cargo mover wrapping a motorcycle in bubble wrap and foam before bike transportation",

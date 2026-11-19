@@ -34,7 +34,7 @@ export const localVsIntercity: BlogContent = {
   h1: "Local vs intercity: when same-day shifting works from Chandigarh",
   lead: "A move inside the Chandigarh tricity is normally packed, carried and unloaded on the same day. Towns within about 100 km, such as Patiala, Baddi or Ludhiana, can often be done the same day too when the home is small and loading starts early. Further out, plan on next-day delivery to Delhi or Amritsar and several days for Jaipur, Mumbai or Bengaluru.",
   excerpt: "Which moves from Chandigarh finish the same day, typical delivery windows by route, and what decides whether a move runs on time.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/truck-highway.webp",
     alt: "Trans Cargo truck on a highway through the hills",

@@ -24,7 +24,7 @@ export const oneDay3bhk: BlogContent = {
   h1: "How we moved a 3 BHK in Chandigarh in one day",
   lead: "A full 3 BHK can be packed, loaded and on the road in one working day if the survey is done the evening before and the crew is big enough to pack and dismantle at the same time. On the Sector 35 job described here, seven people started at 6 am and the truck left at 2:30 pm. This post walks through that day hour by hour, and the things that would have stretched it to two.",
   excerpt: "Hour by hour, how a seven-person crew packed and loaded a Sector 35 3 BHK in a single day, and what makes that possible.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/household-shifting.webp",
     alt: "Two Trans Cargo movers in navy uniforms carrying packed cartons through an apartment",

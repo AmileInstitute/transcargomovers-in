@@ -24,7 +24,7 @@ export const bestQuote: BlogContent = {
   h1: "How to get the best quote from packers and movers near you",
   lead: "Get three quotes, each based on a survey of your home and the same list of goods, and compare them line by line with the template below. The best quote is the one that prices everything you are moving, in writing, at a fair rate, and it is not always the lowest total. Negotiate on scope and dates, and leave packing quality and insurance alone.",
   excerpt: "Survey versus phone estimates, what a full quote lists, a comparison template, and how to negotiate a moving price fairly.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/quote-mover-boxes.webp",
     alt: "Trans Cargo mover carrying cartons up the ramp into a moving truck",

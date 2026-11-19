@@ -24,7 +24,10 @@ export type BlogContent = {
   lead: string;
   /** One or two sentences for the card on the blog index. */
   excerpt: string;
-  /** ISO date (YYYY-MM-DD) of the last real update. */
+  /**
+   * Last real update, shown on the post and its card: "YYYY-MM-DDTHH:mm:ss+05:30" (India time),
+   * or a plain "YYYY-MM-DD" when the time is unknown (then only the date is shown).
+   */
   updated: string;
   image: { src: string; alt: string };
   sections: BlogSection[];

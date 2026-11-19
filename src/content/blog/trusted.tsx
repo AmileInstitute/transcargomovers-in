@@ -32,7 +32,7 @@ export const trustedMovers: BlogContent = {
   h1: "Trusted packers in Chandigarh: how to tell a fair mover from a moving scam",
   lead: "A trustworthy mover in Chandigarh has an office you can visit, a GST registration you can look up yourself, and a written quote that says what the price covers. Most moving scams reported in India follow one pattern: a quote well below everyone else's, an advance, and then the goods held on the truck until more money is paid. The checks below take about ten minutes and catch most of them before you pay anything.",
   excerpt: "How moving scams in India work, the red flags to look for, and four checks that tell a genuine Chandigarh mover from a fake one.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/team.webp",
     alt: "The Trans Cargo moving crew in navy uniforms standing in front of their moving truck in Chandigarh",

@@ -27,7 +27,7 @@ export const clothesPacking: BlogContent = {
   lead: "Sort every wardrobe first and move only what you will wear, then pack by person and by season: hanging clothes in wardrobe cartons, folded everyday wear in suitcases and medium cartons, and woollens washed and sealed in bags. Keep zari sarees and lehengas flat in cloth, away from plastic and vacuum bags. In the monsoon, line every carton and never pack anything that is even slightly damp.",
   excerpt:
     "Sorting wardrobes, choosing between cartons, suitcases and vacuum bags, packing ethnic wear and woollens, and keeping clothes dry in a Chandigarh monsoon.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/doorstep.webp",
     alt: "Trans Cargo mover handing a sealed carton to a couple at the door of their new home",

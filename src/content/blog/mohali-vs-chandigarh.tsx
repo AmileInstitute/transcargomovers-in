@@ -33,7 +33,7 @@ export const mohaliVsChandigarh: BlogContent = {
   lead: "A local move in Chandigarh is usually a short trip between sector houses, floors and government or Housing Board flats, at about ₹4,000 to ₹8,000 for a 1 BHK. Mohali spreads further, from low-rise phases to high-rise societies on Airport Road, Aerocity and IT City, so the same 1 BHK runs about ₹4,000 to ₹10,000. Moving between the two cities is still a one-day local move, with some paperwork on the Punjab side.",
   excerpt:
     "Housing types, society rules, distances and prices compared for a local move in Mohali and in Chandigarh, and what changes when you move between them.",
-  updated: "2026-11-13",
+  updated: "2026-11-13T19:17:00+05:30",
   image: {
     src: "/images/truck-side.webp",
     alt: "Navy and white Trans Cargo moving truck on a highway near the Shivalik hills",
