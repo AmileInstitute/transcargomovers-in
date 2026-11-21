@@ -72,7 +72,10 @@ export const eWayBillHousehold: BlogContent = {
               The question comes up so often here because the tricity is three GST territories. Chandigarh is a
               Union Territory (GST code 04), Mohali, Zirakpur and Kharar are in Punjab (03), and Panchkula is in
               Haryana (06). A ten-minute drive is an interstate move on paper, so drivers, check points and even some
-              movers&apos; websites assume an e-way bill is needed. For used household goods it is not. When you{" "}
+              movers&apos; websites assume an e-way bill is needed. For used household goods it is not. A business is
+              different: an office moving across that line needs{" "}
+              <A href={blogHref("shifting-office-chandigarh")}>a fresh GST registration in the new state</A>. When
+              you{" "}
               <A href="/">hire packers and movers in Chandigarh</A> for a move across the border, the quote should
               carry no e-way bill charge.
             </>,

@@ -239,7 +239,11 @@ export const itParkOfficeMove: BlogContent = {
               Moving to Mohali&apos;s IT City or the Industrial Area phases follows the same plan with three changes.
               Book enough trucks to move in one round, because the run is longer. The e-way bill applies, since the
               goods enter Punjab. And GST registration is state-wise, so a business registered only in Chandigarh
-              needs a Punjab registration; start it weeks ahead.
+              needs a Punjab registration; start it weeks ahead, following{" "}
+              <A href={blogHref("shifting-office-chandigarh")}>
+                the GST steps for shifting an office from Chandigarh to Mohali
+              </A>
+              .
             </>,
             <>
               Ask the new building for the same permits and lift slots. Rates and areas are on our page for{" "}

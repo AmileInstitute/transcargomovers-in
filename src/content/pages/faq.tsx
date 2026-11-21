@@ -107,6 +107,11 @@ export const GROUPS: Group[] = [
         more: { href: blogHref("e-way-bill-household"), text: "E-way bill rules for a tricity house move" },
       },
       {
+        q: "Does my business need a new GST registration if the office moves from Chandigarh to Mohali?",
+        a: "Yes. Chandigarh and Punjab are separate GST territories, so the business registers afresh in Punjab and cancels its Chandigarh registration after the move. A move to Panchkula, in Haryana, works the same way. Your CA files the forms, and we plan the moving weekend around the date the new registration comes through.",
+        more: { href: blogHref("shifting-office-chandigarh"), text: "GST steps for an office leaving Chandigarh" },
+      },
+      {
         q: "How long does a local move take?",
         a: "Most local moves inside the Chandigarh tricity are packed, moved and delivered on the same day. A large house with full packing can take longer, and the timing is planned with you when the quote is prepared.",
         more: { href: "/working-process", text: "How a move runs from packing to delivery" },

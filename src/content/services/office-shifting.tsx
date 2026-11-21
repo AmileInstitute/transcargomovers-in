@@ -230,7 +230,14 @@ export const officeShifting: ServiceContent = {
             "Ask employees to clear their desks and take laptops and personal items home.",
             "Archive or shred old records instead of paying to move them.",
             "Keep cheque books, stamps, cash and drives with sensitive data with a responsible staff member.",
-            "Update your address with the bank, GST, vendors and your Google Business Profile.",
+            <>
+              Update your address with the bank, GST, vendors and your Google Business Profile. Leaving Chandigarh for
+              Mohali or Panchkula?{" "}
+              <A href={blogHref("shifting-office-chandigarh")}>
+                Your GST needs a new registration, not an address change
+              </A>
+              .
+            </>,
           ],
         },
         {

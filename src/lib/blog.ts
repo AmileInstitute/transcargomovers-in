@@ -141,6 +141,13 @@ export const BLOG_POSTS: BlogPost[] = [
     also: "/mohali",
   },
   {
+    slug: "shifting-office-chandigarh-to-mohali-gst-new-registration",
+    category: "Tricity guides",
+    title: "Shifting Office From Chandigarh to Mohali: GST Registration",
+    target: "/office-shifting-services",
+    also: "/mohali",
+  },
+  {
     slug: "packers-and-movers-panchkula-reviews-and-charges-2026",
     category: "Tricity guides",
     title: "Packers and Movers Panchkula Reviews and Charges 2026",

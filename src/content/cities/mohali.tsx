@@ -169,6 +169,11 @@ export const mohali: CityContent = {
               Moving in from Chandigarh? No e-way bill is needed; here are{" "}
               <A href={blogHref("e-way-bill-household")}>the papers a household truck carries from Chandigarh</A>.
             </>,
+            <>
+              Moving your office from Chandigarh? Read{" "}
+              <A href={blogHref("shifting-office-chandigarh")}>why the business needs a Punjab GST registration</A>{" "}
+              before you book the move.
+            </>,
           ],
         },
         {

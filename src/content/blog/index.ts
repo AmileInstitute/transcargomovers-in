@@ -17,6 +17,7 @@ import { kitchenPacking } from "./kitchen";
 import { localVsIntercity } from "./local-vs-intercity";
 import { mohaliVsChandigarh } from "./mohali-vs-chandigarh";
 import { nalagarhGuide } from "./nalagarh";
+import { officeMoveGst } from "./office-move-gst";
 import { offSeason } from "./off-season";
 import { panchkulaCharges } from "./panchkula-charges";
 import { panchkulaChoose } from "./panchkula-top10";
@@ -56,6 +57,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   mohaliVsChandigarh,
   eWayBillHousehold,
   itParkOfficeMove,
+  officeMoveGst,
   panchkulaCharges,
   panchkulaChoose,
   zirakpurPrice,
