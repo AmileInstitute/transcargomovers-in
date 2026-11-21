@@ -7,15 +7,13 @@ import type { BlogContent } from "./types";
 /*
  * Sources (checked 2026-11-21):
  * - CGST Act, sections 22 and 25(1): a business registers in each State or Union Territory it supplies from.
- *   Section 25(4): registrations under one PAN in different states are distinct persons, so moving stock or assets
- *   between them is a supply (Schedule I, para 2). Section 45: final return (GSTR-10) within three months of cancellation.
  * - GST portal FAQ, Principal Place of Business (tutorial.gst.gov.in), FAQ 1: the principal place of business must be in
  *   the state where the registration is applied for.
- * - GST portal FAQ, Cancellation of Registration, FAQ 8 and 27: voluntary cancellation within 30 days of the event;
- *   FAQ 6: tax on stock is paid from the cash or credit ledger; FAQ 16: Form GST REG-16.
  * - CGST Rules, rule 19(1): amendment of core fields such as the principal place of business in REG-14 within 15 days.
- * - Notification 05/2026-Central Tax (26 Oct 2026): new REG-01 from 1 Nov 2026, revised REG-16 from 1 Dec 2026. The post
- *   names the forms but no portal screens, and tells the reader to have a CA check the current steps.
+ *   Cancellation of the old registration: Form GST REG-16 (GST portal FAQ, Cancellation of Registration).
+ * - The step-by-step GST section (REG-01 timing, overlap, asset transfer, REG-16 and GSTR-10 deadlines) was removed on
+ *   2026-11-21 at the owner's request, pending a CA review. Notification 05/2026-Central Tax changed REG-01 (1 Nov 2026)
+ *   and REG-16 (1 Dec 2026), so check the portal before adding steps back.
  * - GST state codes: Chandigarh 04, Punjab 03, Haryana 06.
  * - Punjab State Development Tax Act, 2018: ₹200 a month, deducted by the employer from eligible salaried staff.
  * - Companies Act 2013, section 13(4) and rule 30: moving a registered office to another state needs Regional Director
@@ -27,13 +25,11 @@ import type { BlogContent } from "./types";
  *   office in Mohali), YouTube and Instagram clips on GST address change, a Quora thread, the CBIC jurisdiction page,
  *   Justdial GST consultants in Mohali, Legal Suvidha (8 Jul 2026, INC-23), Office Khojo. The brief's 16 Nov check found
  *   generic address-change guides (CoFynd, cacpa.in, myHQ, SAG Infotech, Startup Movers) flagged "Missing: chandigarh
- *   mohali". None maps the three tricity GST territories to REG-14 or REG-01, gives the order (register, overlap, cancel),
- *   covers assets moving between two GSTINs, the Punjab development tax, or the move itself with costs. This post does.
+ *   mohali". None maps the three tricity GST territories to REG-14 or REG-01, covers the Punjab development tax, or the
+ *   move itself with costs. This post does.
  * - Length: about 1,000 words of article on request, plus the FAQ.
- * - GST section to be reviewed by a CA before publishing (brief).
  */
 const GST_FAQ_PPOB = "https://tutorial.gst.gov.in/userguide/registration/Principal_Place_of_Business.htm";
-const GST_FAQ_CANCEL = "https://tutorial.gst.gov.in/userguide/registration/Cancellation_of_Registration.htm";
 
 const chd = (size: string) => PRICING.find((p) => p.size === size)?.local ?? "";
 const tri = (label: string) => TRICITY_PRICES.find((p) => p.label === label)?.price ?? "";
@@ -51,12 +47,12 @@ export const officeMoveGst: BlogContent = {
   slug: "shifting-office-chandigarh-to-mohali-gst-new-registration",
   metaTitle: "Shifting Office From Chandigarh to Mohali: GST Registration",
   metaDescription:
-    "Shifting your office from Chandigarh to Mohali or Panchkula needs a new GST registration, not an address change. Steps, other licences and moving costs.",
+    "Shifting your office from Chandigarh to Mohali or Panchkula needs a new GST registration, not an address change. Other licences and moving costs.",
   h1: "Shifting Your Office From Chandigarh to Mohali or Panchkula? Your GST Needs a New Registration",
   lead: "Yes. Shifting your office from Chandigarh to Mohali needs a new GST registration in Punjab, not an address change on the one you have. GST registration is state-wise: Chandigarh is a Union Territory with its own GST code (04), Mohali, Zirakpur and Kharar are in Punjab (03), and Panchkula is in Haryana (06). So you apply afresh in Form GST REG-01 in the new state, run both registrations while you move, then cancel the Chandigarh one in REG-16. Only a move inside Chandigarh, or inside Punjab, is a simple amendment in REG-14.",
   excerpt:
-    "An office moving from Chandigarh to Mohali or Panchkula needs a fresh GST registration in the new state. The steps in order, the other licences to change, and room, 1 BHK and 2 BHK moving costs.",
-  updated: "2026-11-21T23:15:00+05:30",
+    "An office moving from Chandigarh to Mohali or Panchkula needs a fresh GST registration in the new state. Which form applies, the other licences to change, and room, 1 BHK and 2 BHK moving costs.",
+  updated: "2026-11-21T23:01:00+05:30",
   image: {
     src: "/images/truck-highway.webp",
     alt: "A closed container truck on a highway below green hills, the kind used to move office goods across the tricity",
@@ -101,52 +97,6 @@ export const officeMoveGst: BlogContent = {
       ],
     },
     {
-      id: "steps",
-      title: "GST registration steps when shifting office from Chandigarh to Mohali or Panchkula",
-      intro:
-        "Do these in order. The aim is a live GSTIN at the new office before its first invoice, and a clean close in Chandigarh after the last one.",
-      blocks: [
-        {
-          kind: "steps",
-          items: [
-            {
-              title: "Sign the new lease first",
-              text: "The REG-01 application needs proof of the new premises: the rent agreement, the owner's consent and a recent electricity or property tax bill. Collect them the day you sign.",
-            },
-            {
-              title: "Apply in REG-01 a month before the move",
-              text: "Apply on the GST portal for the new state, under the same PAN. Approval can take a few working days, or weeks if the officer queries the papers or visits the premises.",
-            },
-            {
-              title: "Run both GSTINs for a short overlap",
-              text: "Bill from the Chandigarh GSTIN until your last working day there, and from the new one from day one in Mohali or Panchkula. Ask vendors to bill the new number so your input tax credit lands there.",
-            },
-            {
-              title: "Treat assets and stock as a transfer",
-              text: "Two GSTINs under one PAN count as separate persons, so moving stock or office equipment between them is usually a taxable transfer. Your CA decides the invoice and the tax. An e-way bill travels with the truck if the goods are worth over ₹50,000.",
-            },
-            {
-              title: "Cancel the Chandigarh registration",
-              text: "Apply in REG-16 within 30 days of closing the Chandigarh office, with tax on any remaining stock paid. Then file the final return, GSTR-10, within three months of the cancellation.",
-            },
-          ],
-        },
-        {
-          kind: "text",
-          body: [
-            <>
-              The 30-day window and how tax on stock is settled are in the GST portal&apos;s{" "}
-              <A href={GST_FAQ_CANCEL} target="_blank" rel="noopener">
-                FAQ on cancellation of registration
-              </A>
-              . New versions of REG-01 and REG-16 came in from November and December 2026, so ask your CA to check the
-              current portal steps before you file.
-            </>,
-          ],
-        },
-      ],
-    },
-    {
       id: "other",
       title: "Other changes when shifting office from Chandigarh to Mohali or Panchkula",
       intro: "GST is the big one, but it is not the only record tied to a state.",
@@ -179,8 +129,8 @@ export const officeMoveGst: BlogContent = {
             </>,
             <>
               Two things change on a cross-border move. The run is longer, so book enough trucks to finish in one
-              trip. And the driver carries the asset list with the transfer invoice or challan your CA prepared, plus
-              the e-way bill where one applies.
+              trip. And the driver carries the asset list with the invoice or challan your CA prepares for the office
+              goods, plus an e-way bill if they are worth over ₹50,000.
             </>,
             <>
               Trans Cargo&apos;s rate for office shifting in the tricity is {words(OFFICE)}, set by office size, and
@@ -259,10 +209,6 @@ export const officeMoveGst: BlogContent = {
     {
       q: "Does an office moving from Chandigarh to Panchkula need a new GST registration?",
       a: "Yes. Panchkula is in Haryana (GST code 06), so the business applies for a Haryana registration in REG-01 and cancels its Chandigarh one once the move is complete.",
-    },
-    {
-      q: "When should I cancel my old Chandigarh GST registration?",
-      a: "After the last invoice from the Chandigarh office. Apply in REG-16 within 30 days of closing it, pay tax on any stock left, and file the final return, GSTR-10, within three months of the cancellation.",
     },
     {
       q: "How much does it cost to hire packers and movers in Chandigarh for room, 1 BHK and 2 BHK shifting?",

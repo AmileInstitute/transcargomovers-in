@@ -109,7 +109,7 @@ export const GROUPS: Group[] = [
       {
         q: "Does my business need a new GST registration if the office moves from Chandigarh to Mohali?",
         a: "Yes. Chandigarh and Punjab are separate GST territories, so the business registers afresh in Punjab and cancels its Chandigarh registration after the move. A move to Panchkula, in Haryana, works the same way. Your CA files the forms, and we plan the moving weekend around the date the new registration comes through.",
-        more: { href: blogHref("shifting-office-chandigarh"), text: "GST steps for an office leaving Chandigarh" },
+        more: { href: blogHref("shifting-office-chandigarh"), text: "Why an office leaving Chandigarh needs a new GST registration" },
       },
       {
         q: "How long does a local move take?",

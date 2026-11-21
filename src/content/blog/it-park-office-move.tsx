@@ -241,7 +241,7 @@ export const itParkOfficeMove: BlogContent = {
               goods enter Punjab. And GST registration is state-wise, so a business registered only in Chandigarh
               needs a Punjab registration; start it weeks ahead, following{" "}
               <A href={blogHref("shifting-office-chandigarh")}>
-                the GST steps for shifting an office from Chandigarh to Mohali
+                what changes for GST when an office moves from Chandigarh to Mohali
               </A>
               .
             </>,
