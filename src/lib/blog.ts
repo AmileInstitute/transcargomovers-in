@@ -148,6 +148,12 @@ export const BLOG_POSTS: BlogPost[] = [
     also: "/mohali",
   },
   {
+    slug: "shifting-shop-showroom-chandigarh-sector-market",
+    category: "Tricity guides",
+    title: "Shop Shifting in Chandigarh Sector Market: Night-Move Plan",
+    target: "/office-shifting-services",
+  },
+  {
     slug: "packers-and-movers-panchkula-reviews-and-charges-2026",
     category: "Tricity guides",
     title: "Packers and Movers Panchkula Reviews and Charges 2026",

@@ -122,7 +122,10 @@ export const officeMoveGst: BlogContent = {
           kind: "text",
           body: [
             <>
-              Book the move for the first weekend after the new GSTIN is approved. Our{" "}
+              Book the move for the first weekend after the new GSTIN is approved. Moving a shop or showroom instead?
+              Follow{" "}
+              <A href={blogHref("shifting-shop-showroom")}>the night-move plan for a sector market shop</A>. For an
+              office, our{" "}
               <A href={blogHref("weekend-office-move")}>Friday-to-Monday plan for an office in Chandigarh IT Park</A>{" "}
               works for any building: permits and service-lift slots at both ends, IT backup and shutdown on Friday
               evening, every desk labelled with its new code, and servers loaded last so they come off first.

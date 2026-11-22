@@ -176,7 +176,8 @@ export const bestSectors: BlogContent = {
               to buses. ISBT-43 in the south handles interstate buses, which helps anyone who travels to Delhi or
               Himachal often. The IT Park is at the other end of town, beside Sukhna Lake and reached from the
               Panchkula side, so people working there often live in Manimajra, Panchkula or the eastern sectors rather
-              than the south.
+              than the south. Moving a shop rather than a home in these markets? Follow{" "}
+              <A href={blogHref("shifting-shop-showroom")}>the night-move plan for a Chandigarh sector market shop</A>.
             </>,
           ],
         },

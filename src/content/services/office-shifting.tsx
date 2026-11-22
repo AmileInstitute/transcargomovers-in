@@ -27,7 +27,9 @@ export const officeShifting: ServiceContent = {
             </>,
             <>
               We move small startups, mid-sized corporate offices and large enterprises, as well as shops, showrooms
-              and clinics. If you need the move done after office hours or over a weekend, say so when you ask for the
+              and clinics; here is{" "}
+              <A href={blogHref("shifting-shop-showroom")}>a night-move plan for a shop in a Chandigarh sector market</A>
+              . If you need the move done after office hours or over a weekend, say so when you ask for the
               quote and we plan the crew and vehicles around it. Bigger offices can be shifted in phases, one
               department at a time.
             </>,

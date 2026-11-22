@@ -23,6 +23,7 @@ import { panchkulaCharges } from "./panchkula-charges";
 import { panchkulaChoose } from "./panchkula-top10";
 import { movingPlants } from "./plants";
 import { bestSectors } from "./sectors";
+import { shopShifting } from "./shop-shifting";
 import { trustedMovers } from "./trusted";
 import { tvPacking } from "./tv";
 import type { BlogContent } from "./types";
@@ -58,6 +59,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   eWayBillHousehold,
   itParkOfficeMove,
   officeMoveGst,
+  shopShifting,
   panchkulaCharges,
   panchkulaChoose,
   zirakpurPrice,

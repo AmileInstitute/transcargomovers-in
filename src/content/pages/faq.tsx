@@ -53,6 +53,11 @@ export const GROUPS: Group[] = [
         more: { href: blogHref("weekend-office-move"), text: "A 48-hour plan for an IT Park office move" },
       },
       {
+        q: "Can you shift a shop or showroom overnight?",
+        a: "Yes. We pack after closing time, load from the back lane or market parking at night and set up the racks, counters and stock before opening, so most shops lose one trading day or none. Tell us the hours your market allows goods to move when you ask for the quote.",
+        more: { href: blogHref("shifting-shop-showroom"), text: "A night-move plan for a sector market shop" },
+      },
+      {
         q: "Are the survey and the quote free?",
         a: "Yes. Seeing your goods and preparing a written quote costs nothing, and you are under no obligation to book after receiving it.",
         more: { href: "/working-process", text: "What happens at each stage of a move" },
