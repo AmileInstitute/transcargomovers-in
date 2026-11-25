@@ -103,7 +103,9 @@ export const localVsIntercity: BlogContent = {
             <>
               Hill routes run slower than the kilometres suggest. Shimla is only 116 km away, but the last stretch
               climbs, and the lanes at the house often need goods carried by hand. A large home going up there is
-              usually planned with an overnight halt.
+              usually planned with an overnight halt. For Kullu and Manali the month matters as much as the
+              distance: see <A href={blogHref("best-time-to-move-to-kullu")}>which months to avoid on the Kullu–Manali
+              highway</A>.
             </>,
           ],
         },

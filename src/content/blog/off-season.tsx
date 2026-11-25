@@ -162,7 +162,9 @@ export const offSeason: BlogContent = {
               <A href="/warehousing-services">a few weeks of storage while you wait for a quieter date</A>. Weigh the
               storage charge against the saving before you choose this. For a sense of the base rates you are
               comparing against, see{" "}
-              <A href={blogHref("what-does-it-actually-cost")}>typical tricity rates for each home size</A>.
+              <A href={blogHref("what-does-it-actually-cost")}>typical tricity rates for each home size</A>. Moving
+              up to the hills instead? There the calendar runs on apple trucks and tourists, so check{" "}
+              <A href={blogHref("best-time-to-move-to-kullu")}>the best months to shift house to Kullu or Manali</A>.
             </>,
           ],
         },

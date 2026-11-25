@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { IMD_NORMALS, TOWN } from "./images";
 import { MANALI_PRICES, priceBlock } from "./pricing";
 import type { CityContent } from "./types";
@@ -170,7 +171,13 @@ export const manali: CityContent = {
             },
             {
               title: "Before the season, not during it",
-              text: "Hotel and café moves are easiest in October and November or in early spring, before the town fills with tourist traffic.",
+              text: (
+                <>
+                  Hotel and café moves are easiest in October and November or in early spring, before the town fills
+                  with tourist traffic. Here is{" "}
+                  <A href={blogHref("best-time-to-move-to-kullu")}>when not to book a Manali move, month by month</A>.
+                </>
+              ),
             },
             {
               title: "Frozen pipes and appliances",

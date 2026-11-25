@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { IMD_NORMALS, TOWN } from "./images";
 import { hillCostFactors } from "./pricing";
 import type { CityContent } from "./types";
@@ -209,7 +210,14 @@ export const kullu: CityContent = {
         {
           kind: "note",
           title: "When to book",
-          body: "Book about two weeks ahead for a move from Chandigarh or another state, so the date can be set around the road and the weather.",
+          body: (
+            <>
+              Book about two weeks ahead for a move from Chandigarh or another state, so the date can be set around
+              the road and the weather. Apple trucks and tourist traffic matter too: see{" "}
+              <A href={blogHref("best-time-to-move-to-kullu")}>the month-by-month moving calendar for the Kullu valley</A>
+              .
+            </>
+          ),
         },
       ],
     },

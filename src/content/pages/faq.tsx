@@ -58,6 +58,11 @@ export const GROUPS: Group[] = [
         more: { href: blogHref("shifting-shop-showroom"), text: "A night-move plan for a sector market shop" },
       },
       {
+        q: "When is the best time to move to Kullu or Manali?",
+        a: "Late October to about 20 December, or April to mid-May. Those weeks miss the monsoon, the July-to-October apple harvest that fills the Mandi–Kullu highway with fruit trucks, and the summer and New Year tourist rush in Manali. For a move between July and September, plan two spare days.",
+        more: { href: blogHref("best-time-to-move-to-kullu"), text: "A month-by-month calendar for the Kullu–Manali road" },
+      },
+      {
         q: "Are the survey and the quote free?",
         a: "Yes. Seeing your goods and preparing a written quote costs nothing, and you are under no obligation to book after receiving it.",
         more: { href: "/working-process", text: "What happens at each stage of a move" },

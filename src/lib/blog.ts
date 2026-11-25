@@ -216,6 +216,13 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Relocating to Baddi with Transcargo Packers and Movers Baddi",
     target: "/baddi",
   },
+  {
+    slug: "best-time-to-move-to-kullu-manali-apple-season",
+    category: "Himachal guides",
+    title: "Best Time to Shift House to Manali or Kullu: Month Guide",
+    target: "/kullu",
+    also: "/manali",
+  },
 ];
 
 export const postPath = (p: BlogPost) => `${BLOG_BASE}/${p.slug}`;

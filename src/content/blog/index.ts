@@ -14,6 +14,7 @@ import { eWayBillHousehold } from "./e-way-bill";
 import { itParkOfficeMove } from "./it-park-office-move";
 import { kangraGuide } from "./kangra";
 import { kitchenPacking } from "./kitchen";
+import { kulluManaliBestTime } from "./kullu-manali-best-time";
 import { localVsIntercity } from "./local-vs-intercity";
 import { mohaliVsChandigarh } from "./mohali-vs-chandigarh";
 import { nalagarhGuide } from "./nalagarh";
@@ -72,6 +73,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   kangraGuide,
   nalagarhGuide,
   baddiGuide,
+  kulluManaliBestTime,
 ];
 
 /* Build-time guard: every written post must match exactly one slug in the blog map, once. */
