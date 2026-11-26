@@ -12,6 +12,7 @@ import * as quotePage from "@/content/pages/request-quote";
 import * as testimonialPage from "@/content/pages/testimonial";
 import * as whyPage from "@/content/pages/why-choose-us";
 import * as processPage from "@/content/pages/working-process";
+import { ROUTE_PAGES, routeName } from "@/content/routes";
 import { SERVICE_PAGES } from "@/content/services";
 import type { Block, Section } from "@/content/types";
 import { BLOG_CATEGORIES, BLOG_POSTS, postPath } from "./blog";
@@ -261,6 +262,27 @@ function cityDocs(): Doc[] {
   });
 }
 
+function routeDocs(): Doc[] {
+  return ROUTE_PAGES.map((c) => ({
+    path: c.slug,
+    title: c.h1,
+    summary: c.metaDescription,
+    updated: c.updated,
+    body: [
+      `Route: ${routeName(c)}, about ${c.km} km by road. Town page: [${cityBySlug(c.to)?.name}](${abs(c.to)}).`,
+      c.lead,
+      points(c.points),
+      sectionsMd(c.sections),
+      `### Moving services on this route`,
+      clean(c.servicesIntro),
+      SERVICES.map((s) => `- [${s.title}](${abs(s.slug)})`).join("\n"),
+      faqsMd(c.faqs, c.faqTitle),
+    ]
+      .filter(Boolean)
+      .join("\n\n"),
+  }));
+}
+
 type InfoModule = {
   PATH: string;
   DESCRIPTION: string;
@@ -350,8 +372,8 @@ function blogDocs(): Doc[] {
   return [index, ...posts.map(post)];
 }
 
-/** Every page, in site order: home, services, towns by region, company pages, guides. */
-export const allDocs = (): Doc[] => [homeDoc(), ...serviceDocs(), ...cityDocs(), ...companyDocs(), ...blogDocs()];
+/** Every page, in site order: home, services, towns by region, routes, company pages, guides. */
+export const allDocs = (): Doc[] => [homeDoc(), ...serviceDocs(), ...cityDocs(), ...routeDocs(), ...companyDocs(), ...blogDocs()];
 
 /* ------------------------------------------------------------------ */
 /* The two files                                                       */
@@ -416,6 +438,9 @@ export function llmsTxt() {
       }),
       "",
     ]),
+    ...(ROUTE_PAGES.length
+      ? ["## Moving routes from Chandigarh", "", ...ROUTE_PAGES.map((r) => entry(r.h1, r.slug, r.metaDescription)), ""]
+      : []),
     "## About the company",
     "",
     ...company.map((p) => entry(byPath(p).title, p, byPath(p).summary)),
@@ -443,7 +468,7 @@ export function llmsFullTxt() {
     "",
     `> ${HOME_DESCRIPTION}`,
     "",
-    `This file holds the complete text of all ${docs.length} pages of ${SITE.url}, as Markdown, in site order: home, services, towns by region, company pages, then moving guides. Each page starts with a level-2 heading, its URL, a one-line summary and its last-updated date. A shorter index is at ${abs("/llms.txt")}.`,
+    `This file holds the complete text of all ${docs.length} pages of ${SITE.url}, as Markdown, in site order: home, services, towns by region, routes from Chandigarh, company pages, then moving guides. Each page starts with a level-2 heading, its URL, a one-line summary and its last-updated date. A shorter index is at ${abs("/llms.txt")}.`,
     "",
     "Key facts:",
     "",

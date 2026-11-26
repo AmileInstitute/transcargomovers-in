@@ -87,6 +87,27 @@ export function cityLinksForService(service: Service, cities: City[]): TextLink[
   }));
 }
 
+/**
+ * Route page -> every service ("car transport from Chandigarh to Kangra"). The anchor
+ * names the whole route, so it can never repeat a city page's or a hub page's wording.
+ */
+const ON_ROUTE: Record<string, string> = {
+  "/household-shifting-services": "house shifting from {from} to {to}",
+  "/office-shifting-services": "office relocation from {from} to {to}",
+  "/packing-moving-services": "packing services for a {from} to {to} move",
+  "/car-transportation-services": "car transport from {from} to {to}",
+  "/bike-transportation-services": "bike transport from {from} to {to}",
+  "/warehousing-services": "storage during a {from} to {to} move",
+  "/pet-moving-services": "pet relocation from {from} to {to}",
+};
+
+export function serviceLinksForRoute(from: string, to: City): TextLink[] {
+  return SERVICES.map((s) => ({
+    href: s.slug,
+    text: ON_ROUTE[s.slug].replace("{from}", from).replace("{to}", to.name),
+  }));
+}
+
 /** Capitalise the first letter of an anchor used at the start of a line. */
 export const sentenceCase = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -118,6 +139,7 @@ function validate() {
     }
     if (s.inCity.length < 4) problems.push(`${s.slug}: needs 4 inCity templates`);
     if (s.inCity.some((t) => !t.includes("{city}"))) problems.push(`${s.slug}: inCity template without {city}`);
+    if (!ON_ROUTE[s.slug]) problems.push(`${s.slug}: no route-page anchor in ON_ROUTE`);
   }
   if (problems.length) throw new Error(`Internal link data is invalid:\n- ${problems.join("\n- ")}`);
 }

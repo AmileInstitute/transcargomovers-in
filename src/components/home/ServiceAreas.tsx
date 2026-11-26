@@ -3,6 +3,18 @@ import Link from "next/link";
 import { HEAD_OFFICE, LOCATION_GROUPS, SITE, mapEmbed, mapsLink, officeAddress } from "@/lib/site";
 import { OfficeDetails } from "@/components/page/BranchOffice";
 import { SectionHeading, TextLink } from "@/components/ui";
+import { ROUTE_PAGES, routeName } from "@/content/routes";
+
+const CHIP =
+  "inline-flex h-10 items-center rounded-full bg-white px-3.5 text-[0.82rem] font-medium whitespace-nowrap text-ink sm:h-9 sm:px-4 sm:text-[0.86rem] shadow-[0_1px_2px_rgba(11,18,36,0.06)] transition-colors hover:bg-navy-800 hover:text-white";
+
+/** Region groups of town pages, then the route pages ("Chandigarh to Kangra"). */
+const GROUPS = [
+  ...LOCATION_GROUPS.map((g) => ({ title: g.region, links: g.places.map((p) => ({ href: p.slug, text: p.name })) })),
+  ...(ROUTE_PAGES.length
+    ? [{ title: "Popular routes from Chandigarh", links: ROUTE_PAGES.map((r) => ({ href: r.slug, text: routeName(r) })) }]
+    : []),
+];
 
 export default function ServiceAreas() {
   return (
@@ -32,17 +44,14 @@ export default function ServiceAreas() {
 
           <div className="min-w-0 rounded-2xl bg-mist p-4 sm:rounded-[var(--radius-card)] sm:p-8 lg:col-span-7">
             <div className="space-y-2.5 sm:space-y-7">
-              {LOCATION_GROUPS.map((g) => (
-                <div key={g.region}>
-                  <h3 className="text-[0.76rem] font-semibold tracking-tight text-ink/60 sm:text-[0.82rem]">{g.region}</h3>
+              {GROUPS.map((g) => (
+                <div key={g.title}>
+                  <h3 className="text-[0.76rem] font-semibold tracking-tight text-ink/60 sm:text-[0.82rem]">{g.title}</h3>
                   <ul className="mt-2 flex flex-wrap gap-2 max-sm:snap-row max-sm:[--snap-w:auto] sm:mt-3">
-                    {g.places.map((p) => (
-                      <li key={p.slug}>
-                        <Link
-                          href={p.slug}
-                          className="inline-flex h-10 items-center rounded-full bg-white px-3.5 text-[0.82rem] font-medium whitespace-nowrap text-ink sm:h-9 sm:px-4 sm:text-[0.86rem] shadow-[0_1px_2px_rgba(11,18,36,0.06)] transition-colors hover:bg-navy-800 hover:text-white"
-                        >
-                          {p.name}
+                    {g.links.map((l) => (
+                      <li key={l.href}>
+                        <Link href={l.href} className={CHIP}>
+                          {l.text}
                         </Link>
                       </li>
                     ))}

@@ -1,10 +1,11 @@
 import { CITY_PAGES } from "@/content/cities";
+import { ROUTE_PAGES, routeName } from "@/content/routes";
 import { SERVICE_PAGES } from "@/content/services";
 import { REGIONS, cityBySlug } from "@/lib/cities";
 import { OG_SIZE, OG_TYPE, ogAlt, ogImage, type OgCard } from "@/lib/og";
 import { SERVICES } from "@/lib/site";
 
-/** Share cards for the service and city pages (see src/lib/og.tsx). */
+/** Share cards for the service, city and route pages (see src/lib/og.tsx). */
 
 function card(slug: string): OgCard | null {
   const path = `/${slug}`;
@@ -20,11 +21,14 @@ function card(slug: string): OgCard | null {
     const region = REGIONS.find((r) => r.id === city.region)?.name ?? "";
     return { eyebrow: `${region} · ${city.km} km from Chandigarh`, title: cityContent.h1, photo: cityContent.image.src };
   }
+
+  const route = ROUTE_PAGES.find((c) => c.slug === path);
+  if (route) return { eyebrow: `${routeName(route)} · about ${route.km} km`, title: route.h1, photo: route.image.src };
   return null;
 }
 
 export function generateStaticParams() {
-  return [...SERVICE_PAGES, ...CITY_PAGES].map((c) => ({ slug: c.slug.slice(1) }));
+  return [...SERVICE_PAGES, ...CITY_PAGES, ...ROUTE_PAGES].map((c) => ({ slug: c.slug.slice(1) }));
 }
 
 export async function generateImageMetadata({ params }: { params: { slug: string } | Promise<{ slug: string }> }) {

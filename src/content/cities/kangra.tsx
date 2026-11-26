@@ -90,6 +90,11 @@ export const kangra: CityContent = {
               and in July 2025 the road near Purana Kangra was cut. If your move continues uphill, see{" "}
               <A href="/dharamshala">moving on uphill to Dharamshala and McLeod Ganj</A>.
             </>,
+            <>
+              For the whole trip from the tricity, with charges by home size, transit time and packing for the hill
+              road, see our{" "}
+              <A href="/packers-and-movers-chandigarh-to-kangra">Chandigarh to Kangra packers and movers guide</A>.
+            </>,
           ],
         },
       ],
@@ -127,7 +132,9 @@ export const kangra: CityContent = {
           body: [
             <>
               A move inside Kangra town is mostly about access and timing in the bazaar streets. A move from the
-              plains is mostly distance. For doctors and staff joining Tanda from another state, see{" "}
+              plains is mostly distance; here is{" "}
+              <A href="/packers-and-movers-chandigarh-to-kangra">what shifting from Chandigarh to Kangra costs, 1 BHK to 4 BHK</A>.
+              For doctors and staff joining Tanda from another state, see{" "}
               <A href="/household-shifting-services">long-distance house shifting to Himachal</A>, and{" "}
               <A href="/request-quote">get a written quote for your Kangra move</A>.
             </>,

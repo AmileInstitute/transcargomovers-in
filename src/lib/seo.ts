@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BLOG_CONTENT } from "@/content/blog";
 import { CITY_PAGES } from "@/content/cities";
+import { ROUTE_PAGES } from "@/content/routes";
 import { SERVICE_PAGES } from "@/content/services";
 import { BLOG_BASE } from "./blog";
 import { SERVICES, SITE } from "./site";
@@ -16,7 +17,7 @@ type Route = {
 };
 
 /** Last content update of the pages that have no date of their own. Bump it when they change. */
-export const SITE_UPDATED = "2026-11-25";
+export const SITE_UPDATED = "2026-11-26";
 
 const serviceImage = (slug: string) => SERVICES.find((s) => s.slug === slug)?.image;
 
@@ -43,6 +44,15 @@ export const LIVE_ROUTES: Route[] = [
       priority: 0.8,
       changeFrequency: "monthly",
       lastModified: SITE_UPDATED,
+      images: [p.image.src],
+    }),
+  ),
+  ...ROUTE_PAGES.map(
+    (p): Route => ({
+      path: p.slug,
+      priority: 0.8,
+      changeFrequency: "monthly",
+      lastModified: p.updated,
       images: [p.image.src],
     }),
   ),

@@ -13,6 +13,7 @@ import { breadcrumbNode, faqNode, graph, itemListNode, webPageNode } from "@/lib
 import { absoluteUrl, pageMetadata } from "@/lib/seo";
 import { SERVICES } from "@/lib/site";
 import { PATH, TITLE, DESCRIPTION, CRUMBS, FAQS, H1, LEAD } from "@/content/pages/location";
+import { ROUTE_PAGES, routeName } from "@/content/routes";
 
 export const metadata = pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 
@@ -138,12 +139,19 @@ export default function LocationPage() {
               vehicles and a written quote with no hidden charges.
             </p>
           </div>
-          <div className="min-w-0 lg:col-span-7">
+          <div className="min-w-0 space-y-7 lg:col-span-7 sm:space-y-12">
             <RelatedLinks
               title="Services available in every area"
               intro="Each service can be booked on its own or combined into one move."
               links={SERVICES.map((s) => serviceLink(s, PATH))}
             />
+            {ROUTE_PAGES.length > 0 && (
+              <RelatedLinks
+                title="Popular routes from Chandigarh"
+                intro="Charges, transit time and the road for our most-booked long-distance moves."
+                links={ROUTE_PAGES.map((r) => ({ href: r.slug, text: `Packers and movers from ${routeName(r)}` }))}
+              />
+            )}
           </div>
         </div>
       </section>

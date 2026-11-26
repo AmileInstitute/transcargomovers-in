@@ -59,7 +59,9 @@ export const kangraGuide: BlogContent = {
               This guide covers the parts people tend to leave late: the season, how you travel while the goods are
               on the road, and the paperwork at both ends. For the local side, including areas, access and how a
               quote is built, see{" "}
-              <A href="/kangra">household moves into Kangra town, Gaggal and Tanda</A>.
+              <A href="/kangra">household moves into Kangra town, Gaggal and Tanda</A>. For the trip itself, with
+              charges by home size and transit time, see{" "}
+              <A href="/packers-and-movers-chandigarh-to-kangra">door-to-door shifting from Chandigarh to Kangra</A>.
             </>,
           ],
         },
