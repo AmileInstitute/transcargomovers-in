@@ -1,9 +1,13 @@
 import { cityBySlug } from "@/lib/cities";
+import { chandigarhToDeraBassi } from "./chandigarh-to-dera-bassi";
 import { chandigarhToKangra } from "./chandigarh-to-kangra";
 import type { RouteContent } from "./types";
 
-/** Every route page that has been written. A page exists (and is in the sitemap) as soon as it is listed here. */
-export const ROUTE_PAGES: RouteContent[] = [chandigarhToKangra];
+/**
+ * Every route page that has been written, nearest first. A page exists (and is in the
+ * sitemap) as soon as it is listed here.
+ */
+export const ROUTE_PAGES: RouteContent[] = [chandigarhToDeraBassi, chandigarhToKangra];
 
 /** Route pages that end in a given town (for links from that town's page). */
 export const routesTo = (citySlug: string) => ROUTE_PAGES.filter((r) => r.to === citySlug);

@@ -102,7 +102,9 @@ export const deraBassi: CityContent = {
               For a home, the quote depends on volume, floor and distance. For a business, it depends on what is
               being moved: files and furniture are simple, while machines, stock and IT equipment need their own
               packing. Share a list or a few photos and we quote each part separately, so you can see what you are
-              paying for. <A href="/request-quote">Request a quote for Dera Bassi</A>.
+              paying for. Moving down from the city? See the{" "}
+              <A href="/packers-and-movers-chandigarh-to-dera-bassi">Chandigarh to Dera Bassi packers and movers charges</A>{" "}
+              by home size. <A href="/request-quote">Request a quote for Dera Bassi</A>.
             </>,
           ],
         },
@@ -122,7 +124,13 @@ export const deraBassi: CityContent = {
             },
             {
               title: "Highway timing",
-              text: "The Chandigarh–Ambala highway carries heavy truck traffic through the day. An early start gets your goods loaded and moving before it builds up.",
+              text: (
+                <>
+                  The Chandigarh–Ambala highway carries heavy truck traffic through the day. An early start gets your
+                  goods loaded and moving before it builds up; here is{" "}
+                  <A href="/packers-and-movers-chandigarh-to-dera-bassi">how a same-day shift from Chandigarh to Dera Bassi runs</A>.
+                </>
+              ),
             },
             {
               title: "On the way to Ambala and Delhi",
