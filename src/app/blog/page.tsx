@@ -23,6 +23,7 @@ const CATEGORY_INTRO: Record<(typeof BLOG_CATEGORIES)[number], string> = {
   "Packing and claims": "How to pack a kitchen, a TV, clothes, books and plants, and what to do if something breaks.",
   "Tricity guides": "Moving in Mohali, Panchkula, Zirakpur, Dhakoli and Dera Bassi.",
   "Himachal guides": "Moving up the hills: Dharamshala, Kangra, Nalagarh and Baddi.",
+  "Work and transfers": "Moving on a posting or a job transfer: road windows, entitlements and what to send.",
 };
 
 /** Written posts, in the order of the blog map, with their content. */

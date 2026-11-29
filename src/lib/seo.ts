@@ -17,7 +17,7 @@ type Route = {
 };
 
 /** Last content update of the pages that have no date of their own. Bump it when they change. */
-export const SITE_UPDATED = "2026-11-26";
+export const SITE_UPDATED = "2026-11-29";
 
 const serviceImage = (slug: string) => SERVICES.find((s) => s.slug === slug)?.image;
 

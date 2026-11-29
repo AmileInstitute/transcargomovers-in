@@ -181,7 +181,13 @@ export const manali: CityContent = {
             },
             {
               title: "Frozen pipes and appliances",
-              text: "In winter, drain washing machines and water purifiers fully before the move. Water left inside can freeze on the way up.",
+              text: (
+                <>
+                  In winter, drain washing machines and water purifiers fully before the move. Water left inside can
+                  freeze on the way up. Going on beyond Manali? Read{" "}
+                  <A href={blogHref("moving-household-goods-to-leh")}>how to send a household over the passes to Leh</A>.
+                </>
+              ),
             },
             {
               title: "Vehicles",

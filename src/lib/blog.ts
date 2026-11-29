@@ -9,7 +9,13 @@
  * (Phase 6), after checking Search Console for what each post already ranks for.
  */
 
-export const BLOG_CATEGORIES = ["Costs and planning", "Packing and claims", "Tricity guides", "Himachal guides"] as const;
+export const BLOG_CATEGORIES = [
+  "Costs and planning",
+  "Packing and claims",
+  "Tricity guides",
+  "Himachal guides",
+  "Work and transfers",
+] as const;
 export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
 
 export type BlogPost = {
@@ -221,6 +227,15 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Himachal guides",
     title: "Best Time to Shift House to Manali or Kullu: Month Guide",
     target: "/kullu",
+    also: "/manali",
+  },
+
+  /* Work and transfers */
+  {
+    slug: "moving-household-goods-to-leh-ladakh-posting",
+    category: "Work and transfers",
+    title: "Moving Household Goods to Leh for a Posting: Road Windows",
+    target: "/household-shifting-services",
     also: "/manali",
   },
 ];

@@ -207,7 +207,13 @@ export const householdShifting: ServiceContent = {
             },
             {
               title: "To Himachal, Punjab and Haryana",
-              text: "Regular routes to Shimla, Solan, Baddi, Manali, Patiala and Ambala. Hill moves are planned around the road and the approach to your house.",
+              text: (
+                <>
+                  Regular routes to Shimla, Solan, Baddi, Manali, Patiala and Ambala. Hill moves are planned around the
+                  road and the approach to your house, and a posting further up needs its own calendar: here is{" "}
+                  <A href={blogHref("moving-household-goods-to-leh")}>when a household truck can reach Leh</A>.
+                </>
+              ),
             },
             {
               title: "Anywhere in India",

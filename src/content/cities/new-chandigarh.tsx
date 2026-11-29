@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { HERO } from "./images";
 import { priceBlock } from "./pricing";
 import type { CityContent } from "./types";
@@ -33,7 +34,9 @@ export const newChandigarh: CityContent = {
               Moving into a brand-new home has its own problems. Possession dates slip, the lift may not be
               commissioned, and fresh floors and paint are easy to mark. We plan for all three: the move date can be
               shifted or split with <A href="/warehousing-services">storage in between</A>, access is checked before
-              the day, and floors and door frames are protected during unloading.
+              the day, and floors and door frames are protected during unloading. Families coming back from a
+              posting often land here too; if yours is a hill station, see{" "}
+              <A href={blogHref("moving-household-goods-to-leh")}>the road windows for moving to and from Leh</A>.
             </>,
           ],
         },

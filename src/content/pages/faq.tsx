@@ -63,6 +63,11 @@ export const GROUPS: Group[] = [
         more: { href: blogHref("best-time-to-move-to-kullu"), text: "A month-by-month calendar for the Kullu–Manali road" },
       },
       {
+        q: "Can you move household goods to Leh for a posting?",
+        a: "Trucks reach Leh only while the passes are open: via Manali roughly from late May to October, and via Srinagar roughly from April to December. June and September are the easiest months. If you must join earlier, your goods can wait in storage in Chandigarh and follow once heavy vehicles are allowed through.",
+        more: { href: blogHref("moving-household-goods-to-leh"), text: "Road windows and what to send to Leh" },
+      },
+      {
         q: "Are the survey and the quote free?",
         a: "Yes. Seeing your goods and preparing a written quote costs nothing, and you are under no obligation to book after receiving it.",
         more: { href: "/working-process", text: "What happens at each stage of a move" },
