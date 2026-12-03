@@ -24,6 +24,7 @@ import { offSeason } from "./off-season";
 import { panchkulaCharges } from "./panchkula-charges";
 import { panchkulaChoose } from "./panchkula-top10";
 import { movingPlants } from "./plants";
+import { retireToTheHills } from "./retire-to-the-hills";
 import { bestSectors } from "./sectors";
 import { shopShifting } from "./shop-shifting";
 import { trustedMovers } from "./trusted";
@@ -75,6 +76,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   nalagarhGuide,
   baddiGuide,
   kulluManaliBestTime,
+  retireToTheHills,
 
   /* Work and transfers */
   lehLadakhPosting,

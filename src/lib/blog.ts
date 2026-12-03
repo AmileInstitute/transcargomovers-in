@@ -229,6 +229,13 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/kullu",
     also: "/manali",
   },
+  {
+    slug: "retiring-from-chandigarh-to-the-hills-renting-buying-moving",
+    category: "Himachal guides",
+    title: "Retiring From Chandigarh to the Hills: Rent, Buy and Move",
+    target: "/palampur",
+    also: "/dharamshala",
+  },
 
   /* Work and transfers */
   {
