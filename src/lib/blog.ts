@@ -15,6 +15,7 @@ export const BLOG_CATEGORIES = [
   "Tricity guides",
   "Himachal guides",
   "Work and transfers",
+  "Storage",
 ] as const;
 export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
 
@@ -244,6 +245,15 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Moving Household Goods to Leh for a Posting: Road Windows",
     target: "/household-shifting-services",
     also: "/manali",
+  },
+
+  /* Storage */
+  {
+    slug: "flat-possession-delayed-where-to-keep-household-goods",
+    category: "Storage",
+    title: "Flat Possession Delayed? Where to Keep Your Household Goods",
+    target: "/warehousing-services",
+    also: "/new-chandigarh",
   },
 ];
 

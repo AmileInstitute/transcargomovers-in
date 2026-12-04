@@ -24,6 +24,7 @@ import { offSeason } from "./off-season";
 import { panchkulaCharges } from "./panchkula-charges";
 import { panchkulaChoose } from "./panchkula-top10";
 import { movingPlants } from "./plants";
+import { possessionDelayedStorage } from "./possession-delayed-storage";
 import { retireToTheHills } from "./retire-to-the-hills";
 import { bestSectors } from "./sectors";
 import { shopShifting } from "./shop-shifting";
@@ -80,6 +81,9 @@ export const BLOG_CONTENT: BlogContent[] = [
 
   /* Work and transfers */
   lehLadakhPosting,
+
+  /* Storage */
+  possessionDelayedStorage,
 ];
 
 /* Build-time guard: every written post must match exactly one slug in the blog map, once. */

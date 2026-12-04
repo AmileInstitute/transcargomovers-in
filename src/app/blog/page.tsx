@@ -24,6 +24,7 @@ const CATEGORY_INTRO: Record<(typeof BLOG_CATEGORIES)[number], string> = {
   "Tricity guides": "Moving in Mohali, Panchkula, Zirakpur, Dhakoli and Dera Bassi.",
   "Himachal guides": "Moving up the hills: Dharamshala, Kangra, Nalagarh and Baddi.",
   "Work and transfers": "Moving on a posting or a job transfer: road windows, entitlements and what to send.",
+  Storage: "Keeping your goods safe between two homes: when storage beats extending the rent, and what to check.",
 };
 
 /** Written posts, in the order of the blog map, with their content. */
