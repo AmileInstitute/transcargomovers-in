@@ -201,7 +201,11 @@ export const householdShifting: ServiceContent = {
                 <>
                   Sector to sector in Chandigarh, or across to <A href="/mohali">Mohali</A>,{" "}
                   <A href="/panchkula">Panchkula</A> and <A href="/zirakpur">Zirakpur</A>. Usually packed and delivered
-                  on the same day.
+                  on the same day, timed around{" "}
+                  <A href={blogHref("truck-no-entry-timings")}>
+                    Chandigarh sector and tricity truck no-entry timings
+                  </A>
+                  .
                 </>
               ),
             },

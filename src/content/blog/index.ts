@@ -18,6 +18,7 @@ import { kulluManaliBestTime } from "./kullu-manali-best-time";
 import { lehLadakhPosting } from "./leh-ladakh-posting";
 import { localVsIntercity } from "./local-vs-intercity";
 import { mohaliVsChandigarh } from "./mohali-vs-chandigarh";
+import { truckNoEntryTimings } from "./truck-no-entry-timings";
 import { nalagarhGuide } from "./nalagarh";
 import { officeMoveGst } from "./office-move-gst";
 import { offSeason } from "./off-season";
@@ -60,6 +61,7 @@ export const BLOG_CONTENT: BlogContent[] = [
 
   /* Tricity guides */
   mohaliVsChandigarh,
+  truckNoEntryTimings,
   eWayBillHousehold,
   itParkOfficeMove,
   officeMoveGst,

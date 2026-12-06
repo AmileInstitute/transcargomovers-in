@@ -194,7 +194,11 @@ export const zirakpurPrice: BlogContent = {
               <A href={blogHref("how-much-do-packers-and-movers-charge-in-dhakoli")}>
                 Dhakoli shifting charges, railway crossing and all
               </A>{" "}
-              have a guide of their own.
+              have a guide of their own, and you can time loading around highway bans with our{" "}
+              <A href={blogHref("truck-no-entry-timings")}>
+                Chhat light-point and tricity truck no-entry schedule
+              </A>
+              .
             </>,
           ],
         },

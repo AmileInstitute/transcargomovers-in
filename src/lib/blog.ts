@@ -134,6 +134,13 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/mohali",
   },
   {
+    slug: "truck-no-entry-timings-house-shifting-chandigarh-mohali-zirakpur",
+    category: "Tricity guides",
+    title: "Truck No-Entry Timings for House Shifting in Chandigarh Tricity",
+    target: "/",
+    also: "/zirakpur",
+  },
+  {
     slug: "e-way-bill-household-goods-chandigarh-mohali-panchkula",
     category: "Tricity guides",
     title: "E-Way Bill for Household Shifting: Chandigarh, Mohali, Panchkula",

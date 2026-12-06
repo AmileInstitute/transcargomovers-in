@@ -162,6 +162,13 @@ export const zirakpur: CityContent = {
             "Tell us about oversized items in advance: a treadmill, an aquarium, a large glass-top table.",
             "Clear maintenance dues, so the society issues the gate pass without delay.",
             "Pack a day-one bag with chargers, medicines, a change of clothes and documents.",
+            <>
+              Using a large shifting truck across PR-7 or Chandigarh borders? Check{" "}
+              <A href={blogHref("truck-no-entry-timings")}>
+                Zirakpur and Airport Road truck entry timings
+              </A>{" "}
+              before fixing your loading slot.
+            </>,
           ],
         },
         {

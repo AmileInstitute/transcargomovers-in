@@ -158,6 +158,13 @@ export const panchkula: CityContent = {
             "Defrost the fridge and drain the washing machine a day before.",
             "Carry valuables, documents and a day-one bag with you, not in the truck.",
             <>
+              Bringing a full-size truck into Panchkula or Chandigarh sectors? Check{" "}
+              <A href={blogHref("truck-no-entry-timings")}>
+                Panchkula and Chandigarh heavy truck no-entry hours
+              </A>{" "}
+              before booking your start time.
+            </>,
+            <>
               Coming from Chandigarh or Mohali? Keep the packing list and your self-declaration with the driver: see{" "}
               <A href={blogHref("e-way-bill-household")}>why used household goods need no e-way bill</A>.
             </>,

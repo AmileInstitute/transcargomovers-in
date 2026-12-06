@@ -166,6 +166,13 @@ export const mohali: CityContent = {
             "Keep an ID ready for gate entry at the new society.",
             "Carry valuables, documents and a day-one bag with you, not in the truck.",
             <>
+              Moving along PR-7 Airport Road or into Chandigarh? Check{" "}
+              <A href={blogHref("truck-no-entry-timings")}>
+                heavy vehicle ban timings on Mohali Airport Road and tricity borders
+              </A>{" "}
+              when fixing your truck slot.
+            </>,
+            <>
               Moving in from Chandigarh? No e-way bill is needed; here are{" "}
               <A href={blogHref("e-way-bill-household")}>the papers a household truck carries from Chandigarh</A>.
             </>,

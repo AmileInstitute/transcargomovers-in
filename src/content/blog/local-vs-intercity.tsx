@@ -137,7 +137,15 @@ export const localVsIntercity: BlogContent = {
             },
             {
               title: "Truck timing rules",
-              text: "Some roads close to heavy trucks at peak hours. Mohali's Airport Road bars them from 8 am to 11 am and 5 pm to 8 pm, so a large truck is timed around that.",
+              text: (
+                <>
+                  Some roads close to heavy trucks at peak hours. See our{" "}
+                  <A href={blogHref("truck-no-entry-timings")}>
+                    tricity truck no-entry timings guide for Chandigarh, Mohali, Zirakpur and Panchkula
+                  </A>{" "}
+                  so a large truck is timed around peak-hour bans.
+                </>
+              ),
             },
             {
               title: "Everything packed or decided",
