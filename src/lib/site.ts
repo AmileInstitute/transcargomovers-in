@@ -22,6 +22,10 @@ export const SITE = {
     tel: "+919812914134",
     whatsapp: "919812914134",
   },
+  secondaryPhone: {
+    display: "+91 98888 47447",
+    tel: "+919888847447",
+  },
   email: "transcargo233@gmail.com",
   hours: "Open 24/7",
   logo: "/images/logo.png",

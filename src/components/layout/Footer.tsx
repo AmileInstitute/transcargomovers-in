@@ -95,11 +95,19 @@ export default function Footer() {
                 <PinIcon className="mt-0.5 size-[18px] shrink-0 text-accent" />
                 <span>{officeAddress(HEAD_OFFICE)}</span>
               </p>
-              <p>
-                <a href={`tel:${SITE.phone.tel}`} className="flex gap-3 transition-colors hover:text-ink">
-                  <PhoneIcon className="mt-0.5 size-[18px] shrink-0 text-accent" />
-                  {SITE.phone.display}
-                </a>
+              <p className="flex items-start gap-3">
+                <PhoneIcon className="mt-0.5 size-[18px] shrink-0 text-accent" />
+                <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <a href={`tel:${SITE.phone.tel}`} className="transition-colors hover:text-ink">
+                    {SITE.phone.display}
+                  </a>
+                  <span aria-hidden="true" className="text-ink/30">
+                    /
+                  </span>
+                  <a href={`tel:${SITE.secondaryPhone.tel}`} className="transition-colors hover:text-ink">
+                    {SITE.secondaryPhone.display}
+                  </a>
+                </span>
               </p>
               <p>
                 <a href={`mailto:${SITE.email}`} className="flex gap-3 break-all transition-colors hover:text-ink">
