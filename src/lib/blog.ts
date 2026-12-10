@@ -244,6 +244,13 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/palampur",
     also: "/dharamshala",
   },
+  {
+    slug: "himachal-entry-tax-house-shifting-truck",
+    category: "Himachal guides",
+    title: "Himachal Entry Tax on a House-Shifting Truck (2026-27)",
+    target: "/household-shifting-services",
+    also: "/manali",
+  },
 
   /* Work and transfers */
   {

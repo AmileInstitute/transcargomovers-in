@@ -11,6 +11,7 @@ import { deraBassiBike } from "./dera-bassi-bike";
 import { dhakoliCharges } from "./dhakoli";
 import { dharamshalaGuide } from "./dharamshala";
 import { eWayBillHousehold } from "./e-way-bill";
+import { himachalEntryTax } from "./himachal-entry-tax";
 import { itParkOfficeMove } from "./it-park-office-move";
 import { kangraGuide } from "./kangra";
 import { kitchenPacking } from "./kitchen";
@@ -80,6 +81,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   baddiGuide,
   kulluManaliBestTime,
   retireToTheHills,
+  himachalEntryTax,
 
   /* Work and transfers */
   lehLadakhPosting,
