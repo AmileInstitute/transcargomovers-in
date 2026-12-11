@@ -86,6 +86,13 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/",
     also: "/mohali",
   },
+  {
+    slug: "packers-and-movers-chandigarh-vs-diy-shifting-cost-and-safety",
+    category: "Costs and planning",
+    title: "Packers and Movers Chandigarh vs DIY Shifting: Cost & Safety",
+    target: "/",
+    also: "/household-shifting-services",
+  },
 
   /* Packing how-tos */
   {
@@ -132,6 +139,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Tricity guides",
     title: "Packers and Movers in Mohali vs Chandigarh: Which Is Better",
     target: "/mohali",
+  },
+  {
+    slug: "where-to-shift-mohali-zirakpur-or-panchkula-rent-sectors-moving-tips",
+    category: "Tricity guides",
+    title: "Where to Shift: Mohali, Zirakpur or Panchkula? Rent & Tips",
+    target: "/",
+    also: "/mohali",
   },
   {
     slug: "truck-no-entry-timings-house-shifting-chandigarh-mohali-zirakpur",

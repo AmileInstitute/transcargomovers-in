@@ -31,7 +31,9 @@ export const householdShifting: ServiceContent = {
             <>
               We move families, students and working professionals between sectors of Chandigarh, across the tricity,
               and out to <A href="/location">every town we serve in Himachal, Punjab and Haryana</A>. The service is
-              the same whether you are moving a single room or a three-storey house.
+              the same whether you need{" "}
+              <A href="/room-shifting-in-chandigarh">single-room and PG shifting in Chandigarh</A> or a full
+              three-storey house move.
             </>,
           ],
         },
@@ -176,6 +178,10 @@ export const householdShifting: ServiceContent = {
               labour than a ground-floor house, and a home with a lot of glass and crockery needs more material. For a
               full breakdown, read{" "}
               <A href={blogHref("what-does-it-actually-cost")}>what packers and movers actually charge in Chandigarh</A>
+              , compare{" "}
+              <A href={blogHref("packers-and-movers-chandigarh-vs-diy")}>
+                hiring Chandigarh movers against DIY self-shifting
+              </A>
               , or <A href="/request-quote">ask for a quote for your exact move</A>.
             </>,
           ],

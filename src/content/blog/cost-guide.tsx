@@ -192,7 +192,11 @@ export const costGuide: BlogContent = {
           body: [
             <>
               For more on keeping a small move small, read{" "}
-              <A href={blogHref("moving-on-a-budget")}>how to shift a home in Chandigarh under ₹10,000</A>.
+              <A href={blogHref("moving-on-a-budget")}>how to shift a home in Chandigarh under ₹10,000</A>, or compare{" "}
+              <A href={blogHref("packers-and-movers-chandigarh-vs-diy")}>
+                professional moving charges against DIY tempo and packing costs
+              </A>
+              .
             </>,
           ],
         },

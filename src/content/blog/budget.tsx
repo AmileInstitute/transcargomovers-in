@@ -54,8 +54,10 @@ export const budgetMove: BlogContent = {
           kind: "text",
           body: [
             <>
-              A student leaving a PG in Sector 15 or a couple in a 1 BHK in Zirakpur is already inside the budget and
-              only has to stay there. The 2 BHK is the borderline case.
+              A student booking{" "}
+              <A href="/room-shifting-in-chandigarh">PG or single-room shifting from Sector 15</A> or a couple in a 1
+              BHK in Zirakpur is already inside the budget and only has to stay there. The 2 BHK is the borderline
+              case.
               Two flats of the same size can sit ₹4,000 apart because one has a lift, half the furniture and a
               mid-month date. Everything in this guide is about moving a small home into the bottom half of its range.
               If you want to see what the service covers first, read about{" "}
@@ -165,7 +167,12 @@ export const budgetMove: BlogContent = {
             <>
               Tell the mover at the survey that you will pack these items yourself, and ask for the quote to show it.
               A quote that stays the same whether you pack or not leaves your effort unpaid. Pack and seal everything
-              before the crew arrives, because a team waiting for you to finish a cupboard is being paid to wait.
+              before the crew arrives, because a team waiting for you to finish a cupboard is being paid to wait. Still
+              deciding between self-shifting and a full crew? See our{" "}
+              <A href={blogHref("packers-and-movers-chandigarh-vs-diy")}>
+                cost and safety breakdown of DIY shifting vs Chandigarh movers
+              </A>
+              .
             </>,
           ],
         },

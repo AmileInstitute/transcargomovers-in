@@ -19,10 +19,12 @@ import { kulluManaliBestTime } from "./kullu-manali-best-time";
 import { lehLadakhPosting } from "./leh-ladakh-posting";
 import { localVsIntercity } from "./local-vs-intercity";
 import { mohaliVsChandigarh } from "./mohali-vs-chandigarh";
+import { mohaliZirakpurPanchkula } from "./mohali-zirakpur-panchkula";
 import { truckNoEntryTimings } from "./truck-no-entry-timings";
 import { nalagarhGuide } from "./nalagarh";
 import { officeMoveGst } from "./office-move-gst";
 import { offSeason } from "./off-season";
+import { packersVsDiy } from "./packers-vs-diy";
 import { panchkulaCharges } from "./panchkula-charges";
 import { panchkulaChoose } from "./panchkula-top10";
 import { movingPlants } from "./plants";
@@ -51,6 +53,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   offSeason,
   oneDay3bhk,
   bestSectors,
+  packersVsDiy,
 
   /* Packing and claims */
   kitchenPacking,
@@ -62,6 +65,7 @@ export const BLOG_CONTENT: BlogContent[] = [
 
   /* Tricity guides */
   mohaliVsChandigarh,
+  mohaliZirakpurPanchkula,
   truckNoEntryTimings,
   eWayBillHousehold,
   itParkOfficeMove,

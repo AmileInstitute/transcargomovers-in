@@ -179,6 +179,11 @@ const STATIC_CARDS = {
     title: "What customers say about Trans Cargo",
     photo: "/images/household-shifting.webp",
   },
+  "/room-shifting-in-chandigarh": {
+    eyebrow: "PG, hostel & 1 RK · From Rs 1,500",
+    title: "Room shifting in Chandigarh",
+    photo: "/images/doorstep.webp",
+  },
   "/blog": { eyebrow: "Moving guides", title: "Moving guides from the Trans Cargo team", photo: "/images/survey.webp" },
 } satisfies Record<string, OgCard>;
 
