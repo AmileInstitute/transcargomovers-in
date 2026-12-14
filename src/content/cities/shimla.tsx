@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { IMD_NORMALS, TOWN } from "./images";
 import { SHIMLA_PRICES, priceBlock } from "./pricing";
 import type { CityContent } from "./types";
@@ -92,7 +93,11 @@ export const shimla: CityContent = {
               July 2023, and it has narrowed to one lane in later monsoons too. And in Shimla itself, during the
               winter tourist rush the district traffic plan has kept large trucks off city roads at peak hours (in
               2023, from 8 am to noon and 4 pm to 8 pm between 20 December and 20 January). We check the current
-              restrictions before we fix your loading time.
+              restrictions before we fix your loading time. Moving household goods up from the Tricity? Check our{" "}
+              <A href={blogHref("chandigarh-se-shimla-manali")}>
+                Chandigarh se Shimla and Manali pahadi moving guide
+              </A>{" "}
+              for 1 BHK and 2 BHK costing, pickup shuttle tips and packing checklist.
             </>,
           ],
         },

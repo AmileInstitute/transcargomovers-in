@@ -61,6 +61,7 @@ export const LIVE_ROUTES: Route[] = [
       ["/location", 0.7],
       ["/request-quote", 0.7],
       ["/room-shifting-in-chandigarh", 0.8],
+      ["/packers-and-movers-chandigarh-to-banur", 0.8],
       ["/contact", 0.6],
       ["/about-us", 0.6],
       ["/branches", 0.6],

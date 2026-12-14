@@ -88,7 +88,9 @@ export const zirakpur: CityContent = {
           body: [
             <>
               Dhakoli, just up the road towards Panchkula, has its own page:{" "}
-              <A href="/dhakoli">shifting in Dhakoli&rsquo;s societies</A>.
+              <A href="/dhakoli">shifting in Dhakoli&rsquo;s societies</A>. For households moving down Patiala Road
+              past Azizpur toll plaza, see{" "}
+              <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur house and office shifting</A>.
             </>,
           ],
         },

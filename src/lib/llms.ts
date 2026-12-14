@@ -8,6 +8,7 @@ import * as branchesPage from "@/content/pages/branches";
 import * as contactPage from "@/content/pages/contact";
 import * as faqPage from "@/content/pages/faq";
 import * as locationPage from "@/content/pages/location";
+import * as banurRoutePage from "@/content/pages/packers-and-movers-chandigarh-to-banur";
 import * as quotePage from "@/content/pages/request-quote";
 import * as testimonialPage from "@/content/pages/testimonial";
 import * as whyPage from "@/content/pages/why-choose-us";
@@ -263,24 +264,27 @@ function cityDocs(): Doc[] {
 }
 
 function routeDocs(): Doc[] {
-  return ROUTE_PAGES.map((c) => ({
-    path: c.slug,
-    title: c.h1,
-    summary: c.metaDescription,
-    updated: c.updated,
-    body: [
-      `Route: ${routeName(c)}, about ${c.km} km by road. Town page: [${cityBySlug(c.to)?.name}](${abs(c.to)}).`,
-      c.lead,
-      points(c.points),
-      sectionsMd(c.sections),
-      `### Moving services on this route`,
-      clean(c.servicesIntro),
-      SERVICES.map((s) => `- [${s.title}](${abs(s.slug)})`).join("\n"),
-      faqsMd(c.faqs, c.faqTitle),
-    ]
-      .filter(Boolean)
-      .join("\n\n"),
-  }));
+  return [
+    ...ROUTE_PAGES.map((c) => ({
+      path: c.slug,
+      title: c.h1,
+      summary: c.metaDescription,
+      updated: c.updated,
+      body: [
+        `Route: ${routeName(c)}, about ${c.km} km by road. Town page: [${cityBySlug(c.to)?.name}](${abs(c.to)}).`,
+        c.lead,
+        points(c.points),
+        sectionsMd(c.sections),
+        `### Moving services on this route`,
+        clean(c.servicesIntro),
+        SERVICES.map((s) => `- [${s.title}](${abs(s.slug)})`).join("\n"),
+        faqsMd(c.faqs, c.faqTitle),
+      ]
+        .filter(Boolean)
+        .join("\n\n"),
+    })),
+    infoDoc(banurRoutePage, [points(banurRoutePage.POINTS)], banurRoutePage.FAQ_TITLE),
+  ];
 }
 
 type InfoModule = {
@@ -439,7 +443,13 @@ export function llmsTxt() {
       "",
     ]),
     ...(ROUTE_PAGES.length
-      ? ["## Moving routes from Chandigarh", "", ...ROUTE_PAGES.map((r) => entry(r.h1, r.slug, r.metaDescription)), ""]
+      ? [
+          "## Moving routes from Chandigarh",
+          "",
+          ...ROUTE_PAGES.map((r) => entry(r.h1, r.slug, r.metaDescription)),
+          entry(banurRoutePage.H1, banurRoutePage.PATH, banurRoutePage.DESCRIPTION),
+          "",
+        ]
       : []),
     "## About the company",
     "",

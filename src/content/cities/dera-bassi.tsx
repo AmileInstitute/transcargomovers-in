@@ -104,7 +104,9 @@ export const deraBassi: CityContent = {
               packing. Share a list or a few photos and we quote each part separately, so you can see what you are
               paying for. Moving down from the city? See the{" "}
               <A href="/packers-and-movers-chandigarh-to-dera-bassi">Chandigarh to Dera Bassi packers and movers charges</A>{" "}
-              by home size. <A href="/request-quote">Request a quote for Dera Bassi</A>.
+              by home size, or explore{" "}
+              <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur shifting rates</A>{" "}
+              for moves heading across to the Banur–Rajpura road. <A href="/request-quote">Request a quote for Dera Bassi</A>.
             </>,
           ],
         },

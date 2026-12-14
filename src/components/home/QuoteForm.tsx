@@ -29,11 +29,18 @@ function FieldError({ id, msg }: { id: string; msg?: string }) {
  * (or if it is sent before the page finishes loading) the browser posts the same fields
  * straight to Web3Forms, so a lead is never lost. Delivery details: src/lib/quote.ts.
  */
-export default function QuoteForm() {
+export default function QuoteForm({
+  defaultFrom,
+  defaultTo,
+}: {
+  defaultFrom?: string;
+  defaultTo?: string;
+} = {}) {
   const [state, setState] = useState<QuoteState>(initialState);
   const [pending, setPending] = useState(false);
   const pathname = usePathname();
   const v = state.values ?? {};
+  const routeDefaults = { from: defaultFrom, to: defaultTo } as const;
   const err = (f: QuoteField) => state.errors?.[f];
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -191,7 +198,7 @@ export default function QuoteForm() {
               autoComplete={f === "from" ? "address-level2" : "off"}
               required
               placeholder={ph}
-              defaultValue={v[f]}
+              defaultValue={v[f] ?? routeDefaults[f]}
               aria-invalid={!!err(f)}
               aria-describedby={err(f) ? `q-${f}-err` : undefined}
               className="mt-0.5 block h-10 w-full border-0 bg-transparent px-0 text-base text-ink placeholder:text-ink/35 focus:ring-0 focus:outline-none sm:text-[0.95rem]"

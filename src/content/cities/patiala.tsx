@@ -205,7 +205,9 @@ export const patiala: CityContent = {
               In October 2024 the road ministry approved a 28.9 km, four-lane Northern Patiala Bypass that will
               close the ring road around the city. Until it opens, trucks heading north and east still pass close to
               the centre, which is one more reason the loading time matters. For a move between Patiala and the
-              tricity, see our <A href="/household-shifting-services">full-home packing and shifting service</A>.
+              tricity, see our <A href="/household-shifting-services">full-home packing and shifting service</A>. If your
+              move stops halfway along NH-7 around Chitkara or Banur, see{" "}
+              <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur packers and movers</A>.
             </>,
           ],
         },

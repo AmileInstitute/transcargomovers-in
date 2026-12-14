@@ -17,7 +17,15 @@ const AVATAR_BG = ["bg-navy-800", "bg-accent", "bg-navy-600", "bg-[#7a5a3a]"];
  * Full-width navy band (same colour as the closing CTA) holding the quote form.
  * `place` names the town in the heading, so a city page asks for a quote in that city.
  */
-export default function QuoteSection({ place = "Chandigarh" }: { place?: string }) {
+export default function QuoteSection({
+  place = "Chandigarh",
+  defaultFrom,
+  defaultTo,
+}: {
+  place?: string;
+  defaultFrom?: string;
+  defaultTo?: string;
+}) {
   return (
     <section id="quote" aria-labelledby="quote-title" className="quote-band relative isolate overflow-hidden bg-navy-800 py-10 text-white sm:py-20 lg:py-28">
       <div className="container-x">
@@ -61,7 +69,7 @@ export default function QuoteSection({ place = "Chandigarh" }: { place?: string 
 
           <div className="reveal lg:col-span-7">
             <div className="rounded-[1.25rem] bg-white p-4 text-ink shadow-[0_30px_80px_-30px_rgba(0,0,0,0.55)] sm:rounded-[1.75rem] sm:p-8 lg:p-10">
-              <QuoteForm />
+              <QuoteForm defaultFrom={defaultFrom} defaultTo={defaultTo} />
             </div>
 
             <div className="mt-3 flex flex-col gap-2.5 rounded-[1.25rem] bg-white/[0.07] p-3 ring-1 ring-white/10 sm:mt-5 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:p-4 sm:px-6">

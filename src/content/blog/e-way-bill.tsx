@@ -76,8 +76,10 @@ export const eWayBillHousehold: BlogContent = {
               different: an office moving across that line needs{" "}
               <A href={blogHref("shifting-office-chandigarh")}>a fresh GST registration in the new state</A>. When
               you{" "}
-              <A href="/">hire packers and movers in Chandigarh</A> for a move across the border, the quote should
-              carry no e-way bill charge.
+              <A href="/">hire packers and movers in Chandigarh</A> for a move across the border—including Mohali,
+              Zirakpur or{" "}
+              <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur on NH-7</A>—the quote should carry no
+              e-way bill charge.
             </>,
           ],
         },

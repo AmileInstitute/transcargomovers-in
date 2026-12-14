@@ -4,6 +4,7 @@ import { bestQuote } from "./best-quote";
 import { booksDocuments } from "./books";
 import { budgetMove } from "./budget";
 import { oneDay3bhk } from "./case-3bhk";
+import { chandigarhShimlaManali } from "./chandigarh-shimla-manali";
 import { clothesPacking } from "./clothes";
 import { costGuide } from "./cost-guide";
 import { damageClaim } from "./damage-claim";
@@ -86,6 +87,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   kulluManaliBestTime,
   retireToTheHills,
   himachalEntryTax,
+  chandigarhShimlaManali,
 
   /* Work and transfers */
   lehLadakhPosting,

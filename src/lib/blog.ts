@@ -265,6 +265,13 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/household-shifting-services",
     also: "/manali",
   },
+  {
+    slug: "chandigarh-se-shimla-manali-shifting-pahadi-raaston-moving-guide",
+    category: "Himachal guides",
+    title: "Chandigarh se Shimla/Manali Shifting: Pahadi Raaston Guide",
+    target: "/",
+    also: "/solan",
+  },
 
   /* Work and transfers */
   {

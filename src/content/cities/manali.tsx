@@ -88,7 +88,12 @@ export const manali: CityContent = {
               to enter, ₹500 for a goods vehicle, paid online in advance and valid for seven days, with a printed
               slip shown at the barrier. And between Kullu and Manali, the highway that was washed out in August 2025
               reopened one-way, with heavy vehicles sent along the Left Bank road while repairs continued. We check
-              which side is open before the truck leaves Kullu.
+              which side is open before the truck leaves Kullu. For a full breakdown of 1 BHK and 2 BHK costing,
+              packing and barriers from the plains, see our{" "}
+              <A href={blogHref("chandigarh-se-shimla-manali")}>
+                Chandigarh to Shimla and Manali hill-road moving guide
+              </A>
+              .
             </>,
           ],
         },

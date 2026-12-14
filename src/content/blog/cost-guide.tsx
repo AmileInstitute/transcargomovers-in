@@ -73,6 +73,18 @@ export const costGuide: BlogContent = {
           ],
           footnote: "Longer routes cost more. Moves into the hills cost more per kilometre than moves on the plains, because hill roads are slower.",
         },
+        {
+          kind: "text",
+          body: [
+            <>
+              Heading up into Himachal Pradesh instead of the plains? See our{" "}
+              <A href={blogHref("chandigarh-se-shimla-manali")}>
+                Chandigarh to Shimla and Manali hill shifting guide
+              </A>{" "}
+              for 1 BHK and 2 BHK hill costing, entry tolls and Solan route details.
+            </>,
+          ],
+        },
       ],
     },
     {

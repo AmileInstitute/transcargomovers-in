@@ -185,7 +185,12 @@ export const himachalEntryTax: BlogContent = {
               <A href="/">hire Chandigarh packers and movers</A> for a hill move, the written quote should name the
               truck, the barrier and the amount. A line reading only &quot;tolls and taxes, extra&quot; is open-ended.
               For timing around apple trucks and snow, see{" "}
-              <A href={blogHref("best-time-to-move-to-kullu-manali")}>the best months to move to Kullu or Manali</A>.
+              <A href={blogHref("best-time-to-move-to-kullu-manali")}>the best months to move to Kullu or Manali</A>, or
+              read our{" "}
+              <A href={blogHref("chandigarh-se-shimla-manali")}>
+                complete Chandigarh to Shimla and Manali moving guide
+              </A>{" "}
+              for 1 BHK and 2 BHK shifting costs and packing prep.
             </>,
           ],
         },

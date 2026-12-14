@@ -380,8 +380,9 @@ export const SECTIONS: Section[] = [
             text: (
               <>
                 Moving for a medical role near Medicity or a job along the Ambala highway? We run dedicated trips for{" "}
-                <A href="/new-chandigarh">New Chandigarh (Mullanpur) shifting</A> and{" "}
-                <A href="/dera-bassi">Dera Bassi room and staff moves</A>.
+                <A href="/new-chandigarh">New Chandigarh (Mullanpur) shifting</A>,{" "}
+                <A href="/dera-bassi">Dera Bassi room and staff moves</A> and{" "}
+                <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur and Chitkara student shifting</A>.
               </>
             ),
           },

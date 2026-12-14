@@ -33,6 +33,8 @@ export default function MoneyPage({
   faqTitle,
   faqs,
   place,
+  defaultFrom,
+  defaultTo,
   branch,
 }: {
   jsonLd: unknown;
@@ -56,6 +58,9 @@ export default function MoneyPage({
   faqs: FaqItem[];
   /** Town named in the quote form heading (defaults to Chandigarh). */
   place?: string;
+  /** Optional pre-filled origin and destination for route/service quote forms. */
+  defaultFrom?: string;
+  defaultTo?: string;
   /** Local branch office for this town, if it has one. Shown first, and its phone is used in the hero. */
   branch?: Branch;
 }) {
@@ -124,7 +129,7 @@ export default function MoneyPage({
         </div>
       </section>
 
-      <QuoteSection place={place} />
+      <QuoteSection place={place} defaultFrom={defaultFrom} defaultTo={defaultTo} />
       <FinalCta />
     </>
   );

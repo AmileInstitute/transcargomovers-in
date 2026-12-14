@@ -184,6 +184,11 @@ const STATIC_CARDS = {
     title: "Room shifting in Chandigarh",
     photo: "/images/doorstep.webp",
   },
+  "/packers-and-movers-chandigarh-to-banur": {
+    eyebrow: "~25 km via NH-7 · Same-day move",
+    title: "Packers and movers Chandigarh to Banur",
+    photo: "/images/movers-sofa.webp",
+  },
   "/blog": { eyebrow: "Moving guides", title: "Moving guides from the Trans Cargo team", photo: "/images/survey.webp" },
 } satisfies Record<string, OgCard>;
 

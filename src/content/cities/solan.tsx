@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { IMD_NORMALS, TOWN } from "./images";
 import { SOLAN_PRICES, priceBlock } from "./pricing";
 import type { CityContent } from "./types";
@@ -86,7 +87,11 @@ export const solan: CityContent = {
               The four-lane has not ended the landslides. Chakki Mor and Datiyar on the Parwanoo side are the two
               points that close or narrow the road most often in heavy rain, and slope protection work has been going
               on at Saproon as well. In the monsoon we look at the road reports on the morning of the move before the
-              truck leaves.
+              truck leaves. If your move continues beyond Solan up the hills, read our{" "}
+              <A href={blogHref("chandigarh-se-shimla-manali")}>
+                Chandigarh to Shimla and Manali hill-route moving guide
+              </A>{" "}
+              for 1 BHK and 2 BHK costing, toll rules and packing prep.
             </>,
           ],
         },
