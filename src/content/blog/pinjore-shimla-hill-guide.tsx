@@ -262,7 +262,7 @@ export const pinjoreShimlaHillGuide: BlogContent = {
     },
     {
       q: "How much does shifting from Pinjore to Solan or Shimla cost?",
-      a: "Within Pinjore and Kalka, a 1 BHK costs ₹3,500–₹8,000. Moving uphill into Himachal typically runs ₹6,000–₹13,500 for a 1 BHK and within ₹9,000–₹24,000 for larger regional household moves, depending on volume, hill packing, Parwanoo entry toll and destination stair count.",
+      a: "Within Pinjore and Kalka, a 1 BHK costs ₹3,500–₹8,000. Moving a 1 BHK uphill typically costs ₹4,500–₹9,000 to Parwanoo, ₹7,000–₹11,500 to Solan and ₹9,000–₹14,000 to Shimla, depending on volume, hill packing, the Parwanoo entry toll and the stairs at the destination.",
     },
     {
       q: "Why does hill-road packing differ from regular shifting in Pinjore?",

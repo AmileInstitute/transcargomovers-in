@@ -178,7 +178,8 @@ export const himachalEntryTax: BlogContent = {
               The driver pays at the barrier, so the mover recovers it from you. It shows up as a separate line
               because it changes with the truck and the destination: a 1 BHK move to{" "}
               <A href="/shimla">Shimla, through Parwanoo</A> in a pickup pays ₹170, while a 3 BHK to Manali in a
-              two-axle container pays ₹570 plus ₹500.
+              two-axle container pays ₹570 plus ₹500. A local move that stays on the Haryana side, such as{" "}
+              <A href="/pinjore">shifting from Chandigarh to Pinjore</A> or Kalka, pays no Himachal toll at all.
             </>,
             <>
               When you{" "}

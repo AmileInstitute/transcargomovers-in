@@ -144,7 +144,8 @@ export const panchkula: CityContent = {
                   <A href={blogHref("packers-and-movers-cost-in-pinjore")}>
                     Pinjore, Kalka and Panchkula shifting rates
                   </A>{" "}
-                  before you book.
+                  before you book, or see how our <A href="/pinjore">movers for Pinjore and Kalka</A> plan a move
+                  there.
                 </>
               ),
             },

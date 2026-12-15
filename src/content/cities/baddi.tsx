@@ -86,7 +86,8 @@ export const baddi: CityContent = {
               left part-way, and the remaining work was re-tendered in December 2025. In August 2023 a pier of the
               bridge over the Balad river collapsed in heavy rain and traffic was diverted until a new bridge opened
               in 2024. In practice a Baddi move is timed around the slow evening traffic on this road, not just rush hour
-              in Chandigarh.
+              in Chandigarh. Many people who work in Baddi live on the Haryana side; for a move from there, see our{" "}
+              <A href="/pinjore">house shifting in the Pinjore–Kalka belt</A>.
             </>,
           ],
         },

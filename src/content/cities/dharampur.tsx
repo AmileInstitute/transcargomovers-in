@@ -90,8 +90,8 @@ export const dharampur: CityContent = {
               rather than around the highway. Coming up from Pinjore or Kalka? See our{" "}
               <A href={blogHref("pinjore-se-solan-shimla")}>
                 Pinjore to Parwanoo, Solan and Shimla hill moving guide
-              </A>
-              .
+              </A>{" "}
+              and our <A href="/pinjore">packers and movers in Pinjore</A>, who load moves from that side.
             </>,
           ],
         },

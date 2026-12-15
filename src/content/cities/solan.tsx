@@ -87,7 +87,9 @@ export const solan: CityContent = {
               The four-lane has not ended the landslides. Chakki Mor and Datiyar on the Parwanoo side are the two
               points that close or narrow the road most often in heavy rain, and slope protection work has been going
               on at Saproon as well. In the monsoon we look at the road reports on the morning of the move before the
-              truck leaves. If your move continues beyond Solan up the hills, read our{" "}
+              truck leaves. Starting lower down the same road? Our{" "}
+              <A href="/pinjore">local movers in Pinjore</A> cover Pinjore and Kalka. If your move continues beyond
+              Solan up the hills, read our{" "}
               <A href={blogHref("chandigarh-se-shimla-manali")}>
                 Chandigarh to Shimla and Manali hill-route moving guide
               </A>{" "}
