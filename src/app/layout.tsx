@@ -59,9 +59,11 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION }
-    : undefined,
+  // Google Search Console ownership check: renders
+  // <meta name="google-site-verification" content="..."> in the <head> of every page.
+  verification: {
+    google: "525We2zlLEnNO94CsJrCHAupaw5JQvwrbp8mgV93Nxc",
+  },
   other: {
     "geo.region": "IN-CH",
     "geo.placename": "Chandigarh",
