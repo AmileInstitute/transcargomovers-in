@@ -37,7 +37,7 @@ export default function CityPage({ city, content }: { city: City; content: CityC
       serviceType: "Packers and movers",
       description: content.lead,
       image: content.image.src,
-      areas: [city.name],
+      areas: [city.name, ...(content.alsoServes ?? [])],
       priceRange: content.priceRange,
       ...(branch && { provider: branchRef(branch) }),
     }),

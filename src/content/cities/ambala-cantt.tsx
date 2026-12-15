@@ -182,7 +182,11 @@ export const ambalaCantt: CityContent = {
               and evening peaks there. A second road is coming: a six-lane, 61 km greenfield expressway from Ambala
               to Mohali that bypasses Zirakpur and Dera Bassi. Its Ambala-side section was reported in October 2026
               to be likely to open in mid-December 2026. Once it does, moves between Ambala and Mohali should get
-              noticeably quicker.
+              noticeably quicker. Moving into Ambala City rather than the Cantt? See our{" "}
+              <A href="/packers-and-movers-chandigarh-to-ambala-city">
+                Chandigarh to Ambala City packers and movers charges
+              </A>{" "}
+              for 1, 2 and 3 BHK rates on this route.
             </>,
           ],
         },

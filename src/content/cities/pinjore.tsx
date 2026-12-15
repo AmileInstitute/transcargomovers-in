@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { HERO } from "./images";
 import { priceBlock } from "./pricing";
 import type { CityContent } from "./types";
@@ -33,7 +34,11 @@ export const pinjore: CityContent = {
               So moves here point in two directions. Some go down the road to Panchkula, Chandigarh and Zirakpur, an
               easy local run. Others go up towards Parwanoo, Dharampur and Solan, or across to the Baddi industrial
               belt, where the load has to be packed tighter and the vehicle chosen for the climb. We tell you which
-              kind yours is when we quote, because it changes the plan.
+              kind yours is when we quote, because it changes the plan—and if you are heading uphill, check our{" "}
+              <A href={blogHref("pinjore-se-solan-shimla")}>
+                Pinjore to Parwanoo, Solan and Shimla hill moving guide
+              </A>
+              .
             </>,
           ],
         },
@@ -100,8 +105,11 @@ export const pinjore: CityContent = {
               A move down to Panchkula or Chandigarh is priced like any local tricity move. A move up the hill costs
               more for the same distance: the drive is slower, the vehicle has to suit the road, and at the other end
               goods are often carried by hand from the nearest point a truck can reach. Tell us the exact delivery
-              address and how close a vehicle can get, and the quote will cover it.{" "}
-              <A href="/request-quote">Get a quote for your Pinjore or Kalka move</A>.
+              address and how close a vehicle can get, and the quote will cover it. Read our{" "}
+              <A href={blogHref("packers-and-movers-cost-in-pinjore")}>
+                2026 Pinjore and Kalka shifting cost breakdown
+              </A>{" "}
+              or <A href="/request-quote">get a quote for your Pinjore or Kalka move</A>.
             </>,
           ],
         },
@@ -160,7 +168,16 @@ export const pinjore: CityContent = {
         {
           kind: "note",
           title: "When to book",
-          body: "Book 3 to 7 days ahead for a local move, and one to two weeks ahead in the peak months of March to May and October to November.",
+          body: (
+            <>
+              Book 3 to 7 days ahead for a local move, and one to two weeks ahead in the peak months of March to May
+              and October to November. For township gate passes and narrow-lane prep, follow our{" "}
+              <A href={blogHref("pinjore-kalka-townships")}>
+                Pinjore, Kalka, Amravati Enclave and DLF Valley moving checklist
+              </A>
+              .
+            </>
+          ),
         },
       ],
     },

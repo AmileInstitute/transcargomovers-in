@@ -27,4 +27,8 @@ export type CityContent = {
   faqs: FaqItem[];
   /** Published local price range in INR (feeds Service schema). Leave out where no prices are published. */
   priceRange?: { low: number; high: number };
+  /** Other towns this page also serves (added to areaServed in the Service schema), e.g. Kalka on /pinjore. */
+  alsoServes?: string[];
+  /** ISO date of this page's last real content change. Defaults to SITE_UPDATED (sitemap lastmod, llms-full.txt). */
+  updated?: string;
 };

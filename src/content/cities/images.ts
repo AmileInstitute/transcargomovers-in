@@ -29,6 +29,14 @@ const BY_SA_4 = { license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.
 const commons = (file: string) => `https://commons.wikimedia.org/wiki/File:${file}`;
 
 export const TOWN = {
+  pinjore: {
+    src: "/images/cities/pinjore.webp",
+    alt: "White Mughal-style palace with terraced lawns and a water channel at Pinjore Gardens (Yadavindra Gardens) in Pinjore",
+    caption: "Pinjore Gardens, also called Yadavindra Gardens, the 17th-century terraced garden the town is known for.",
+    width: 2000,
+    height: 1285,
+    credit: { author: "Kanad Sanyal", ...BY_SA_4, sourceUrl: commons("Pinjore_Gardens,_Panchkula,_Haryana.jpg") },
+  },
   shimla: {
     src: "/images/cities/shimla.webp",
     alt: "Houses with tin roofs spread down a hillside in Shimla, with forested ridges behind",

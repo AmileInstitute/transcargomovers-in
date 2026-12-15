@@ -250,6 +250,8 @@ export const chandigarhToDeraBassi: RouteContent = {
               Bassi. If you are renting near the river, ask the neighbours how the street fared, and keep a monsoon move
               flexible by a day. Heading across toward Chitkara or Banur instead? See our dedicated{" "}
               <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur moving route and 2026 rates</A>.
+              Carrying on past Lalru into Haryana? Read about{" "}
+              <A href="/packers-and-movers-chandigarh-to-ambala-city">Chandigarh to Ambala City shifting charges</A>.
             </>
           ),
         },

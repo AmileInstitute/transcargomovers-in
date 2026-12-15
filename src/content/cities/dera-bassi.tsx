@@ -106,7 +106,9 @@ export const deraBassi: CityContent = {
               <A href="/packers-and-movers-chandigarh-to-dera-bassi">Chandigarh to Dera Bassi packers and movers charges</A>{" "}
               by home size, or explore{" "}
               <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur shifting rates</A>{" "}
-              for moves heading across to the Banur–Rajpura road. <A href="/request-quote">Request a quote for Dera Bassi</A>.
+              for moves heading across to the Banur–Rajpura road, or{" "}
+              <A href="/packers-and-movers-chandigarh-to-ambala-city">house shifting from Chandigarh to Ambala City</A>{" "}
+              for moves further down the highway into Haryana. <A href="/request-quote">Request a quote for Dera Bassi</A>.
             </>,
           ],
         },

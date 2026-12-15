@@ -28,6 +28,9 @@ import { offSeason } from "./off-season";
 import { packersVsDiy } from "./packers-vs-diy";
 import { panchkulaCharges } from "./panchkula-charges";
 import { panchkulaChoose } from "./panchkula-top10";
+import { pinjoreKalkaChecklist } from "./pinjore-kalka-checklist";
+import { pinjoreKalkaCost } from "./pinjore-kalka-cost";
+import { pinjoreShimlaHillGuide } from "./pinjore-shimla-hill-guide";
 import { movingPlants } from "./plants";
 import { possessionDelayedStorage } from "./possession-delayed-storage";
 import { retireToTheHills } from "./retire-to-the-hills";
@@ -78,6 +81,8 @@ export const BLOG_CONTENT: BlogContent[] = [
   zirakpurSociety,
   dhakoliCharges,
   deraBassiBike,
+  pinjoreKalkaCost,
+  pinjoreKalkaChecklist,
 
   /* Himachal guides */
   dharamshalaGuide,
@@ -88,6 +93,7 @@ export const BLOG_CONTENT: BlogContent[] = [
   retireToTheHills,
   himachalEntryTax,
   chandigarhShimlaManali,
+  pinjoreShimlaHillGuide,
 
   /* Work and transfers */
   lehLadakhPosting,

@@ -218,6 +218,20 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/bike-transportation-services",
     also: "/dera-bassi",
   },
+  {
+    slug: "packers-and-movers-cost-in-pinjore-kalka-rate-guide",
+    category: "Tricity guides",
+    title: "Packers and Movers Cost in Pinjore & Kalka 2026: 1 BHK & 2 BHK Rates",
+    target: "/pinjore",
+    also: "/panchkula",
+  },
+  {
+    slug: "pinjore-kalka-townships-house-shifting-checklist",
+    category: "Tricity guides",
+    title: "Pinjore, Kalka & Townships House Shifting Checklist",
+    target: "/pinjore",
+    also: "/packing-moving-services",
+  },
 
   /* Himachal */
   {
@@ -271,6 +285,13 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Chandigarh se Shimla/Manali Shifting: Pahadi Raaston Guide",
     target: "/",
     also: "/solan",
+  },
+  {
+    slug: "pinjore-se-solan-shimla-parwanoo-shifting-hill-road-moving-guide",
+    category: "Himachal guides",
+    title: "Pinjore se Solan, Shimla & Parwanoo Shifting: Hill Road Guide",
+    target: "/pinjore",
+    also: "/dharampur",
   },
 
   /* Work and transfers */

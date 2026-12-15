@@ -43,7 +43,7 @@ export const LIVE_ROUTES: Route[] = [
       path: p.slug,
       priority: 0.8,
       changeFrequency: "monthly",
-      lastModified: SITE_UPDATED,
+      lastModified: p.updated ?? SITE_UPDATED,
       images: [p.image.src],
     }),
   ),
@@ -71,6 +71,13 @@ export const LIVE_ROUTES: Route[] = [
       ["/testimonial", 0.5],
     ] as const
   ).map(([path, priority]): Route => ({ path, priority, changeFrequency: "monthly", lastModified: SITE_UPDATED })),
+  {
+    path: "/packers-and-movers-chandigarh-to-ambala-city",
+    priority: 0.8,
+    changeFrequency: "monthly",
+    lastModified: "2026-12-16",
+    images: ["/images/truck-side.webp"],
+  },
   ...(BLOG_CONTENT.length
     ? [
         {

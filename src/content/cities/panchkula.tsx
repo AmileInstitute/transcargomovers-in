@@ -137,7 +137,16 @@ export const panchkula: CityContent = {
             },
             {
               title: "First stop for the hills",
-              text: "Panchkula is where the plains end. Moves to Pinjore, Kalka, Solan and Shimla start on this road, and they are loaded and packed for a hill drive.",
+              text: (
+                <>
+                  Panchkula is where the plains end. Moves to Pinjore, Kalka, Solan and Shimla start on this road, and
+                  they are loaded and packed for a hill drive—compare{" "}
+                  <A href={blogHref("packers-and-movers-cost-in-pinjore")}>
+                    Pinjore, Kalka and Panchkula shifting rates
+                  </A>{" "}
+                  before you book.
+                </>
+              ),
             },
           ],
         },

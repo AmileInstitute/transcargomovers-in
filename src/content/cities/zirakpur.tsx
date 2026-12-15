@@ -91,6 +91,8 @@ export const zirakpur: CityContent = {
               <A href="/dhakoli">shifting in Dhakoli&rsquo;s societies</A>. For households moving down Patiala Road
               past Azizpur toll plaza, see{" "}
               <A href="/packers-and-movers-chandigarh-to-banur">Chandigarh to Banur house and office shifting</A>.
+              Heading the other way, down the Ambala highway? See{" "}
+              <A href="/packers-and-movers-chandigarh-to-ambala-city">packers and movers from Chandigarh to Ambala City</A>.
             </>,
           ],
         },

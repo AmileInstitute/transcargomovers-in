@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { IMD_NORMALS, TOWN } from "./images";
 import { hillCostFactors } from "./pricing";
 import type { CityContent } from "./types";
@@ -86,7 +87,11 @@ export const dharampur: CityContent = {
               the roads change character. The Tribune has called Garkhal junction, on the Kasauli road, a perennial
               bottleneck with narrow, single-lane stretches, and police have advised large buses to use the Mangoti
               Mor route instead. A moving truck faces the same choice, so we plan the vehicle size around your address
-              rather than around the highway.
+              rather than around the highway. Coming up from Pinjore or Kalka? See our{" "}
+              <A href={blogHref("pinjore-se-solan-shimla")}>
+                Pinjore to Parwanoo, Solan and Shimla hill moving guide
+              </A>
+              .
             </>,
           ],
         },

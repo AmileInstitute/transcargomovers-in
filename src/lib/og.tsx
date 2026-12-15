@@ -189,6 +189,11 @@ const STATIC_CARDS = {
     title: "Packers and movers Chandigarh to Banur",
     photo: "/images/movers-sofa.webp",
   },
+  "/packers-and-movers-chandigarh-to-ambala-city": {
+    eyebrow: "~50 km via Zirakpur · Same-day move",
+    title: "Packers and movers Chandigarh to Ambala City",
+    photo: "/images/truck-side.webp",
+  },
   "/blog": { eyebrow: "Moving guides", title: "Moving guides from the Trans Cargo team", photo: "/images/survey.webp" },
 } satisfies Record<string, OgCard>;
 

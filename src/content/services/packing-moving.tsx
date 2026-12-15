@@ -201,7 +201,11 @@ export const packingMoving: ServiceContent = {
             <>
               A move is only finished when you can find your things. Each carton is marked with the room it belongs to
               and what is inside, so at the new address it goes straight to the right room instead of a pile in the
-              hall.
+              hall. Moving to a township or narrow-lane town? See our{" "}
+              <A href={blogHref("pinjore-kalka-townships")}>
+                Pinjore, Kalka and township house shifting checklist
+              </A>
+              .
             </>,
           ],
         },
