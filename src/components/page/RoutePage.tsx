@@ -80,6 +80,8 @@ export default function RoutePage({ content }: { content: RouteContent }) {
       faqTitle={content.faqTitle}
       faqs={content.faqs}
       place={content.from}
+      defaultFrom={content.from}
+      defaultTo={to.name}
     />
   );
 }

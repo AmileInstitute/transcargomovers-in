@@ -163,9 +163,10 @@ export const chandigarhToKangra: RouteContent = {
           kind: "text",
           body: [
             <>
-              The first half of the trip is fast plains road. After Una the highway climbs into the low hills and
-              narrows to two lanes, and it slows through Amb, Mubarakpur, Bharwain, Dehra and Ranital, the bottlenecks
-              local papers have reported for years. Bharwain is also the turn for the Chintpurni temple, so Navratri
+              The first half of the trip is fast plains road. After{" "}
+              <A href="/packers-and-movers-chandigarh-to-una">Una (110 km from Chandigarh)</A>, the highway climbs into
+              the low hills and narrows to two lanes, and it slows through Amb, Mubarakpur, Bharwain, Dehra and
+              Ranital, the bottlenecks local papers have reported for years. Bharwain is also the turn for the Chintpurni temple, so Navratri
               and fair days bring heavy pilgrim traffic to this stretch. In the monsoon, a slip near Kangra airport
               closed NH-154 for more than three hours in September 2025, which is why a rainy-season move always
               carries a spare day.

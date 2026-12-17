@@ -194,6 +194,11 @@ const STATIC_CARDS = {
     title: "Packers and movers Chandigarh to Ambala City",
     photo: "/images/truck-side.webp",
   },
+  "/packers-and-movers-chandigarh-to-una": {
+    eyebrow: "~110 km via Ropar & Nangal · GPS trucks",
+    title: "Packers and movers Chandigarh to Una",
+    photo: "/images/truck-highway.webp",
+  },
   "/blog": { eyebrow: "Moving guides", title: "Moving guides from the Trans Cargo team", photo: "/images/survey.webp" },
 } satisfies Record<string, OgCard>;
 

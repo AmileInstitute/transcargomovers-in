@@ -78,6 +78,13 @@ export const LIVE_ROUTES: Route[] = [
     lastModified: "2026-12-16",
     images: ["/images/truck-side.webp"],
   },
+  {
+    path: "/packers-and-movers-chandigarh-to-una",
+    priority: 0.8,
+    changeFrequency: "monthly",
+    lastModified: "2026-12-17",
+    images: ["/images/truck-highway.webp"],
+  },
   ...(BLOG_CONTENT.length
     ? [
         {

@@ -10,6 +10,7 @@ import * as faqPage from "@/content/pages/faq";
 import * as locationPage from "@/content/pages/location";
 import * as ambalaCityRoutePage from "@/content/pages/packers-and-movers-chandigarh-to-ambala-city";
 import * as banurRoutePage from "@/content/pages/packers-and-movers-chandigarh-to-banur";
+import * as unaRoutePage from "@/content/pages/packers-and-movers-chandigarh-to-una";
 import * as quotePage from "@/content/pages/request-quote";
 import * as testimonialPage from "@/content/pages/testimonial";
 import * as whyPage from "@/content/pages/why-choose-us";
@@ -289,6 +290,10 @@ function routeDocs(): Doc[] {
       ...infoDoc(ambalaCityRoutePage, [points(ambalaCityRoutePage.POINTS)], ambalaCityRoutePage.FAQ_TITLE),
       updated: "2026-12-16",
     },
+    {
+      ...infoDoc(unaRoutePage, [points(unaRoutePage.POINTS)], unaRoutePage.FAQ_TITLE),
+      updated: "2026-12-17",
+    },
   ];
 }
 
@@ -454,6 +459,7 @@ export function llmsTxt() {
           ...ROUTE_PAGES.map((r) => entry(r.h1, r.slug, r.metaDescription)),
           entry(banurRoutePage.H1, banurRoutePage.PATH, banurRoutePage.DESCRIPTION),
           entry(ambalaCityRoutePage.H1, ambalaCityRoutePage.PATH, ambalaCityRoutePage.DESCRIPTION),
+          entry(unaRoutePage.H1, unaRoutePage.PATH, unaRoutePage.DESCRIPTION),
           "",
         ]
       : []),
