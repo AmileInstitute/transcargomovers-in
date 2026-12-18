@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { HEAD_OFFICE, LOCATION_GROUPS, SITE, mapEmbed, mapsLink, officeAddress } from "@/lib/site";
+import { CHANDIGARH_AREAS, HEAD_OFFICE, LOCATION_GROUPS, SITE, mapEmbed, mapsLink, officeAddress } from "@/lib/site";
 import { OfficeDetails } from "@/components/page/BranchOffice";
 import { SectionHeading, TextLink } from "@/components/ui";
 import { ROUTE_PAGES, routeName } from "@/content/routes";
@@ -23,7 +23,7 @@ export default function ServiceAreas() {
         <SectionHeading
           id="areas-title"
           align="center"
-          title="Packers and movers in Mohali, Panchkula, Zirakpur and beyond."
+          title="Packers and movers across Chandigarh sectors, Mohali & Panchkula."
           lead="Every sector of Chandigarh and the towns around it for local shifting, plus interstate moves to Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad and more."
         />
 
@@ -44,6 +44,31 @@ export default function ServiceAreas() {
 
           <div className="min-w-0 rounded-2xl bg-mist p-4 sm:rounded-[var(--radius-card)] sm:p-8 lg:col-span-7">
             <div className="space-y-2.5 sm:space-y-7">
+              <div>
+                <h3 className="text-[0.76rem] font-semibold tracking-tight text-ink/60 sm:text-[0.82rem]">
+                  Chandigarh sectors we serve
+                </h3>
+                <ul className="mt-2 flex flex-wrap gap-2 max-sm:snap-row max-sm:[--snap-w:auto] sm:mt-3">
+                  {CHANDIGARH_AREAS.map((area) => (
+                    <li
+                      key={area}
+                      className="inline-flex h-10 items-center rounded-full bg-white px-3.5 text-[0.82rem] font-medium whitespace-nowrap text-ink sm:h-9 sm:px-4 sm:text-[0.86rem] shadow-[0_1px_2px_rgba(11,18,36,0.06)]"
+                    >
+                      {area}
+                    </li>
+                  ))}
+                </ul>
+                <p className="mt-2.5 text-[0.78rem] text-muted sm:text-[0.82rem]">
+                  Planning a family or student move? Read our{" "}
+                  <Link
+                    href="/blog/best-sectors-in-chandigarh-for-families-students"
+                    className="font-medium text-navy-800 underline decoration-navy-800/30 underline-offset-4 hover:decoration-navy-800"
+                  >
+                    guide to Chandigarh sectors for families and students
+                  </Link>
+                  .
+                </p>
+              </div>
               {GROUPS.map((g) => (
                 <div key={g.title}>
                   <h3 className="text-[0.76rem] font-semibold tracking-tight text-ink/60 sm:text-[0.82rem]">{g.title}</h3>

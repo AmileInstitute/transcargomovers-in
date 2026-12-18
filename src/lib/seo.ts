@@ -28,7 +28,7 @@ const serviceImage = (slug: string) => SERVICES.find((s) => s.slug === slug)?.im
  * Must contain all 68 planned URLs (SITE-PLAN.md).
  */
 export const LIVE_ROUTES: Route[] = [
-  { path: "/", priority: 1, changeFrequency: "weekly", lastModified: SITE_UPDATED, images: ["/images/hero.webp"] },
+  { path: "/", priority: 1, changeFrequency: "weekly", lastModified: "2026-12-17", images: ["/images/hero.webp"] },
   ...SERVICE_PAGES.map(
     (p): Route => ({
       path: p.slug,

@@ -10,7 +10,7 @@ export default function Process() {
           <SectionHeading
             id="process-title"
             title="How our shifting process works, step by step."
-            lead="From your first call to the last box unpacked, our Chandigarh movers follow the same four proven steps on every job."
+            lead="From your first call to the last box unpacked, our Chandigarh crew follows the same four proven steps on every job."
             className="lg:col-span-6"
           />
           <div className="relative aspect-[2/1] overflow-hidden rounded-2xl bg-mist sm:aspect-[16/9] sm:rounded-[var(--radius-card)] lg:col-span-6 lg:aspect-[16/8]">

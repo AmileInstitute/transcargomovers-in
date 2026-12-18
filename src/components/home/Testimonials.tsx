@@ -11,7 +11,7 @@ export default function Testimonials() {
         <SectionHeading
           id="reviews-title"
           align="center"
-          title="Customer reviews of Trans Cargo Packers and Movers."
+          title="Customer reviews after moving with Trans Cargo."
           lead="Real moves, real people. Families, professionals and businesses on relocating with Trans Cargo Packers and Movers Chandigarh."
         />
 

@@ -18,12 +18,12 @@ export default function Hero() {
           id="hero-title"
           className="hero-in display mx-auto max-w-[900px] text-[1.95rem] leading-[1.02] text-ink sm:text-[3.6rem] sm:leading-[0.98] lg:text-[4.6rem]"
         >
-          Trusted packers and movers in Chandigarh.
+          Packers and Movers Chandigarh — Trusted Since {SITE.foundingYear}.
         </h1>
 
-        <p className="hero-in mx-auto mt-3 max-w-[540px] [--d:120ms] text-[0.9rem] leading-relaxed text-ink/70 sm:mt-6 sm:text-[1.08rem]">
-          Since {SITE.foundingYear}, insured home shifting, office relocation, car &amp; bike transport and storage,
-          handled end-to-end by trained packers. Free quote, no hidden charges.
+        <p className="hero-in mx-auto mt-3 max-w-[560px] [--d:120ms] text-[0.9rem] leading-relaxed text-ink/70 sm:mt-6 sm:text-[1.08rem]">
+          Since {SITE.foundingYear}, insured home shifting, office relocation, car &amp; bike transport and storage across
+          Chandigarh tricity. Local shifting from <strong className="font-semibold text-ink">₹4,000</strong> — free quote, no hidden charges.
         </p>
 
         <div className="hero-in mt-5 grid grid-cols-2 gap-2 [--d:220ms] sm:mt-8 sm:flex sm:flex-row sm:items-center sm:justify-center sm:gap-3">
@@ -34,6 +34,12 @@ export default function Hero() {
             <PhoneIcon className="size-4 text-accent" /> {SITE.phone.display}
           </ButtonAnchor>
         </div>
+
+        <p className="hero-in mt-3 [--d:280ms] text-[0.8rem] text-muted sm:mt-4 sm:text-[0.84rem]">
+          <a href="#pricing" className="font-medium text-navy-800 underline decoration-navy-800/30 underline-offset-4 hover:decoration-navy-800">
+            See 2026 Chandigarh shifting charges
+          </a>
+        </p>
 
         <ul className="hero-in mt-4 flex flex-wrap [--d:320ms] lg:hidden items-center justify-center gap-x-4 gap-y-1.5 text-[0.78rem] text-muted sm:mt-7 sm:gap-x-6 sm:gap-y-2 sm:text-[0.84rem]">
           <li>

@@ -24,7 +24,7 @@ import type { BlogContent } from "./types";
  */
 
 export const zirakpurPrice: BlogContent = {
-  slug: "packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
+  slug: "packers-and-movers-price-in-zirakpur-trusted-movers-since-2018",
   metaTitle: "Packers and Movers Price in Zirakpur: 2026 Rates by Route",
   metaDescription:
     "Zirakpur moving prices for 2026 by home size and route: within Zirakpur, to Chandigarh, Mohali and Panchkula, and what makes a tower-flat move cost more.",

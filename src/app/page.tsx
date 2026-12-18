@@ -9,6 +9,7 @@ import Process from "@/components/home/Process";
 import Pricing from "@/components/home/Pricing";
 import ServiceAreas from "@/components/home/ServiceAreas";
 import Testimonials from "@/components/home/Testimonials";
+import RelocationStandards from "@/components/home/RelocationStandards";
 import Faq from "@/components/home/Faq";
 import FinalCta from "@/components/home/FinalCta";
 import { homeJsonLd, jsonLdString } from "@/lib/schema";
@@ -34,6 +35,7 @@ export default function HomePage() {
       <Pricing />
       <ServiceAreas />
       <Testimonials />
+      <RelocationStandards />
       <Faq />
       <FinalCta />
     </>

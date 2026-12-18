@@ -10,7 +10,7 @@ export default function WhyChooseUs() {
         <SectionHeading
           id="why-title"
           align="center"
-          title="Why choose Trans Cargo as your packers and movers in Chandigarh."
+          title="Why families choose the best packers and movers in Chandigarh."
           lead="Skilled relocation specialists, premium packing material and a process built to prevent delays and damage."
         />
 

@@ -319,6 +319,21 @@ export const LOCATION_GROUPS: { region: string; places: Place[] }[] = REGIONS.ma
 
 export const ALL_PLACES = LOCATION_GROUPS.flatMap((g) => g.places);
 
+export const CHANDIGARH_AREAS = [
+  "Sector 7–11",
+  "Sector 15",
+  "Sector 17",
+  "Sector 22",
+  "Sector 34",
+  "Sector 35",
+  "Sector 43",
+  "Sector 44",
+  "Manimajra",
+  "IT Park",
+  "Industrial Area Phase 1 & 2",
+  "Dhanas",
+];
+
 /* ------------------------------------------------------------------ */
 /* Navigation                                                          */
 /* ------------------------------------------------------------------ */
@@ -416,6 +431,47 @@ export const PRICING = [
   { size: "Intercity / interstate", local: "From ₹8,000", note: "Depends on distance & volume" },
 ];
 
+export const INTERCITY_PRICING = [
+  { size: "Room or PG shifting (local)", local: "₹1,500 – ₹4,000", note: "Single room or few cartons" },
+  { size: "Chandigarh to Delhi NCR (1 BHK)", local: "₹8,000 – ₹18,000", note: "Packing, loading & ~250 km transport" },
+  { size: "Chandigarh to Delhi NCR (2 BHK)", local: "₹14,000 – ₹30,000", note: "Includes furniture dismantling & refitting" },
+  { size: "To Punjab, Haryana & Himachal", local: "₹9,000 – ₹24,000", note: "Patiala, Ambala, Shimla, Baddi, Kangra" },
+  { size: "Office shifting (local / intercity)", local: "₹12,000 – ₹42,000", note: "Desks, IT systems & labelled files" },
+  { size: "Car transport (open / enclosed)", local: "₹4,500 – ₹16,000", note: "Door-to-door carrier service" },
+  { size: "Bike transport (bubble & foam packed)", local: "₹1,500 – ₹5,500", note: "Local & interstate bike shifting" },
+];
+
+export const RELOCATION_STANDARDS = [
+  {
+    tag: "Packing",
+    title: "Multi-layer packing materials for fragile & wooden items",
+    text: "Every household and office shift uses 5-ply heavy-duty cartons, bubble wrap, foam cushioning, corrugated sheet rolls and waterproof stretch film — protecting glassware, LED TVs and polished furniture through monsoon weather and Himachal hill routes.",
+    href: "/packing-moving-services",
+    linkText: "See packing and moving standards",
+  },
+  {
+    tag: "Fleet",
+    title: "Closed-body GPS trucks for narrow lanes & highways",
+    text: "We match the vehicle to the lane: compact pickups for narrow Sector 15, Sector 22 and Manimajra streets or society basements, and 14 ft to 19 ft closed-body GPS containers for full 2–4 BHK and interstate moves.",
+    href: "/blog/truck-no-entry-timings-house-shifting-chandigarh-mohali-zirakpur",
+    linkText: "Check Chandigarh truck no-entry timings",
+  },
+  {
+    tag: "Paperwork",
+    title: "Written quote, GST invoice & transit insurance",
+    text: "After a free home or video survey, you receive an itemised written estimate with no hidden stair or toll add-ons. Corporate and government employees get a valid GST bill, consignment note (bilty) and transit insurance policy.",
+    href: "/blog/how-to-file-a-claim-if-goods-are-damaged-during-shifting",
+    linkText: "Read about transit insurance & claims",
+  },
+  {
+    tag: "Verification",
+    title: "4 checks before hiring movers in Chandigarh",
+    text: "Always verify a real local office (visit us in Manimajra), check active GST registration, insist on a written inventory-based quote instead of an unusually low verbal rate, and confirm unloading and unpacking terms upfront.",
+    href: "/blog/trusted-packers-in-chandigarh-for-reliable-shifting-services-at-best-price",
+    linkText: "How to verify trusted packers in Chandigarh",
+  },
+] as const;
+
 export const PRICE_FACTORS = [
   "Distance between pickup and drop",
   "Volume of goods and home size",
@@ -491,5 +547,13 @@ export const FAQS = [
   {
     q: "Can I track my shipment during the move?",
     a: "Yes. You can follow the status of your goods during the move, and our support team is available 24/7 for updates and questions.",
+  },
+  {
+    q: "Do you provide a GST bill and written quote for office or government transfers?",
+    a: "Yes. Trans Cargo gives an itemised written quote after a free home or video survey, along with a GST invoice, consignment note (bilty) and transit insurance documents for corporate or government transfer reimbursement.",
+  },
+  {
+    q: "How do you handle Chandigarh sector lanes and truck no-entry timings?",
+    a: "We plan pickup and delivery around Chandigarh traffic windows and society gate hours, using compact pickups for narrow sector lanes or society basements and closed-body trucks for highway routes.",
   },
 ];

@@ -194,7 +194,7 @@ export const BLOG_POSTS: BlogPost[] = [
     target: "/panchkula",
   },
   {
-    slug: "packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
+    slug: "packers-and-movers-price-in-zirakpur-trusted-movers-since-2018",
     category: "Tricity guides",
     title: "Packers and Movers Price in Zirakpur",
     target: "/zirakpur",

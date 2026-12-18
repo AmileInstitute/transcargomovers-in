@@ -11,7 +11,7 @@ export default function Services() {
         <SectionHeading
           id="services-title"
           align="center"
-          title="Packing and moving services in Chandigarh."
+          title="Packers and movers services in Chandigarh."
           lead="One trusted team for every part of your move, from a single room to a full office, inside the tricity or across India."
         />
 

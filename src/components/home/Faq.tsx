@@ -5,7 +5,7 @@ import { ButtonAnchor, SectionHeading } from "@/components/ui";
 
 export default function Faq() {
   return (
-    <section id="faq" aria-labelledby="faq-title" className="bg-white py-10 sm:py-20 lg:py-28">
+    <section id="faq" aria-labelledby="faq-title" className="bg-mist py-10 sm:py-20 lg:py-28">
       <div className="container-x">
         <SectionHeading
           id="faq-title"

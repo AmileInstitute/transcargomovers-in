@@ -24,6 +24,11 @@ const nextConfig: NextConfig = {
       { source: "/index.php", destination: "/", permanent: true },
       { source: "/nalagrh", destination: "/nalagarh", permanent: true },
       { source: "/about.aspx", destination: "/about-us", permanent: true },
+      {
+        source: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
+        destination: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2018",
+        permanent: true,
+      },
       // Common alternative names for the llms-full.txt file.
       { source: "/full-llms.txt", destination: "/llms-full.txt", permanent: true },
       { source: "/llms_full.txt", destination: "/llms-full.txt", permanent: true },

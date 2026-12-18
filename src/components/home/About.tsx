@@ -26,7 +26,7 @@ export default function About() {
       <div className="container-x">
         <div className="reveal mx-auto max-w-[920px] text-center">
           <h2 id="about-title" className="display text-[1.55rem] leading-[1.1] text-ink sm:text-[2.4rem] sm:leading-[1.06] lg:text-[2.75rem]">
-            About Trans Cargo Packers and Movers Chandigarh.
+            About Trans Cargo — Movers Packers Chandigarh.
           </h2>
 
           <p className="mt-4 text-[1.18rem] leading-[1.42] font-medium tracking-[-0.025em] text-ink sm:mt-8 sm:text-[2rem] sm:leading-[1.35] lg:text-[2.35rem]">
@@ -42,7 +42,7 @@ export default function About() {
           <p className="mx-auto mt-4 max-w-[620px] text-[0.86rem] leading-[1.65] text-muted sm:mt-8 sm:text-[0.98rem] sm:leading-[1.75]">
             <strong className="font-semibold text-ink">Trans Cargo Packers and Movers Chandigarh</strong> has built its
             name on one rule: do the job right, every single time. Premium packing material, trained crews and
-            GPS-enabled vehicles are why families and businesses call us the movers and packers in Chandigarh they trust.
+            GPS-enabled vehicles are why families and businesses call us the movers packers Chandigarh residents trust.
           </p>
 
           <ul className="mx-auto mt-5 grid max-w-[720px] grid-cols-2 gap-2 sm:mt-8 sm:flex sm:flex-wrap sm:justify-center">
