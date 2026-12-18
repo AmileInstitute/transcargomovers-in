@@ -30,7 +30,7 @@ export default function FinalCta() {
         <div className="relative mx-auto mt-7 aspect-[16/8] max-w-[960px] overflow-hidden rounded-t-[1.25rem] sm:mt-16 sm:aspect-[16/7] sm:rounded-t-[1.5rem]">
           <Image
             src="/images/truck-side.webp"
-            alt=""
+            alt="Trans Cargo closed moving truck ready for household shifting in Chandigarh"
             fill
             sizes="(min-width: 1024px) 960px, 100vw"
             className="object-cover object-[center_70%]"
