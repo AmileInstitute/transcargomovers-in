@@ -2,10 +2,19 @@ import { CITY_PAGES } from "@/content/cities";
 import { ROUTE_PAGES, routeName } from "@/content/routes";
 import { SERVICE_PAGES } from "@/content/services";
 import { REGIONS, cityBySlug } from "@/lib/cities";
-import { OG_SIZE, OG_TYPE, ogAlt, ogImage, type OgCard } from "@/lib/og";
-import { SERVICES } from "@/lib/site";
+import { OG_SIZE, OG_TYPE, ogImage, type OgCard } from "@/lib/og";
+import { SERVICES, SITE } from "@/lib/site";
 
-/** Share cards for the service, city and route pages (see src/lib/og.tsx). */
+/**
+ * Share cards for the service, city and route pages (see src/lib/og.tsx).
+ *
+ * Each page gets its own card, but they all share one alt text. Per-page alt needs
+ * generateImageMetadata, and the webpack production build (next.config.ts explains why it
+ * is webpack) can't prerender generateImageMetadata cards inside a [slug] folder.
+ */
+export const alt = `Packers and movers around Chandigarh: ${SITE.name}`;
+export const size = OG_SIZE;
+export const contentType = OG_TYPE;
 
 function card(slug: string): OgCard | null {
   const path = `/${slug}`;
@@ -29,12 +38,6 @@ function card(slug: string): OgCard | null {
 
 export function generateStaticParams() {
   return [...SERVICE_PAGES, ...CITY_PAGES, ...ROUTE_PAGES].map((c) => ({ slug: c.slug.slice(1) }));
-}
-
-export async function generateImageMetadata({ params }: { params: { slug: string } | Promise<{ slug: string }> }) {
-  const { slug } = await params;
-  const c = card(slug);
-  return c ? [{ id: "card", alt: ogAlt(c), size: OG_SIZE, contentType: OG_TYPE }] : [];
 }
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {

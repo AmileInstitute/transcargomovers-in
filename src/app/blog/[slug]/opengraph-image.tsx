@@ -1,8 +1,16 @@
 import { BLOG_CONTENT } from "@/content/blog";
 import { BLOG_POSTS } from "@/lib/blog";
-import { OG_SIZE, OG_TYPE, ogAlt, ogImage, type OgCard } from "@/lib/og";
+import { OG_SIZE, OG_TYPE, ogImage, type OgCard } from "@/lib/og";
+import { SITE } from "@/lib/site";
 
-/** Share cards for blog posts (see src/lib/og.tsx). Slugs may arrive percent-encoded. */
+/**
+ * Share cards for blog posts (see src/lib/og.tsx). Slugs may arrive percent-encoded.
+ *
+ * One alt text for every post, for the same reason as src/app/[slug]/opengraph-image.tsx.
+ */
+export const alt = `Moving guide from ${SITE.name}`;
+export const size = OG_SIZE;
+export const contentType = OG_TYPE;
 
 function card(raw: string): OgCard | null {
   let slug = raw;
@@ -16,12 +24,6 @@ function card(raw: string): OgCard | null {
 
 export function generateStaticParams() {
   return BLOG_CONTENT.map((c) => ({ slug: c.slug }));
-}
-
-export async function generateImageMetadata({ params }: { params: { slug: string } | Promise<{ slug: string }> }) {
-  const { slug } = await params;
-  const c = card(slug);
-  return c ? [{ id: "card", alt: ogAlt(c), size: OG_SIZE, contentType: OG_TYPE }] : [];
 }
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
