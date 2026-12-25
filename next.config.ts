@@ -1,5 +1,26 @@
 import type { NextConfig } from "next";
 
+// Old URLs that still get traffic, links or are in Google's index (SITE-PLAN.md section 1b).
+const OLD_PATHS = [
+  { source: "/index.php", destination: "/" },
+  { source: "/nalagrh", destination: "/nalagarh" },
+  { source: "/about.aspx", destination: "/about-us" },
+  {
+    source: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
+    destination: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2018",
+  },
+  // Common alternative names for the llms-full.txt file.
+  { source: "/full-llms.txt", destination: "/llms-full.txt" },
+  { source: "/llms_full.txt", destination: "/llms-full.txt" },
+];
+
+// Same value as SITE.url in src/lib/site.ts. Written out here because `next start` loads this file
+// on the server, where src/ may not exist.
+const SITE_URL = "https://www.transcargomovers.in";
+
+// Matches the bare domain only, so www, localhost and preview hosts are left alone.
+const APEX_HOST = [{ type: "host" as const, value: "transcargomovers\\.in" }];
+
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
@@ -28,21 +49,19 @@ const nextConfig: NextConfig = {
     config.module.rules.push({ resource: /\.css$/i, enforce: "pre", use: ["@tailwindcss/webpack"] });
     return config;
   },
-  // Old URLs that still get traffic, links or are in Google's index (SITE-PLAN.md section 1b).
-  // `permanent: true` sends a 308, which search engines treat the same as a 301.
   async redirects() {
     return [
-      { source: "/index.php", destination: "/", permanent: true },
-      { source: "/nalagrh", destination: "/nalagarh", permanent: true },
-      { source: "/about.aspx", destination: "/about-us", permanent: true },
-      {
-        source: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
-        destination: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2018",
-        permanent: true,
-      },
-      // Common alternative names for the llms-full.txt file.
-      { source: "/full-llms.txt", destination: "/llms-full.txt", permanent: true },
-      { source: "/llms_full.txt", destination: "/llms-full.txt", permanent: true },
+      // One host only: transcargomovers.in -> https://www.transcargomovers.in (the canonical host).
+      // Old paths come first and go straight to their final www URL, so they never take two hops.
+      ...OLD_PATHS.map(({ source, destination }) => ({
+        source,
+        has: APEX_HOST,
+        destination: `${SITE_URL}${destination}`,
+        statusCode: 301 as const,
+      })),
+      { source: "/:path*", has: APEX_HOST, destination: `${SITE_URL}/:path*`, statusCode: 301 },
+      // `permanent: true` sends a 308, which search engines treat the same as a 301.
+      ...OLD_PATHS.map((r) => ({ ...r, permanent: true })),
     ];
   },
   async headers() {
