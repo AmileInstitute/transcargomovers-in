@@ -149,7 +149,7 @@ export default function Footer() {
           <p>
             Designed and Developed by{" "}
             <a
-              href="https://www.marketingpulse.in/web-design-development"
+              href="https://www.marketingpulse.in/"
               target="_blank"
               rel="noopener"
               className="font-medium text-ink underline-offset-4 transition-colors hover:text-accent hover:underline"

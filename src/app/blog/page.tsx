@@ -27,11 +27,17 @@ const CATEGORY_INTRO: Record<(typeof BLOG_CATEGORIES)[number], string> = {
   Storage: "Keeping your goods safe between two homes: when storage beats extending the rent, and what to check.",
 };
 
-/** Written posts, in the order of the blog map, with their content. */
+/**
+ * Written posts with their content, newest first by `updated`, so a new post goes to the top on its own.
+ * All dates start "YYYY-MM-DD" in India time, so they sort correctly as text.
+ */
 const POSTS = BLOG_POSTS.flatMap((p) => {
   const c = BLOG_CONTENT.find((x) => x.slug === p.slug);
   return c ? [{ post: p, content: c }] : [];
-});
+}).sort((a, b) => b.content.updated.localeCompare(a.content.updated));
+
+/** Newest posts of any category, shown first. They also stay in their own category below. */
+const LATEST = POSTS.slice(0, 6);
 
 const GROUPS = BLOG_CATEGORIES.map((cat) => ({ cat, items: POSTS.filter((x) => x.post.category === cat) })).filter(
   (g) => g.items.length > 0,
@@ -47,6 +53,36 @@ const jsonLd = graph(
   ),
 );
 
+function PostCard({ post, content }: (typeof POSTS)[number]) {
+  return (
+    <li>
+      <Link
+        href={postPath(post)}
+        className="lift group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-line/70 sm:rounded-[var(--radius-card)]"
+      >
+        <div className="relative aspect-[16/9] bg-mist">
+          <Image
+            src={content.image.src}
+            alt={content.image.alt}
+            fill
+            sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
+            className="object-cover"
+          />
+        </div>
+        <div className="flex flex-1 flex-col p-4 sm:p-6">
+          <h3 className="text-[1rem] leading-snug font-semibold tracking-[-0.02em] text-ink group-hover:text-accent sm:text-[1.1rem]">
+            {content.h1}
+          </h3>
+          <p className="mt-2 text-[0.84rem] leading-relaxed text-muted sm:text-[0.92rem]">{content.excerpt}</p>
+          <p className="mt-auto pt-3 text-[0.74rem] text-muted sm:pt-4 sm:text-[0.8rem]">
+            Updated <time dateTime={content.updated}>{displayDateTime(content.updated)}</time>
+          </p>
+        </div>
+      </Link>
+    </li>
+  );
+}
+
 export default function BlogIndex() {
   return (
     <>
@@ -58,41 +94,28 @@ export default function BlogIndex() {
         quoteHref="/request-quote"
       />
 
+      <section aria-labelledby="latest" className={cx("py-9 sm:py-16 lg:py-20", tone(0))}>
+        <div className="container-x">
+          <SectionHeading id="latest" title="Latest guides" lead="Our newest posts on moving in Chandigarh, the tricity and Himachal." />
+          <ul className="mt-6 grid gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+            {LATEST.map((x) => (
+              <PostCard key={x.post.slug} {...x} />
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {GROUPS.map((g, i) => (
         <section
           key={g.cat}
           aria-labelledby={`cat-${i}`}
-          className={cx("py-9 sm:py-16 lg:py-20", tone(i))}
+          className={cx("py-9 sm:py-16 lg:py-20", tone(i + 1))}
         >
           <div className="container-x">
             <SectionHeading id={`cat-${i}`} title={g.cat} lead={CATEGORY_INTRO[g.cat]} />
             <ul className="mt-6 grid gap-4 sm:mt-10 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
-              {g.items.map(({ post, content }) => (
-                <li key={post.slug}>
-                  <Link
-                    href={postPath(post)}
-                    className="lift group flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-card ring-1 ring-line/70 sm:rounded-[var(--radius-card)]"
-                  >
-                    <div className="relative aspect-[16/9] bg-mist">
-                      <Image
-                        src={content.image.src}
-                        alt={content.image.alt}
-                        fill
-                        sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="flex flex-1 flex-col p-4 sm:p-6">
-                      <h3 className="text-[1rem] leading-snug font-semibold tracking-[-0.02em] text-ink group-hover:text-accent sm:text-[1.1rem]">
-                        {content.h1}
-                      </h3>
-                      <p className="mt-2 text-[0.84rem] leading-relaxed text-muted sm:text-[0.92rem]">{content.excerpt}</p>
-                      <p className="mt-auto pt-3 text-[0.74rem] text-muted sm:pt-4 sm:text-[0.8rem]">
-                        Updated <time dateTime={content.updated}>{displayDateTime(content.updated)}</time>
-                      </p>
-                    </div>
-                  </Link>
-                </li>
+              {g.items.map((x) => (
+                <PostCard key={x.post.slug} {...x} />
               ))}
             </ul>
           </div>
