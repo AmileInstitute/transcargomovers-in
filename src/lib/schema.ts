@@ -66,6 +66,7 @@ export function orgNode(): Node {
     email: SITE.email,
     telephone: SITE.phone.tel,
     foundingDate: String(SITE.foundingYear),
+    taxID: SITE.gstin,
     address: postal(HEAD_OFFICE),
     sameAs,
     contactPoint: {
@@ -133,7 +134,7 @@ export function businessNode(full = false): Node {
         ],
     ...(full && {
       description:
-        "Packers and movers in Chandigarh offering household shifting, office relocation, packing and moving, car and bike transportation, pet relocation and warehousing across Mohali, Panchkula, Zirakpur, Himachal and Punjab.",
+        "Packers and movers in Chandigarh offering household shifting, office relocation, packing and moving, car and bike transportation and warehousing across Mohali, Panchkula, Zirakpur, Himachal and Punjab.",
       knowsAbout: [
         "Household shifting",
         "Office relocation",
@@ -141,7 +142,6 @@ export function businessNode(full = false): Node {
         "Car transportation",
         "Bike transportation",
         "Warehousing and storage",
-        "Pet relocation",
         "Interstate relocation",
       ],
       hasOfferCatalog: {

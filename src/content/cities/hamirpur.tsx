@@ -29,7 +29,7 @@ export const hamirpur: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Hamirpur: a ridge town built around its colleges",
+      title: "House shifting in Hamirpur, a town built around its colleges",
       blocks: [
         {
           kind: "text",
@@ -119,7 +119,7 @@ export const hamirpur: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      title: "What a move in Hamirpur costs",
+      title: "Packers and movers charges in Hamirpur",
       intro: "We quote Hamirpur moves after seeing the goods. The price is built from these.",
       blocks: [
         hillCostFactors("Hamirpur"),
@@ -219,7 +219,7 @@ export const hamirpur: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Hamirpur and the campuses and villages around it.",
+  servicesIntro: "All six services are available in Hamirpur and the campuses and villages around it.",
 
   faqTitle: "Questions about packers and movers in Hamirpur",
   faqs: [

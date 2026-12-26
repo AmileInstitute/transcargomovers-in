@@ -12,6 +12,7 @@ export const zirakpur: CityContent = {
   h1: "Packers and movers in Zirakpur",
   lead: "Trans Cargo shifts flats, houses and offices across Zirakpur, from the towers on VIP Road and Patiala Road to Baltana, Lohgarh and Peer Muchalla. Room shifting starts at about ₹1,500 and a 1 BHK flat costs ₹3,500 to ₹8,000, with society permissions and lift timings planned in advance.",
   points: ["High-rise society moves", "Lift and gate permissions planned", "Local office in Dhakoli, Zirakpur"],
+  updated: "2026-12-26",
   image: HERO.doorstep,
   priceRange: { low: 1500, high: 24000 },
 
@@ -19,7 +20,7 @@ export const zirakpur: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Moving in Zirakpur: apartment towers where the lift sets the schedule",
+      title: "House shifting in Zirakpur: society flats where the lift sets the schedule",
       blocks: [
         {
           kind: "text",
@@ -120,6 +121,71 @@ export const zirakpur: CityContent = {
       ],
     },
     {
+      id: "routes",
+      nav: "Route prices",
+      title: "Zirakpur to Chandigarh, Mohali, Panchkula and Delhi: shifting charges by route",
+      intro: "Moves inside the tricity use the same local rates, because the drive is short and most of the cost is packing and labour.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "House shifting rates from Zirakpur by route",
+          head: ["Route", "1 BHK", "2 or 3 BHK", "What to plan for"],
+          rows: [
+            ["Within Zirakpur", "₹3,500 – ₹8,000", "₹6,500 – ₹15,000", "Gate pass and lift slot at both societies."],
+            ["Zirakpur to Chandigarh", "₹3,500 – ₹8,000", "₹6,500 – ₹15,000", "About 12 km. Heavy trucks cannot cross the border from 8:30 to 10:30 am and 5 to 8 pm."],
+            ["Zirakpur to Mohali", "₹3,500 – ₹8,000", "₹6,500 – ₹15,000", "Airport Road is closed to heavy vehicles from 8 to 11 am and 5 to 8 pm."],
+            ["Zirakpur to Panchkula", "₹3,500 – ₹8,000", "₹6,500 – ₹15,000", "Stairs in the older sectors, society hours in Sector 20."],
+            ["Zirakpur to Delhi NCR", "₹8,000 – ₹18,000", "₹14,000 – ₹30,000 (2 BHK)", "About 250 km on the Ambala highway, usually delivered the next day."],
+            ["Zirakpur to a city in Punjab, Haryana or Himachal", "₹9,000 – ₹24,000", "₹9,000 – ₹24,000", "One range for any home size. Distance and volume decide where you fall in it."],
+          ],
+          footnote: "Indicative 2026 prices. Your own price is fixed in a written quote after a survey.",
+        },
+      ],
+    },
+    {
+      id: "society",
+      nav: "Society rules",
+      title: "Moving in or out of a Zirakpur society: NOC, gate pass and lift booking",
+      intro: "Each society has its own rules, so ask your office for them in writing. Most ask for some version of the following.",
+      blocks: [
+        {
+          kind: "checklist",
+          title: "When you move out",
+          items: [
+            "Maintenance and other dues cleared up to the current month",
+            "A no-dues letter, NOC or gate pass from the society office",
+            "Notice of the date, often 24 to 72 hours ahead",
+            "The truck number and the number of workers, given at the guard desk",
+            "For tenants, a note or a call from the flat owner",
+          ],
+        },
+        {
+          kind: "checklist",
+          title: "When you move in",
+          items: [
+            "Possession letter or rent agreement, with a photo ID",
+            "Service lift booked for the morning, with any refundable deposit paid",
+            "Permission for the truck to stand near your tower",
+            "Tenant verification filed by the owner, if you are renting",
+            "A check that the lift in a new tower is actually running",
+          ],
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              Many societies stop goods movement at 5 or 6 pm. A 2 BHK on a high floor can take most of a morning to pack
+              and load, so a move that starts at 3 pm rarely finishes in time. Our guide to{" "}
+              <A href={blogHref("why-choosing-the-best-packes-and-movers-in-zirakpur")}>
+                shifting in a Zirakpur high-rise
+              </A>{" "}
+              goes through deposits, damage and timings in more detail.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
       id: "local",
       nav: "Local know-how",
       title: "What to know before shifting in Zirakpur",
@@ -147,6 +213,44 @@ export const zirakpur: CityContent = {
                   <A href="/warehousing-services">our storage facility</A> and be delivered when the new one is ready.
                 </>
               ),
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "beyond-homes",
+      nav: "Rooms, shops, vehicles",
+      title: "Room, shop, office and vehicle shifting in Zirakpur",
+      blocks: [
+        {
+          kind: "cards",
+          items: [
+            {
+              title: "Single room or PG",
+              text: (
+                <>
+                  A bed, a cupboard and a few cartons fit in a small pickup and cost about ₹1,500 to ₹4,000. See what is
+                  included in <A href="/room-shifting-in-chandigarh">room shifting across the tricity</A>.
+                </>
+              ),
+            },
+            {
+              title: "Shops near the highway",
+              text: "A truck cannot stand for long on the highway side, so racks and counters are taken apart first and stock is cartoned by shelf. Loading is done after closing time.",
+            },
+            {
+              title: "Offices",
+              text: (
+                <>
+                  Desks, computers and files are labelled to the new floor plan and moved in the evening or over a
+                  weekend. Read about <A href="/office-shifting-services">our office shifting service</A>.
+                </>
+              ),
+            },
+            {
+              title: "Car or bike with the household",
+              text: "A bike is wrapped and strapped upright. A car going to another city travels on a carrier. Both can be on the same quote as your home.",
             },
           ],
         },
@@ -185,7 +289,7 @@ export const zirakpur: CityContent = {
   ],
 
   servicesIntro:
-    "All seven services are available at any address in Zirakpur, on their own or combined in one booking.",
+    "All six services are available at any address in Zirakpur, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Zirakpur",
   faqs: [
@@ -212,6 +316,14 @@ export const zirakpur: CityContent = {
     {
       q: "Do you shift a single room or PG in Zirakpur?",
       a: "Yes. Room and PG shifting within Zirakpur starts at about ₹1,500, depending on the number of items and the floor.",
+    },
+    {
+      q: "Do I need an NOC to shift out of a society in Zirakpur?",
+      a: "Most Zirakpur societies ask for a no-dues letter, an NOC or a gate pass before goods can leave. Clear your maintenance dues first and ask the office for the paper a day or two before the move, because security may stop the truck without it.",
+    },
+    {
+      q: "How much does it cost to shift from Zirakpur to Chandigarh?",
+      a: "It is a local move of about 12 km: ₹3,500 to ₹8,000 for a 1 BHK and ₹6,500 to ₹15,000 for a 2 or 3 BHK. The floor and the lift at both homes affect the price more than the distance.",
     },
   ],
 };

@@ -30,7 +30,7 @@ export const SECTIONS: Section[] = [
           "Where you are moving from and to, with the floor and whether there is a lift",
           "The size of the home or office, or a rough list of the bigger items",
           "Anything heavy, fragile or valuable, such as a piano, a large TV or glass furniture",
-          "A car, bike or pet that needs to move as well",
+          "A car or bike that needs to move as well",
           "Your preferred date, and whether it can move by a day or two",
           "Whether you want us to pack, or only to load and move",
         ],

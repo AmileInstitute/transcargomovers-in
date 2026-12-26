@@ -35,7 +35,7 @@ export const TITLE = "Packers and Movers Chandigarh to Una | Trans Cargo";
 export const DESCRIPTION =
   "Chandigarh to Una (~110 km) shifting for homes, offices and industrial staff. Trained packers, insured transit, GPS trucks. Get a free quote.";
 
-export const H1 = "Packers and Movers Chandigarh to Una – Trained Packers, Insured Transit, GPS Trucks";
+export const H1 = "Packers and movers from Chandigarh to Una";
 export const LEAD =
   "Looking for reliable packers and movers Chandigarh to Una? Trans Cargo handles door-to-door household shifting, office relocation, car or bike transport, and dedicated industrial staff shifting across the ~110 km Chandigarh–Ropar–Nangal–Una corridor. Every move includes trained in-house packers, multi-layer wrapping, GPS-tracked closed container trucks, optional transit insurance, and upfront written pricing starting around ₹8,000 for a 1 BHK—with zero hidden charges.";
 
@@ -560,7 +560,7 @@ export const SECTIONS: Section[] = [
   },
 ];
 
-export const FAQ_TITLE = "Packers and Movers Chandigarh to Una: Frequently Asked Questions";
+export const FAQ_TITLE = "Questions about moving from Chandigarh to Una";
 
 export const FAQS: FaqItem[] = [
   {

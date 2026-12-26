@@ -41,7 +41,7 @@ export const fazilka: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Fazilka: a border district headquarters far from the tricity",
+      title: "House shifting in Fazilka: always a long-distance move",
       blocks: [
         {
           kind: "text",
@@ -300,7 +300,7 @@ export const fazilka: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Fazilka, Abohar and Jalalabad for moves to and from anywhere in India.",
+  servicesIntro: "All six services are available in Fazilka, Abohar and Jalalabad for moves to and from anywhere in India.",
 
   faqTitle: "Questions about packers and movers in Fazilka",
   faqs: [

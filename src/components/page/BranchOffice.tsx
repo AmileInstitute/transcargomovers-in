@@ -13,6 +13,8 @@ export type OfficeInfo = {
   mapSrc: string;
   /** Google Business Profile link, shown as "See our reviews on Google". */
   reviewsUrl?: string;
+  /** Rating and review count on that profile. */
+  google?: { rating: string; reviews: number };
 };
 
 /**
@@ -65,7 +67,10 @@ export function OfficeDetails({
               rel="noopener"
               className="mt-3 inline-flex items-center gap-1.5 border-t border-line pt-3 text-[0.8rem] font-medium sm:mt-5 sm:pt-4 sm:text-[0.86rem] text-ink/75 transition-colors hover:text-accent"
             >
-              <StarIcon className="size-4 text-accent-bright" /> See our reviews on Google
+              <StarIcon className="size-4 text-accent-bright" />{" "}
+              {office.google
+                ? `${office.google.rating} on Google from ${office.google.reviews} reviews`
+                : "See our reviews on Google"}
               <ArrowUpRightIcon className="size-3.5" />
             </a>
           )}
@@ -113,6 +118,7 @@ export default function BranchOffice({ branch, place }: { branch: Branch; place:
             phone: branch.phone,
             directionsUrl: branch.mapsUrl,
             reviewsUrl: branch.mapsUrl,
+            google: branch.google,
             mapSrc: `https://maps.google.com/maps?q=${branch.geo.lat},${branch.geo.lng}&z=16&output=embed`,
           }}
         />

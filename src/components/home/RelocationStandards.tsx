@@ -9,7 +9,7 @@ export default function RelocationStandards() {
         <SectionHeading
           id="standards-title"
           align="center"
-          title="Packing materials, closed trucks, GST bills & safety checks."
+          title="What every move includes: packing, closed trucks and paperwork."
           lead="The packing layers, GPS-tracked vehicles, paperwork and verification steps included on every local and interstate move."
         />
 

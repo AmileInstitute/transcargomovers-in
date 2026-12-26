@@ -29,7 +29,7 @@ export const shimla: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Shifting in Shimla is mostly about the last hundred metres",
+      title: "House shifting in Shimla is mostly about the last hundred metres",
       blocks: [
         {
           kind: "text",
@@ -225,15 +225,6 @@ export const shimla: CityContent = {
                 </>
               ),
             },
-            {
-              title: "Moving a pet up the hill",
-              text: (
-                <>
-                  Many dogs get car sick on the bends after Parwanoo. See{" "}
-                  <A href="/pet-moving-services">how we drive pets to hill towns</A> before the day.
-                </>
-              ),
-            },
           ],
         },
       ],
@@ -264,7 +255,7 @@ export const shimla: CityContent = {
   ],
 
   servicesIntro:
-    "All seven services are available in Shimla, for moves within the town and between Shimla and anywhere in India.",
+    "All six services are available in Shimla, for moves within the town and between Shimla and anywhere in India.",
 
   faqTitle: "Questions about packers and movers in Shimla",
   faqs: [

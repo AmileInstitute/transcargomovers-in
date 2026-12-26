@@ -48,7 +48,7 @@ const TRIBUNE_TRUCK_BAN =
 export const pinjore: CityContent = {
   slug: "/pinjore",
   updated: "2026-12-16",
-  metaTitle: "Packers and Movers in Pinjore & Kalka | Charges 2026 – Trans Cargo",
+  metaTitle: "Packers and Movers in Pinjore & Kalka | Trans Cargo",
   metaDescription:
     "Movers and packers in Pinjore & Kalka: 1 BHK from ₹3,500, same-day local shifting, hill moves to Baddi, Solan and Shimla. Written quote, no hidden charges.",
   h1: "Packers and movers in Pinjore",
@@ -66,7 +66,7 @@ export const pinjore: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Packers and Movers in Pinjore: Local Shifting and Hill Moves with One Crew",
+      title: "House Shifting in Pinjore: Local Moves and Hill Moves with One Crew",
       intro:
         "Pinjore sits on NH-5, 22 km from Chandigarh, where the road to Baddi turns off and a few kilometres before the climb into Himachal begins at Parwanoo. That position shapes almost every move we do here.",
       blocks: [
@@ -341,7 +341,7 @@ export const pinjore: CityContent = {
     {
       id: "process",
       nav: "How it works",
-      title: "How Our Packers and Movers in Pinjore Handle Your Move",
+      title: "How We Handle a Move in Pinjore",
       intro: (
         <>
           Four steps, the same as in our <A href="/working-process">step-by-step moving process</A>, planned around
@@ -408,7 +408,7 @@ export const pinjore: CityContent = {
   ],
 
   servicesIntro:
-    "All seven services are available at any address in Pinjore, Kalka, HMT Township, Amravati Enclave and DLF Valley, on their own or in one booking.",
+    "All six services are available at any address in Pinjore, Kalka, HMT Township, Amravati Enclave and DLF Valley, on their own or in one booking.",
 
   faqTitle: "Questions about packers and movers in Pinjore",
   faqs: [

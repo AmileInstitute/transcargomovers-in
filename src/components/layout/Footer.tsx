@@ -119,12 +119,13 @@ export default function Footer() {
                 <ClockIcon className="mt-0.5 size-[18px] shrink-0 text-accent" />
                 Open 24 hours, 7 days a week
               </p>
+              <p>GSTIN: {SITE.gstin}</p>
             </address>
           </div>
         </div>
 
         <div className="mt-8 border-t border-ink/10 pt-6 sm:mt-14 sm:pt-8">
-          <h2 className="text-[0.86rem] font-semibold tracking-tight text-ink sm:text-[0.92rem]">Packers and movers near you</h2>
+          <h2 className="text-[0.86rem] font-semibold tracking-tight text-ink sm:text-[0.92rem]">Areas we serve</h2>
           <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-[0.8rem] sm:mt-4 sm:gap-x-5 sm:gap-y-2 sm:text-[0.88rem]">
             <li>
               <Link href="/" className="transition-colors hover:text-ink">
@@ -141,9 +142,20 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div className="mt-6 flex flex-col gap-2 border-t border-ink/10 pt-6 text-[0.76rem] sm:mt-10 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:pt-8 sm:text-[0.82rem]">
+        <div className="mt-6 flex flex-col gap-2 border-t border-ink/10 pt-6 text-[0.76rem] sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3 sm:pt-8 sm:text-[0.82rem]">
           <p>
             © <CopyrightYear /> {SITE.legalName}. All rights reserved.
+          </p>
+          <p>
+            Designed and Developed by{" "}
+            <a
+              href="https://www.marketingpulse.in/web-design-development"
+              target="_blank"
+              rel="noopener"
+              className="font-medium text-ink underline-offset-4 transition-colors hover:text-accent hover:underline"
+            >
+              Marketing Pulse
+            </a>
           </p>
           <p className="flex gap-5">
             <Link href="/sitemap.xml" className="hover:text-ink" prefetch={false}>

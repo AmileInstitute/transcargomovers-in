@@ -15,7 +15,7 @@ export const packingMoving: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Professional packing that gets your goods there in one piece",
+      title: "Professional packers for homes and offices in Chandigarh",
       blocks: [
         {
           kind: "text",
@@ -153,6 +153,55 @@ export const packingMoving: ServiceContent = {
       ],
     },
     {
+      id: "order",
+      nav: "Packing order",
+      title: "The order in which a home is packed",
+      intro: "Things you use least are packed first, and things you need last are packed last. The same order works if you pack on your own.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Room-by-room packing order",
+          head: ["Stage", "What is packed", "What to watch for"],
+          rows: [
+            ["1. Store room and lofts", "Suitcases, seasonal clothes, spare bedding", "Throw out or give away what you will not use, so you do not pay to move it."],
+            ["2. Books, files and decor", "Books, documents, frames, showpieces", "Small cartons for books. Original documents stay with you."],
+            ["3. Kitchen", "Glass, crockery, utensils, small appliances", "The slowest room. Keep out one set of plates and the kettle."],
+            ["4. Living room", "TV, sofa, tables, lamps", "Photograph the cables behind the TV before they are removed."],
+            ["5. Bedrooms", "Wardrobes, beds, mattresses", "Empty drawers. Fittings are bagged and tied to the furniture."],
+            ["6. Last carton", "Bedding, chargers, medicines, basic utensils", "Loaded last and opened first."],
+          ],
+        },
+      ],
+    },
+    {
+      id: "distance",
+      nav: "Local or long distance",
+      title: "Packing for a local move, a long-distance move and the hills",
+      blocks: [
+        {
+          kind: "cards",
+          items: [
+            {
+              title: "Within the tricity",
+              text: "The drive is short, so most knocks happen on stairs and at doors. Furniture edges and lift corners get the most attention, and hanging clothes can stay on their hangers.",
+            },
+            {
+              title: "To another city",
+              text: "Goods sit under each other for a day or more. Cartons are filled to the top so they cannot collapse, and heavy ones stay at the bottom of the stack.",
+            },
+            {
+              title: "To Himachal",
+              text: "Bends push a load sideways. Tall furniture is tied to the sides of the vehicle and gaps are filled, so nothing leans into the turns.",
+            },
+            {
+              title: "In the monsoon",
+              text: "Cartons and mattresses are covered with stretch film, and soft furniture gets a waterproof layer before it leaves the house.",
+            },
+          ],
+        },
+      ],
+    },
+    {
       id: "options",
       nav: "Options",
       title: "Choose how much of the packing we do",
@@ -225,7 +274,7 @@ export const packingMoving: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      title: "What packing and moving costs",
+      title: "Packing and moving charges in Chandigarh",
       intro: (
         <>
           For a full home move, packing is already included in our{" "}

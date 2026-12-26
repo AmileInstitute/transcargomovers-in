@@ -57,7 +57,7 @@ export const SECTIONS: Section[] = [
           },
           {
             title: "One booking for everything",
-            text: "House, office, car, bike, storage and pets can all go on one quote, planned around the same moving day.",
+            text: "House, office, car, bike and storage can all go on one quote, planned around the same moving day.",
           },
           {
             title: "Someone answers the phone",
@@ -133,7 +133,6 @@ export const SECTIONS: Section[] = [
         kind: "checklist",
         items: [
           "Load LPG cylinders, fuel, paint or other flammable items into the truck.",
-          "Put a pet in the back of the goods truck, even for a short local move.",
           <>
             Drive your car to another city instead of carrying it on a carrier. Read about{" "}
             <A href="/car-transportation-services">moving your car without adding kilometres</A>.

@@ -1,7 +1,7 @@
 import { FAQS, SITE, whatsappLink } from "@/lib/site";
 import { PhoneIcon, WhatsAppIcon } from "@/components/icons";
 import FaqList from "@/components/page/FaqList";
-import { ButtonAnchor, SectionHeading } from "@/components/ui";
+import { ButtonAnchor, SectionHeading, TextLink } from "@/components/ui";
 
 export default function Faq() {
   return (
@@ -16,6 +16,10 @@ export default function Faq() {
 
         <div className="mx-auto mt-6 max-w-[820px] sm:mt-12 lg:mt-14">
           <FaqList faqs={FAQS} />
+
+          <TextLink href="/faq" className="mt-4 sm:mt-6">
+            All questions about booking, packing, insurance and storage
+          </TextLink>
 
           <div className="mt-4 flex flex-col gap-3 rounded-2xl bg-mist p-4 sm:mt-8 sm:flex-row sm:items-center sm:justify-between sm:gap-5 sm:rounded-[var(--radius-card)] sm:p-7">
             <div>

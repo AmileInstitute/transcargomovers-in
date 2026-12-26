@@ -3,7 +3,6 @@ import { carTransportation } from "./car-transportation";
 import { householdShifting } from "./household-shifting";
 import { officeShifting } from "./office-shifting";
 import { packingMoving } from "./packing-moving";
-import { petMoving } from "./pet-moving";
 import type { ServiceContent } from "./types";
 import { warehousing } from "./warehousing";
 
@@ -15,5 +14,4 @@ export const SERVICE_PAGES: ServiceContent[] = [
   carTransportation,
   bikeTransportation,
   warehousing,
-  petMoving,
 ];

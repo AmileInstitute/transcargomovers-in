@@ -12,6 +12,7 @@ export const panchkula: CityContent = {
   h1: "Packers and movers in Panchkula",
   lead: "Trans Cargo moves homes and offices across Panchkula's sectors, Mansa Devi Complex and the sectors beyond the Ghaggar, and between Panchkula, Chandigarh and Mohali. A local 1 BHK move costs about ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, usually completed the same day.",
   points: ["All sectors, MDC and trans-Ghaggar", "Kothi floors and society flats", "About 12 km from our Chandigarh base"],
+  updated: "2026-12-26",
   image: HERO.cartons,
   priceRange: { low: 1500, high: 24000 },
 
@@ -19,7 +20,7 @@ export const panchkula: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Moving in Panchkula: a city of sectors, kothis and society flats",
+      title: "House shifting in Panchkula: kothi floors, society flats and transfers",
       blocks: [
         {
           kind: "text",
@@ -116,6 +117,78 @@ export const panchkula: CityContent = {
       ],
     },
     {
+      id: "home-types",
+      nav: "Kothi or flat",
+      title: "Shifting a kothi floor or a society flat in Panchkula",
+      intro: "Two homes with the same furniture can take very different amounts of work. This is how we plan each one.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "How the type of home changes a move in Panchkula",
+          head: ["Home", "What takes the time", "What to tell us"],
+          rows: [
+            [
+              "Ground floor of a kothi",
+              "Very little. The truck stands at the gate and nothing goes down stairs.",
+              "Whether the gate is wide enough for a sofa or a double-door fridge.",
+            ],
+            [
+              "First or second floor of a kothi",
+              "The staircase. Wardrobes and beds are taken apart in the room and carried down in parts.",
+              "The floor, the width of the stairs and any tight turn on the landing.",
+            ],
+            [
+              "Society flat in Sector 20",
+              "The lift. A free service lift makes this almost as quick as a ground floor.",
+              "Lift size, permitted hours and where the truck may stand.",
+            ],
+            [
+              "House in Mansa Devi Complex",
+              "The volume. Larger rooms hold more and heavier furniture.",
+              "Solid-wood beds, gym machines, a piano or a large glass table.",
+            ],
+            [
+              "Office or showroom in the Industrial Area",
+              "The working day. Packing starts after the staff leave.",
+              "Number of desks, stock and machines, and your last working day.",
+            ],
+          ],
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              Offices, clinics and shops are quoted after a visit; see{" "}
+              <A href="/office-shifting-services">how we shift an office without losing working days</A>. A student or a
+              single professional with one room of goods will pay less through{" "}
+              <A href="/room-shifting-in-chandigarh">room shifting</A> than with a full house move.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
+      id: "routes",
+      nav: "Routes",
+      title: "Panchkula to Chandigarh, Mohali and Zirakpur: routes and truck timings",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Common routes from Panchkula",
+          head: ["Route", "What to plan for"],
+          rows: [
+            ["Within Panchkula", "Sector to sector in a day. Heavy trucks are restricted from 8 am to 8 pm, so homes are moved in lighter vehicles, or loaded at the ends of the day."],
+            ["Panchkula to Chandigarh", "About 12 km. Heavy vehicles cannot cross the border from 8:30 to 10:30 am and 5 to 8 pm, so loading is finished before or after the office rush."],
+            ["Panchkula to Zirakpur or Dhakoli", "Next door by road, but from Haryana into Punjab. Most delays are at the society gate."],
+            ["Panchkula to Mohali", "The longest local run, across Chandigarh. An early start means unloading in daylight."],
+            ["Panchkula to Pinjore and Kalka", "On the Kalka road towards the hills, priced as a local move."],
+            ["Panchkula to Delhi NCR", "About ₹8,000 to ₹18,000 for a 1 BHK and ₹14,000 to ₹30,000 for a 2 BHK, usually delivered the next day."],
+          ],
+          footnote: "Truck timings last checked in December 2026. We confirm them again when your date is fixed.",
+        },
+      ],
+    },
+    {
       id: "local",
       nav: "Local know-how",
       title: "What to know before shifting in Panchkula",
@@ -146,6 +219,41 @@ export const panchkula: CityContent = {
                   </A>{" "}
                   before you book, or see how our <A href="/pinjore">movers for Pinjore and Kalka</A> plan a move
                   there.
+                </>
+              ),
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: "haryana",
+      nav: "Moving into Haryana",
+      title: "Moving to Panchkula from Chandigarh or Mohali: what changes in Haryana",
+      intro: "Panchkula is a short drive from Chandigarh but a different state. A few things need to be updated after the move.",
+      blocks: [
+        {
+          kind: "cards",
+          items: [
+            {
+              title: "Papers for the truck",
+              text: "Used household goods need no e-way bill when they cross into Haryana. The driver carries the packing list, the consignment note and your signed declaration.",
+            },
+            {
+              title: "Electricity and water",
+              text: "Take meter readings on the day you hand over the old house and the day you enter the new one. In a rented kothi floor, ask whether the meter is separate or shared.",
+            },
+            {
+              title: "Car and bike registration",
+              text: "A vehicle kept in another state for more than 12 months has to be re-registered there. If you plan to stay in Panchkula, start with the no-objection certificate from your present registering authority.",
+            },
+            {
+              title: "Offices and shops",
+              text: (
+                <>
+                  A business that moves from Chandigarh to Panchkula needs a new GST registration in Haryana. Our note on{" "}
+                  <A href={blogHref("shifting-office-chandigarh")}>shifting an office to another state</A> explains the
+                  order to do it in.
                 </>
               ),
             },
@@ -190,7 +298,7 @@ export const panchkula: CityContent = {
   ],
 
   servicesIntro:
-    "All seven services are available at any address in Panchkula, on their own or combined in one booking.",
+    "All six services are available at any address in Panchkula, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Panchkula",
   faqs: [
@@ -217,6 +325,18 @@ export const panchkula: CityContent = {
     {
       q: "Do you handle long-distance moves from Panchkula?",
       a: "Yes. Trans Cargo moves households from Panchkula to cities across India, including Delhi, Gurgaon, Noida, Jaipur, Mumbai, Pune, Bengaluru and Hyderabad, with packing, transport, unloading and unpacking included.",
+    },
+    {
+      q: "What does it cost to shift a 2 BHK in Panchkula?",
+      a: "A local 2 or 3 BHK move in Panchkula costs about ₹6,500 to ₹15,000 with packing, loading, transport and unloading. A ground-floor kothi or a flat with a free service lift is at the lower end. A second-floor kothi with heavy wardrobes is at the upper end.",
+    },
+    {
+      q: "What are the truck timings in Panchkula?",
+      a: "Heavy commercial vehicles are restricted in urban Panchkula from 8 am to 8 pm. Most homes are shifted in lighter vehicles that can run in the day. If your move needs a larger truck, loading is planned early in the morning or after 8 pm.",
+    },
+    {
+      q: "How do I choose the best packers and movers in Panchkula?",
+      a: "Get two or three written quotes made from the same list of items. Check that the company has a real office and a GSTIN you can look up, read recent reviews that mention a sector or a type of house, and ask who pays if something is damaged. Avoid a price that is far below the others.",
     },
   ],
 };

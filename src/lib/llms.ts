@@ -21,7 +21,7 @@ import type { Block, Section } from "@/content/types";
 import { BLOG_CATEGORIES, BLOG_POSTS, postPath } from "./blog";
 import { BRANCHES, branchForPage } from "./branches";
 import { CITIES, REGIONS, cityBySlug, citiesIn } from "./cities";
-import { LIVE_ROUTES, SITE_UPDATED } from "./seo";
+import { LIVE_ROUTES, SERVICES_UPDATED, SITE_UPDATED } from "./seo";
 import {
   CHANDIGARH_AREAS,
   FAQS,
@@ -212,7 +212,7 @@ function serviceDocs(): Doc[] {
     path: c.slug,
     title: c.h1,
     summary: c.metaDescription,
-    updated: SITE_UPDATED,
+    updated: SERVICES_UPDATED,
     body: [
       c.lead,
       points(c.points),

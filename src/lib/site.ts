@@ -28,6 +28,8 @@ export const SITE = {
   },
   email: "transcargo233@gmail.com",
   hours: "Open 24/7",
+  /** From the company letterhead (supplied by the owner, 2026-12-26). */
+  gstin: "06ENAPR1637H1Z0",
   logo: "/images/logo.png",
   social: {
     facebook: "https://www.facebook.com/transcargomoverss/",
@@ -115,7 +117,7 @@ export const SERVICES: Service[] = [
       "1 BHK to villa shifting",
       "door-to-door household goods moving",
       "our family home shifting team",
-      "full home shifting for the rest of your household",
+      "complete household goods shifting",
       "household shifting services in Chandigarh",
       "complete house shifting in Chandigarh",
       "packing and moving your whole home",
@@ -202,7 +204,7 @@ export const SERVICES: Service[] = [
       "car transport to another city",
       "insured car relocation",
       "vehicle shifting for cars and SUVs",
-      "car carrier transport for the family car",
+      "open and enclosed car carrier transport",
       "car transportation services from Chandigarh",
       "car shifting on an enclosed carrier",
       "shipping a car from Chandigarh",
@@ -260,7 +262,7 @@ export const SERVICES: Service[] = [
       "secure storage with 24/7 surveillance",
       "long-term storage for furniture and stock",
       "our storage and warehousing facility",
-      "storage while you find a pet-friendly rental",
+      "storage while you wait for possession",
       "warehousing services in Chandigarh",
       "storage space for household goods in Chandigarh",
       "storing furniture during a move",
@@ -273,35 +275,6 @@ export const SERVICES: Service[] = [
       "warehousing for {city} customers",
       "household storage near {city}",
       "{city} goods storage",
-    ],
-  },  {
-    slug: "/pet-moving-services",
-    name: "Pet Relocation",
-    title: "Pet relocation services",
-    description:
-      "Dogs and cats travel from Chandigarh in their own air-conditioned car, apart from the goods truck, with stops planned for water and walks.",
-    // TEMP: swap for a pet photo (/images/pet-relocation.webp) once it is generated.
-    image: "/images/truck-side.webp",
-    alt: "Navy and white Trans Cargo moving truck on a highway near the Shivalik hills",
-    anchors: [
-      "moving your dog or cat on the same booking",
-      "pet relocation for families on a job transfer",
-      "pet shifting with travel crates and vet paperwork",
-      "pet transport by road from Chandigarh",
-      "dog and cat relocation to another city",
-      "pet moving services",
-      "pet relocation services in Chandigarh",
-      "door-to-door pet relocation by road",
-      "safe pet transport for dogs and cats",
-      "moving a dog to a new city by car",
-      "cat relocation from Chandigarh",
-      "dog and cat transport in an AC car",
-    ],
-    inCity: [
-      "pet relocation from {city}",
-      "dog and cat shifting in {city}",
-      "pet transport from {city}",
-      "{city} pet moving",
     ],
   },
 ];
@@ -354,6 +327,7 @@ export const COMPANY_LINKS = [
   { label: "Locations", href: "/location" },
   { label: "Branches", href: "/branches" },
   { label: "Blog", href: "/blog" },
+  { label: "FAQs", href: "/faq" },
   { label: "Request a Quote", href: "/request-quote" },
   { label: "Contact Us", href: "/contact" },
 ];
@@ -364,9 +338,9 @@ export const COMPANY_LINKS = [
 
 export const STATS = [
   { value: "2,500+", label: "Successful moves" },
-  { value: "2,450+", label: "Satisfied clients" },
   { value: "100+", label: "Cities covered" },
   { value: "50+", label: "Skilled team members" },
+  { value: String(SITE.foundingYear), label: "Founded in Chandigarh" },
 ];
 
 export const HIGHLIGHTS = [
@@ -517,36 +491,12 @@ export const FAQS = [
     a: "Yes. We move households and offices from Chandigarh to 100+ cities across India with safe packing, secure loading, GPS-enabled vehicles and timely delivery, whatever the distance.",
   },
   {
-    q: "Can you transport my car and bike?",
-    a: "Yes. Cars and bikes are inspected, protectively packed and moved in enclosed carriers so they reach the destination in the same condition, for both local and long-distance moves.",
-  },
-  {
-    q: "Do you provide office shifting services in Chandigarh?",
-    a: "Yes. We relocate office furniture, IT equipment, documents and other assets with careful planning and labelling, keeping downtime to a minimum so your team can resume work quickly.",
-  },
-  {
-    q: "What packing materials do you use?",
-    a: "We use heavy-duty cartons, bubble wrap, foam sheets, corrugated rolls and strong tapes, matched to each item. Fragile items get extra layers and are packed by trained staff.",
-  },
-  {
-    q: "Is there a minimum load for hiring Trans Cargo?",
-    a: "No. We take moves of every size, from a few items or a single room to a full house or office, with plans tailored to your needs and budget.",
-  },
-  {
-    q: "Do you offer warehousing and storage in Chandigarh?",
-    a: "Yes. Our storage facility has 24/7 surveillance, climate control and security systems for safe short-term or long-term storage of household goods and business stock.",
-  },
-  {
     q: "Which areas do you cover?",
     a: "Every sector of Chandigarh plus Mohali, Panchkula, Zirakpur, Kharar, New Chandigarh, Dera Bassi and Pinjore, along with Himachal Pradesh (Shimla, Solan, Baddi, Manali, Dharamshala and more), Punjab, Haryana and 100+ cities across India.",
   },
   {
     q: "Will you unpack and arrange items at my new home?",
     a: "Yes. Our team unpacks, clears the packing waste and places furniture and belongings as you direct, so your new home or office is ready to use quickly.",
-  },
-  {
-    q: "Can I track my shipment during the move?",
-    a: "Yes. You can follow the status of your goods during the move, and our support team is available 24/7 for updates and questions.",
   },
   {
     q: "Do you provide a GST bill and written quote for office or government transfers?",

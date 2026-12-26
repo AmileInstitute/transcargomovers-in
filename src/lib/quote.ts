@@ -11,7 +11,7 @@
  * https://api.web3forms.com.
  */
 
-export const SERVICE_OPTIONS = ["Household", "Office", "Car", "Bike", "Packing", "Storage", "Pet"] as const;
+export const SERVICE_OPTIONS = ["Household", "Office", "Car", "Bike", "Packing", "Storage"] as const;
 
 export type QuoteField = "name" | "phone" | "from" | "to" | "service";
 

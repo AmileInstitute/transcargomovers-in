@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import { HERO } from "./images";
 import { priceBlock } from "./pricing";
 import type { CityContent } from "./types";
@@ -11,6 +12,7 @@ export const kharar: CityContent = {
   h1: "Packers and movers in Kharar",
   lead: "Trans Cargo moves families, students and offices in Kharar, from Sunny Enclave and the societies on Landran Road and Kurali Road to the old town. Room shifting starts at about ₹1,500 and a 1 BHK flat costs ₹3,500 to ₹8,000, with a written quote before the move.",
   points: ["Sunny Enclave, Landran Road, Kurali Road", "Student and PG room shifting", "Local office in Sunny Enclave, Kharar"],
+  updated: "2026-12-26",
   image: HERO.wrapping,
   priceRange: { low: 1500, high: 24000 },
 
@@ -18,7 +20,7 @@ export const kharar: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Moving in Kharar: an old market town with new societies around it",
+      title: "House shifting in Kharar: old town lanes, new societies and student rooms",
       blocks: [
         {
           kind: "text",
@@ -109,6 +111,70 @@ export const kharar: CityContent = {
       ],
     },
     {
+      id: "students",
+      nav: "Student rooms",
+      title: "Room and PG shifting for students in Kharar, Gharuan and Landran",
+      intro: "Most room moves here are small enough for one pickup trip. Knowing what to pack yourself keeps the price low.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "What a student room move usually involves",
+          head: ["Item", "Who packs it", "How it travels"],
+          rows: [
+            ["Clothes, books and bedding", "You can. Use small cartons for books, so they stay light enough to lift.", "In cartons or bags, stacked on the floor of the pickup."],
+            ["Laptop, documents and cash", "Keep these with you.", "In your own bag, never with the goods."],
+            ["Bed, mattress and study table", "Our crew. The bed is taken apart and the mattress is covered.", "Upright along the side of the vehicle."],
+            ["Mini fridge, cooler or washing machine", "Our crew. Empty and dry it the night before.", "Upright, wrapped in foam and corrugated sheet."],
+            ["Bike or scooter", "Our crew, if it is going to another city.", "Wrapped and strapped, or ridden by you for a local move."],
+          ],
+          footnote: "Room shifting in Kharar costs about ₹1,500 to ₹4,000, depending on the items and the floor.",
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              Two flatmates moving on the same day can share one vehicle and split the cost. If the hostel or PG has
+              closed and the next room is not ready, goods can be kept in{" "}
+              <A href="/warehousing-services">short-term storage</A>. Rates and packing for one-room moves are explained on
+              our <A href="/room-shifting-in-chandigarh">room shifting page</A>.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
+      id: "routes",
+      nav: "Routes",
+      title: "Kharar to Mohali, Chandigarh and Zirakpur: routes and timings",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Common routes from Kharar",
+          head: ["Route", "What to plan for"],
+          rows: [
+            ["Within Kharar", "Short drives, but the old town lanes mean a longer carry to the truck."],
+            ["Kharar to Mohali", "Heavy vehicles are not allowed on Airport Road from Sunny Enclave towards Mohali between 8 and 11 am and between 5 and 8 pm."],
+            ["Kharar to Chandigarh", "About 20 km. Heavy trucks cannot enter at the border from 8:30 to 10:30 am and 5 to 8 pm, or use sector roads from 6 am to 11 pm."],
+            ["Kharar to New Chandigarh", "About 12 to 15 km. Many families move this way from a rented flat into their own house."],
+            ["Kharar to Zirakpur", "The length of Airport Road. A truck that leaves by 11 am can unload in daylight."],
+            ["Kharar to another city", "About ₹9,000 to ₹24,000 for a household within Punjab, Haryana or Himachal."],
+          ],
+          footnote: "Truck timings last checked in December 2026. Light pickups, used for rooms and small flats, can usually run through the day.",
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              The hours come from the district order for Airport Road and the Chandigarh traffic rules. The full list is in
+              our <A href={blogHref("truck-no-entry-timings")}>tricity truck timings table</A>. To compare rents and
+              commutes before you decide where to live, read{" "}
+              <A href={blogHref("where-to-shift-mohali-zirakpur")}>Mohali, Zirakpur or Panchkula: where to shift</A>.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
       id: "local",
       nav: "Local know-how",
       title: "What to know before shifting in Kharar",
@@ -142,6 +208,39 @@ export const kharar: CityContent = {
       ],
     },
     {
+      id: "first-move",
+      nav: "New flat",
+      title: "Shifting into a new flat on Landran Road or Kurali Road",
+      intro: "A first move into a new building needs a visit before the truck comes. These are the things to check.",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            {
+              title: "See the approach road",
+              text: "Internal roads may be unfinished, and rain makes them soft. If a truck cannot reach your block, we send a smaller vehicle or add people for the carry.",
+            },
+            {
+              title: "Ask if the lift is running",
+              text: "If it is not, large furniture goes up the stairs. Tell us the floor, because it changes the number of people we send.",
+            },
+            {
+              title: "Finish drilling and woodwork first",
+              text: "Curtain rods, fans and wardrobes make dust. Moving in after they are done saves you from cleaning everything twice.",
+            },
+            {
+              title: "Get the papers together",
+              text: "Keep the possession letter, a photo ID and the gate pass on your phone and on paper. Guards at a new site may not know you yet.",
+            },
+            {
+              title: "Set up the bedroom and kitchen first",
+              text: "Beds are assembled before anything else. Mark one carton for the first night, with bedding, basic utensils and chargers.",
+            },
+          ],
+        },
+      ],
+    },
+    {
       id: "plan",
       nav: "Planning",
       title: "Planning your move in Kharar",
@@ -166,7 +265,7 @@ export const kharar: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available at any address in Kharar, on their own or combined in one booking.",
+  servicesIntro: "All six services are available at any address in Kharar, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Kharar",
   faqs: [
@@ -193,6 +292,14 @@ export const kharar: CityContent = {
     {
       q: "How early should I book packers and movers in Kharar?",
       a: "Book 3 to 7 days ahead for a local move and 10 to 15 days ahead in the busy months, including the start and end of the academic session. For urgent or last-minute moves, call Trans Cargo to check availability.",
+    },
+    {
+      q: "What does it cost to shift from Kharar to Chandigarh?",
+      a: "It is a local move of about 20 km. A room costs about ₹1,500 to ₹4,000, a 1 BHK ₹3,500 to ₹8,000 and a 2 or 3 BHK ₹6,500 to ₹15,000, including packing, loading, transport and unloading.",
+    },
+    {
+      q: "Can I send my bike home from Kharar when college ends?",
+      a: "Yes. The bike is photographed, wrapped, strapped upright in the vehicle and delivered to your address. Bike transport to another city costs about ₹1,500 to ₹5,500. Keep a copy of the RC, the insurance and your photo ID ready.",
     },
   ],
 };

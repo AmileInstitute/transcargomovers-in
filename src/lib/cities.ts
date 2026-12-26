@@ -129,6 +129,7 @@ export const CITIES: City[] = [
       "villa and flat relocation in Mullanpur",
       "shifting from Chandigarh to New Chandigarh",
       "packers and movers in New Chandigarh",
+      "packers and movers New Chandigarh",
     ],
   },
   {

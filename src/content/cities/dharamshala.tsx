@@ -29,7 +29,7 @@ export const dharamshala: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Dharamshala is two towns, 600 metres apart",
+      title: "House shifting in Dharamshala: two towns, 600 metres apart",
       blocks: [
         {
           kind: "text",
@@ -177,15 +177,6 @@ export const dharamshala: CityContent = {
               title: "Wrap for rain",
               text: "Even outside the monsoon, a passing shower is common. Ask for cartons and soft furniture to be covered for the carry from the vehicle.",
             },
-            {
-              title: "Pets and the long drive",
-              text: (
-                <>
-                  The drive from Chandigarh takes most of a day. See{" "}
-                  <A href="/pet-moving-services">moving a pet to Dharamshala by road</A>.
-                </>
-              ),
-            },
           ],
         },
       ],
@@ -215,7 +206,7 @@ export const dharamshala: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Dharamshala, McLeod Ganj and the towns around them.",
+  servicesIntro: "All six services are available in Dharamshala, McLeod Ganj and the towns around them.",
 
   faqTitle: "Questions about packers and movers in Dharamshala",
   faqs: [

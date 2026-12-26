@@ -55,7 +55,7 @@ export const SECTIONS: Section[] = [
     id: "what-we-do",
     nav: "What we move",
     title: "What we move",
-    intro: "Seven services, booked one at a time or together on a single quote.",
+    intro: "Six services, booked one at a time or together on a single quote.",
     blocks: [
       {
         kind: "cards",
@@ -89,11 +89,11 @@ export const SECTIONS: Section[] = [
             ),
           },
           {
-            title: "Storage and pets",
+            title: "Storage",
             text: (
               <>
-                <A href="/warehousing-services">Short or long-term storage</A> when the new home is not ready, and{" "}
-                <A href="/pet-moving-services">dogs and cats moved in their own car</A>.
+                <A href="/warehousing-services">Short or long-term storage</A> for household goods, office furniture and
+                business stock when the new address is not ready.
               </>
             ),
           },
@@ -172,4 +172,4 @@ export const FAQS: FaqItem[] = [
 /** The page's H1 and the answer-first lead under it. */
 export const H1 = "About Trans Cargo Packers and Movers";
 
-export const LEAD = `We are a Chandigarh moving company, started in ${SITE.foundingYear}, with our head office in Manimajra. A team of more than 50 packers, drivers and supervisors moves homes, offices, vehicles and pets across the tricity, Himachal, Punjab and Haryana.`;
+export const LEAD = `We are a Chandigarh moving company, started in ${SITE.foundingYear}, with our head office in Manimajra. A team of more than 50 packers, drivers and supervisors moves homes, offices and vehicles across the tricity, Himachal, Punjab and Haryana.`;

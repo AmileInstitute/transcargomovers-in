@@ -29,7 +29,7 @@ export const manali: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Manali: moving at the top of the valley",
+      title: "House and hotel shifting in Manali",
       blocks: [
         {
           kind: "text",
@@ -232,7 +232,7 @@ export const manali: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Manali and the villages around it.",
+  servicesIntro: "All six services are available in Manali and the villages around it.",
 
   faqTitle: "Questions about packers and movers in Manali",
   faqs: [

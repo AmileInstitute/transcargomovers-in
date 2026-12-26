@@ -15,7 +15,7 @@ export const officeShifting: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Office relocation planned around your working hours",
+      title: "Office relocation in Chandigarh, planned around your working hours",
       blocks: [
         {
           kind: "text",
@@ -145,6 +145,36 @@ export const officeShifting: ServiceContent = {
       ],
     },
     {
+      id: "locations",
+      nav: "By location",
+      title: "Shifting an office in IT Park, a sector market or the Industrial Area",
+      intro: "The building decides how the day is planned. These are the differences we check for at the survey.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "How the location changes an office move in Chandigarh",
+          head: ["Location", "What to arrange", "When we usually work"],
+          rows: [
+            ["Chandigarh IT Park", "Written permission from the building, a freight lift slot and a list of the crew for the gate.", "Friday evening to Sunday."],
+            ["Offices in Sectors 17, 22, 34 and 35", "A place for the vehicle to stand, and stairs or a small lift to the upper floors.", "After business hours."],
+            ["Shops and showrooms in sector markets", "The hours the market allows loading, and a carton order that matches your shelves.", "After closing, ready before opening."],
+            ["Industrial Area Phase 1 and 2", "Gate access and a list of what is furniture, stock or equipment.", "After the shift, or on the weekly off."],
+            ["Mohali and Panchkula offices", "GST registration in the new state, if you are leaving Chandigarh.", "Weekend, so staff start on Monday."],
+          ],
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              Heavy trucks are not allowed on Chandigarh sector roads from 6 am to 11 pm. Office moves inside the city are
+              therefore done in lighter vehicles or at night; see the{" "}
+              <A href={blogHref("truck-no-entry-timings")}>truck timings for each part of the tricity</A>.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
       id: "downtime",
       nav: "Downtime",
       title: "Four ways we keep office downtime low",
@@ -186,10 +216,20 @@ export const officeShifting: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      title: "What decides the cost of an office move",
+      title: "Office shifting charges in Chandigarh",
       intro:
         "Office moves are quoted after a survey, because two offices with the same headcount can differ a lot in furniture, equipment and access.",
       blocks: [
+        {
+          kind: "price",
+          caption: "Office shifting charges from Chandigarh",
+          labelHeading: "Type of move",
+          rows: [
+            { label: "Office shifting, local to intercity", price: "₹12,000 – ₹42,000", note: "By number of desks, IT equipment and distance" },
+            { label: "Small office within Mohali", price: "From ₹8,000", note: "A few workstations, local" },
+          ],
+          footnote: "Indicative 2026 prices. Larger offices are quoted after a site visit.",
+        },
         {
           kind: "table",
           caption: "Cost factors for office shifting",
@@ -277,7 +317,7 @@ export const officeShifting: ServiceContent = {
   faqs: [
     {
       q: "How much does office shifting cost in Chandigarh?",
-      a: "Office moves are quoted after a site survey. The price depends on the volume of furniture and equipment, the amount of IT hardware, dismantling and reassembly work, floor and lift access at both buildings, distance and timing. You receive one written quote covering everything before you confirm.",
+      a: "Office shifting costs about ₹12,000 to ₹42,000, from a small local office to an intercity move, and larger offices are quoted after a site survey. The price depends on the volume of furniture and equipment, the amount of IT hardware, dismantling and reassembly work, floor and lift access at both buildings, distance and timing. You receive one written quote covering everything before you confirm.",
     },
     {
       q: "How long does an office move take?",

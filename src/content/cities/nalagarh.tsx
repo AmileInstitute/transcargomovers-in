@@ -28,7 +28,7 @@ export const nalagarh: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Nalagarh: an old town at the end of an industrial road",
+      title: "House shifting in Nalagarh: an old town on an industrial road",
       blocks: [
         {
           kind: "text",
@@ -213,7 +213,7 @@ export const nalagarh: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Nalagarh and across the industrial belt around it.",
+  servicesIntro: "All six services are available in Nalagarh and across the industrial belt around it.",
 
   faqTitle: "Questions about packers and movers in Nalagarh",
   faqs: [

@@ -42,10 +42,10 @@ const MOHALI = { room: "₹1,800 – ₹5,000", oneBhk: "₹4,000 – ₹10,000"
 
 export const truckNoEntryTimings: BlogContent = {
   slug: "truck-no-entry-timings-house-shifting-chandigarh-mohali-zirakpur",
-  metaTitle: "Truck No-Entry Timings for House Shifting Chandigarh (2026)",
+  metaTitle: "Chandigarh No Entry Time for Trucks 2026: Timings Table",
   metaDescription:
-    "Truck no-entry timings in Chandigarh, Mohali Airport Road, Zirakpur and Panchkula (2026). Mover plans around bans, plus room, 1 BHK and 2 BHK costs.",
-  h1: "Truck No-Entry Timings for House Shifting in Chandigarh, Mohali, Zirakpur and Panchkula (2026)",
+    "Chandigarh truck no entry time: sector roads 6 am to 11 pm, borders 8:30–10:30 am and 5–8 pm. Mohali, Zirakpur and Panchkula timings in one table.",
+  h1: "Truck no-entry timings in Chandigarh, Mohali, Zirakpur and Panchkula for house shifting (2026)",
   lead: "For house shifting in Chandigarh, heavy commercial trucks face no-entry on internal sector roads (V-2 to V-6) from 6:00 am to 11:00 pm and at inter-state borders from 8:30 am to 10:30 am and 5:00 pm to 8:00 pm. On Mohali Airport Road (PR-7) and Chhat light points in Zirakpur, heavy vehicles are barred from 8:00 am to 11:00 am and 5:00 pm to 8:00 pm, while Panchkula restricts heavy trucks from 8:00 am to 8:00 pm. Light pickups like a Tata Ace run through most daytime windows.",
   excerpt:
     "Updated 2026 truck no-entry timings across Chandigarh sectors, Mohali Airport Road (PR-7), Zirakpur and Panchkula—with mover workarounds and room, 1 BHK and 2 BHK shifting costs.",

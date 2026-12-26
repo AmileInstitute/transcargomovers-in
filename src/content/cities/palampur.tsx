@@ -29,7 +29,7 @@ export const palampur: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Palampur: tea gardens, a university and a lot of rain",
+      title: "House shifting in Palampur: a university town with a lot of rain",
       blocks: [
         {
           kind: "text",
@@ -181,15 +181,6 @@ export const palampur: CityContent = {
                 </>
               ),
             },
-            {
-              title: "Pets in the hills",
-              text: (
-                <>
-                  Bringing a dog from the plains? See{" "}
-                  <A href="/pet-moving-services">pet transport to the Kangra valley</A>.
-                </>
-              ),
-            },
           ],
         },
       ],
@@ -219,7 +210,7 @@ export const palampur: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Palampur and across the Kangra valley.",
+  servicesIntro: "All six services are available in Palampur and across the Kangra valley.",
 
   faqTitle: "Questions about packers and movers in Palampur",
   faqs: [

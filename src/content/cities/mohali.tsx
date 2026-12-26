@@ -12,6 +12,7 @@ export const mohali: CityContent = {
   h1: "Packers and movers in Mohali",
   lead: "Trans Cargo shifts homes, offices and vehicles across Mohali, from the older phases to the high-rise societies on Airport Road, Aerocity and IT City. A local 1 BHK move costs about ₹4,000 to ₹10,000 and is normally finished in one day, with transit insurance and a written quote.",
   points: ["All phases and sectors covered", "Society and lift permissions coordinated", "About 10 km from our Chandigarh base"],
+  updated: "2026-12-26",
   image: HERO.sofa,
   priceRange: { low: 1800, high: 24000 },
 
@@ -19,7 +20,7 @@ export const mohali: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Moving in Mohali: old phases, new towers and an IT corridor",
+      title: "House shifting in Mohali: old phases, new towers and the IT corridor",
       blocks: [
         {
           kind: "text",
@@ -118,6 +119,95 @@ export const mohali: CityContent = {
       ],
     },
     {
+      id: "routes",
+      nav: "Routes",
+      title: "Local shifting from Mohali to Chandigarh, Kharar, Zirakpur and Panchkula",
+      intro:
+        "All of these are local moves at the rates above. What changes from one route to the next is the time of day a truck can travel.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Common routes from Mohali and what to plan for",
+          head: ["Route", "What to plan for"],
+          rows: [
+            [
+              "Within Mohali",
+              "Phase to phase, the stairs take the time. Sector to sector, the two societies have to allow goods movement on the same day.",
+            ],
+            [
+              "Mohali to Chandigarh",
+              "About 10 km. Heavy trucks are barred from Chandigarh sector roads from 6 am to 11 pm, so a small home goes in a light pickup and a larger one in two trips or at a permitted hour.",
+            ],
+            [
+              "Mohali to Kharar",
+              "Airport Road (PR-7) is closed to heavy vehicles from 8 to 11 am and 5 to 8 pm. The clear window for a truck is 11 am to 5 pm.",
+            ],
+            [
+              "Mohali to Zirakpur",
+              "The same Airport Road hours apply up to the Chhat lights. Unloading should finish before the evening, when service lanes in Zirakpur fill up.",
+            ],
+            [
+              "Mohali to Panchkula",
+              "The longest run in the tricity, across Chandigarh and into Haryana. Panchkula restricts heavy trucks from 8 am to 8 pm, so the vehicle size is decided first.",
+            ],
+            [
+              "Mohali to Delhi NCR",
+              "About 250 km. A 1 BHK costs about ₹8,000 to ₹18,000 and a 2 BHK ₹14,000 to ₹30,000. The home is packed and loaded one day and usually delivered the next.",
+            ],
+          ],
+          footnote: "Truck timings last checked in December 2026. Orders can change, so we confirm them when your date is fixed.",
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              For the full table of ban hours and the vehicles they apply to, see{" "}
+              <A href={blogHref("truck-no-entry-timings")}>truck no-entry timings across the tricity</A>. Still choosing
+              between the two cities? Our comparison of{" "}
+              <A href={blogHref("local-shifting-packers-and-movers-in-mohali")}>local shifting in Mohali and Chandigarh</A>{" "}
+              covers rents, housing and moving costs.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
+      id: "office",
+      nav: "Office shifting",
+      title: "Office shifting in Mohali: Industrial Area, IT City and Airport Road",
+      blocks: [
+        {
+          kind: "text",
+          body: [
+            <>
+              An office in the Industrial Area phases usually has its own gate, so loading can start as soon as the team
+              has logged off. A floor in a shared IT building is different. The building management sets the hours for
+              goods movement, the freight lift is shared with other tenants, and the truck may only stand in the loading
+              bay for a short time. We visit both buildings before quoting, because these rules decide the crew size.
+            </>,
+            <>
+              Desks and cabins are dismantled and labelled to the floor plan of the new office. Computers and servers go
+              in anti-static wrap and are loaded last, so they come off first. Local office shifting in Mohali starts
+              from about ₹8,000 for a small team. If the office is coming from Chandigarh, the business also needs a new
+              GST registration in Punjab, so speak to your accountant before you fix the date.
+            </>,
+          ],
+        },
+        {
+          kind: "checklist",
+          title: "What we need for an office quote",
+          items: [
+            "Number of workstations, cabins and meeting tables",
+            "Servers, UPS units, printers and copiers, with their sizes",
+            "Freight lift size and the hours each building allows",
+            "Which team has to be working first on the new site",
+            "Files that must stay in order, and anything to be stored",
+            "The last working day at the old office",
+          ],
+        },
+      ],
+    },
+    {
       id: "local",
       nav: "Local know-how",
       title: "What to know before shifting in Mohali",
@@ -147,6 +237,48 @@ export const mohali: CityContent = {
                 </>
               ),
             },
+          ],
+        },
+      ],
+    },
+    {
+      id: "moving-day",
+      nav: "Moving day",
+      title: "How a house shifting day in Mohali runs",
+      intro: "The order below suits a 2 BHK flat in a Mohali society moving to another local address.",
+      blocks: [
+        {
+          kind: "steps",
+          items: [
+            {
+              title: "Survey, a few days before",
+              text: "We see the goods at home or on a video call, check the lift and the parking, and send a written quote that lists every item.",
+            },
+            {
+              title: "Early morning: kitchen and fragile items",
+              text: "Packing starts with crockery, glass and the TV, because these take the most time. Cartons are labelled by room.",
+            },
+            {
+              title: "Before noon: furniture",
+              text: "Beds and wardrobes are taken apart inside the flat, and the screws are bagged and tied to the piece they belong to. The fridge and washing machine are wrapped and kept upright.",
+            },
+            {
+              title: "11 am to 5 pm: loading and the drive",
+              text: "This is when heavy vehicles are allowed on Airport Road and inside most society gates. Heavy goods are loaded first and fragile cartons last.",
+            },
+            {
+              title: "Afternoon: unloading and setting up",
+              text: "Cartons go to the room written on them, beds are put together first, and you check the item list with our supervisor before signing.",
+            },
+          ],
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              A single room is much quicker, usually a few hours. If that is all you have, look at{" "}
+              <A href="/room-shifting-in-chandigarh">room and PG shifting</A> instead of booking a full truck.
+            </>,
           ],
         },
       ],
@@ -193,7 +325,7 @@ export const mohali: CityContent = {
   ],
 
   servicesIntro:
-    "All seven services are available at any address in Mohali, on their own or combined in one booking.",
+    "All six services are available at any address in Mohali, on their own or combined in one booking.",
 
   faqTitle: "Questions about packers and movers in Mohali",
   faqs: [
@@ -224,6 +356,18 @@ export const mohali: CityContent = {
     {
       q: "Can you move my car or bike from Mohali to another city?",
       a: "Yes. Car transport from Mohali to Delhi costs about ₹5,000 to ₹13,000 depending on the car, and bike transport to major cities about ₹2,500 to ₹6,500. Vehicles are inspected at pickup and covered by transit insurance.",
+    },
+    {
+      q: "What does house shifting from Mohali to Chandigarh cost?",
+      a: "It is charged as a local move: about ₹4,000 to ₹10,000 for a 1 BHK, ₹7,000 to ₹16,000 for a 2 BHK and ₹11,000 to ₹24,000 for a 3 BHK. Floors without a lift and the volume of furniture change the price more than the 10 km drive.",
+    },
+    {
+      q: "What time can a truck use Mohali Airport Road?",
+      a: "Heavy vehicles are not allowed on Airport Road (PR-7) from 8 am to 11 am and from 5 pm to 8 pm. Trucks can use it from 11 am to 5 pm and after 8 pm. Light pickups, which carry most room and 1 BHK moves, can usually run through the day.",
+    },
+    {
+      q: "Do movers and packers in Mohali work on Sundays?",
+      a: "Trans Cargo works on all seven days. Some Mohali societies do not allow goods movement on Sundays or after a fixed hour, so check with your society office before you choose the date.",
     },
   ],
 };

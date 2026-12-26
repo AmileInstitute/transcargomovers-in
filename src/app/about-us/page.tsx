@@ -19,7 +19,7 @@ function Numbers() {
     <section aria-label="Trans Cargo in numbers" className="bg-white pb-9 sm:pb-16 lg:pb-24">
       <div className="container-x">
         <ul className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
-          {[...STATS.slice(0, 1), ...STATS.slice(2), { value: String(SITE.foundingYear), label: "Founded in Chandigarh" }].map((s) => (
+          {STATS.map((s) => (
             <li key={s.label} className="rounded-2xl bg-mist p-4 sm:rounded-[var(--radius-card)] sm:p-7">
               <p className="display text-[1.6rem] leading-none text-ink sm:text-[2.4rem]">{s.value}</p>
               <p className="mt-2 text-[0.78rem] text-muted sm:mt-3 sm:text-[0.9rem]">{s.label}</p>

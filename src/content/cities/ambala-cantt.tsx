@@ -44,7 +44,7 @@ export const ambalaCantt: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Ambala: two towns, and a lot of postings",
+      title: "House shifting in Ambala: two towns, and a lot of postings",
       blocks: [
         {
           kind: "text",
@@ -313,7 +313,7 @@ export const ambalaCantt: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Ambala Cantt, Ambala City and the villages around them.",
+  servicesIntro: "All six services are available in Ambala Cantt, Ambala City and the villages around them.",
 
   faqTitle: "Questions about packers and movers in Ambala Cantt",
   faqs: [

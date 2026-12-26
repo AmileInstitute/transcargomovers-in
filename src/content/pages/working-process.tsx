@@ -109,7 +109,7 @@ export const SECTIONS: Section[] = [
         items: [
           "Keep cash, jewellery, documents and medicines in your own bag.",
           "Stay until the truck is loaded, and check that no room or cupboard is left behind.",
-          "Keep children and pets in one quiet room, away from the open doors.",
+          "Keep children in one quiet room, away from the open doors.",
         ],
       },
       {

@@ -14,7 +14,7 @@ export const PATH = "/request-quote";
 export const TITLE = "Request a Free Moving Quote | Trans Cargo Packers and Movers";
 
 export const DESCRIPTION =
-  "Get a free, no-obligation quote for household, office, car, bike or pet shifting from Chandigarh. Send five details and our team calls you back.";
+  "Get a free, no-obligation quote for household, office, car or bike shifting from Chandigarh. Send five details and our team calls you back.";
 
 export const CRUMBS = [{ name: "Request a quote", path: PATH }];
 
@@ -85,7 +85,7 @@ export const SECTIONS: Section[] = [
           ["Amount of goods", "Decides the size of the truck and the number of packers."],
           ["Floors and lift access", "Stairs take more people and more time than a lift."],
           ["Packing", "Full packing needs more material and hours than loading cartons you packed yourself."],
-          ["Add-ons", "Car or bike transport, storage, pet transport and unpacking are priced separately."],
+          ["Add-ons", "Car or bike transport, storage and unpacking are priced separately."],
           ["Date", "Weekends and the end of the month are in higher demand."],
         ],
       },

@@ -41,7 +41,7 @@ export const firozpur: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Firozpur: a border district where most moves are postings",
+      title: "House shifting in Firozpur (Ferozepur): most moves are postings",
       blocks: [
         {
           kind: "text",
@@ -310,7 +310,7 @@ export const firozpur: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Firozpur City and Cantt, run from our local office in Gobind Nagri.",
+  servicesIntro: "All six services are available in Firozpur City and Cantt, run from our local office in Gobind Nagri.",
 
   faqTitle: "Questions about packers and movers in Firozpur",
   faqs: [

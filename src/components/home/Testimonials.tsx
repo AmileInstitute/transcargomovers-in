@@ -1,8 +1,12 @@
+import { BRANCHES } from "@/lib/branches";
 import { TESTIMONIALS } from "@/lib/site";
 import { StarIcon } from "@/components/icons";
 import { SectionHeading } from "@/components/ui";
 
 const AVATAR_BG = ["bg-navy-800", "bg-accent", "bg-navy-600", "bg-[#7a5a3a]"];
+
+/** The office whose Google rating is quoted under the testimonials. */
+const RATED = BRANCHES.find((b) => b.google);
 
 export default function Testimonials() {
   return (
@@ -12,7 +16,7 @@ export default function Testimonials() {
           id="reviews-title"
           align="center"
           title="Customer reviews after moving with Trans Cargo."
-          lead="Real moves, real people. Families, professionals and businesses on relocating with Trans Cargo Packers and Movers Chandigarh."
+          lead="What families and professionals told us after their move."
         />
 
         <ul className="mt-6 grid gap-4 max-sm:snap-row max-sm:[--snap-w:84%] sm:mt-12 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
@@ -45,6 +49,22 @@ export default function Testimonials() {
             </li>
           ))}
         </ul>
+
+        {RATED && (
+          <p className="mt-6 text-center text-[0.86rem] text-muted sm:mt-10 sm:text-[0.96rem]">
+            Our {RATED.area} office is rated{" "}
+            <strong className="font-semibold text-ink">{RATED.google?.rating} on Google</strong> from {RATED.google?.reviews}{" "}
+            customer reviews.{" "}
+            <a
+              href={RATED.mapsUrl}
+              target="_blank"
+              rel="noopener"
+              className="font-medium text-navy-800 underline decoration-navy-800/30 underline-offset-4 hover:decoration-navy-800"
+            >
+              Read them on Google
+            </a>
+          </p>
+        )}
       </div>
     </section>
   );

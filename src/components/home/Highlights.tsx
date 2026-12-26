@@ -29,7 +29,7 @@ export default function Highlights() {
         <SectionHeading
           id="highlights-title"
           align="center"
-          title="Trusted movers in Chandigarh since 2018."
+          title="2,500+ moves since 2018."
           lead="Trained crews, insured transit and honest pricing, so your move is calm from the first call to the last box."
         />
 

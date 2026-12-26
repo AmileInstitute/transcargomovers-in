@@ -8,11 +8,19 @@ import { ROUTE_PAGES, routeName } from "@/content/routes";
 const CHIP =
   "inline-flex h-10 items-center rounded-full bg-white px-3.5 text-[0.82rem] font-medium whitespace-nowrap text-ink sm:h-9 sm:px-4 sm:text-[0.86rem] shadow-[0_1px_2px_rgba(11,18,36,0.06)] transition-colors hover:bg-navy-800 hover:text-white";
 
+/** Route and room-shifting pages that have their own layout, so they are not in ROUTE_PAGES. */
+const MORE_ROUTES = [
+  { href: "/packers-and-movers-chandigarh-to-ambala-city", text: "Chandigarh to Ambala City" },
+  { href: "/packers-and-movers-chandigarh-to-banur", text: "Chandigarh to Banur" },
+  { href: "/packers-and-movers-chandigarh-to-una", text: "Chandigarh to Una" },
+  { href: "/room-shifting-in-chandigarh", text: "Room and PG shifting" },
+];
+
 /** Region groups of town pages, then the route pages ("Chandigarh to Kangra"). */
 const GROUPS = [
   ...LOCATION_GROUPS.map((g) => ({ title: g.region, links: g.places.map((p) => ({ href: p.slug, text: p.name })) })),
   ...(ROUTE_PAGES.length
-    ? [{ title: "Popular routes from Chandigarh", links: ROUTE_PAGES.map((r) => ({ href: r.slug, text: routeName(r) })) }]
+    ? [{ title: "Popular routes from Chandigarh", links: [...ROUTE_PAGES.map((r) => ({ href: r.slug, text: routeName(r) })), ...MORE_ROUTES] }]
     : []),
 ];
 
@@ -23,7 +31,7 @@ export default function ServiceAreas() {
         <SectionHeading
           id="areas-title"
           align="center"
-          title="Packers and movers across Chandigarh sectors, Mohali & Panchkula."
+          title="Local shifting across Chandigarh, Mohali, Panchkula and Zirakpur."
           lead="Every sector of Chandigarh and the towns around it for local shifting, plus interstate moves to Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad and more."
         />
 

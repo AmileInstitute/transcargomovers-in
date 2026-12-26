@@ -28,7 +28,7 @@ export const baddi: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Baddi: an industrial town where most moves follow a job",
+      title: "House shifting in Baddi: most moves follow a job",
       blocks: [
         {
           kind: "text",
@@ -221,7 +221,7 @@ export const baddi: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Baddi, Barotiwala and across the BBN industrial belt.",
+  servicesIntro: "All six services are available in Baddi, Barotiwala and across the BBN industrial belt.",
 
   faqTitle: "Questions about packers and movers in Baddi",
   faqs: [

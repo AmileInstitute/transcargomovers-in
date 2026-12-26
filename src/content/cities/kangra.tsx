@@ -29,7 +29,7 @@ export const kangra: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Kangra: an old fort town at a busy junction",
+      title: "House shifting in Kangra, an old fort town at a busy junction",
       blocks: [
         {
           kind: "text",
@@ -123,7 +123,7 @@ export const kangra: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      title: "What a move in Kangra costs",
+      title: "Packers and movers charges in Kangra",
       intro: "We quote Kangra moves after seeing the goods. The price is built from these.",
       blocks: [
         hillCostFactors("Kangra"),
@@ -225,7 +225,7 @@ export const kangra: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Kangra, Gaggal and Tanda.",
+  servicesIntro: "All six services are available in Kangra, Gaggal and Tanda.",
 
   faqTitle: "Questions about packers and movers in Kangra",
   faqs: [

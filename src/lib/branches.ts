@@ -25,6 +25,8 @@ export type Branch = {
   /** Share link of the Google Business Profile (opens the listing with directions and reviews). */
   mapsUrl: string;
   geo: { lat: number; lng: number };
+  /** Rating and review count shown on the profile (checked 2026-12-26). Update both together. */
+  google?: { rating: string; reviews: number };
   /** Location pages that show this branch. The first one is the profile's main landing page. */
   pages: string[];
 };
@@ -33,13 +35,16 @@ export const BRANCHES: Branch[] = [
   {
     id: "zirakpur",
     // The profile spells it "zirakpur" in lower case; case does not affect NAP matching.
+    // Google also appends a second city and PIN ("Chandigarh, Punjab 160104") to this address. It is left
+    // out here because it contradicts the first one; correct it in the profile too.
     name: "Trans Cargo Packers And Movers Zirakpur",
     area: "Dhakoli, Zirakpur",
-    address: "Shop No. 110/2 Dhakoli, Zirakpur, Punjab 140601, Chandigarh, Punjab 160104",
+    address: "Shop No. 110/2 Dhakoli, Zirakpur, Punjab 140601",
     postal: { street: "Shop No. 110/2, Dhakoli", locality: "Zirakpur", region: "Punjab", postalCode: "140601" },
     phone: { display: "+91 78140 88582", tel: "+917814088582" },
-    mapsUrl: "https://maps.app.goo.gl/RCqdo531pKsRmUc17",
+    mapsUrl: "https://maps.app.goo.gl/SCu3PGDBj9oSuuE1A",
     geo: { lat: 30.6504708, lng: 76.843979 },
+    google: { rating: "5.0", reviews: 70 },
     pages: ["/zirakpur", "/dhakoli"],
   },
   {

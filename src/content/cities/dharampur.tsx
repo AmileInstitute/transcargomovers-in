@@ -28,7 +28,7 @@ export const dharampur: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Dharampur: the junction town below Kasauli",
+      title: "House shifting in Dharampur, the junction town below Kasauli",
       blocks: [
         {
           kind: "text",
@@ -120,7 +120,7 @@ export const dharampur: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      title: "What a move in Dharampur costs",
+      title: "Packers and movers charges in Dharampur",
       intro:
         "The price depends far more on your exact road than on the town. These are the things a Dharampur quote is built from.",
       blocks: [
@@ -220,7 +220,7 @@ export const dharampur: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Dharampur and along the Kasauli, Sanawar and Subathu roads.",
+  servicesIntro: "All six services are available in Dharampur and along the Kasauli, Sanawar and Subathu roads.",
 
   faqTitle: "Questions about packers and movers in Dharampur",
   faqs: [

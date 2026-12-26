@@ -26,10 +26,10 @@ export default function HomePage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <Hero />
+      <QuoteSection />
       <Highlights />
       <About />
       <Services />
-      <QuoteSection />
       <WhyChooseUs />
       <Process />
       <Pricing />

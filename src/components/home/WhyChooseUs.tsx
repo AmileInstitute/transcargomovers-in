@@ -10,7 +10,7 @@ export default function WhyChooseUs() {
         <SectionHeading
           id="why-title"
           align="center"
-          title="Why families choose the best packers and movers in Chandigarh."
+          title="Why families and offices choose Trans Cargo."
           lead="Skilled relocation specialists, premium packing material and a process built to prevent delays and damage."
         />
 
@@ -28,8 +28,8 @@ export default function WhyChooseUs() {
                 <ShieldCheckIcon className="size-5" />
               </span>
               <p className="text-[0.76rem] leading-snug text-muted sm:text-[0.84rem]">
-                <strong className="block font-semibold text-ink">Insured &amp; damage-free</strong>
-                Transit insurance on every local and interstate move.
+                <strong className="block font-semibold text-ink">Transit insurance</strong>
+                Available on every local and interstate move.
               </p>
             </div>
           </div>

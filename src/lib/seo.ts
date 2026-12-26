@@ -19,6 +19,9 @@ type Route = {
 /** Last content update of the pages that have no date of their own. Bump it when they change. */
 export const SITE_UPDATED = "2026-12-11";
 
+/** Last content update of the service pages. */
+export const SERVICES_UPDATED = "2026-12-26";
+
 const serviceImage = (slug: string) => SERVICES.find((s) => s.slug === slug)?.image;
 
 /**
@@ -28,13 +31,13 @@ const serviceImage = (slug: string) => SERVICES.find((s) => s.slug === slug)?.im
  * Must contain all 68 planned URLs (SITE-PLAN.md).
  */
 export const LIVE_ROUTES: Route[] = [
-  { path: "/", priority: 1, changeFrequency: "weekly", lastModified: "2026-12-17", images: ["/images/hero.webp"] },
+  { path: "/", priority: 1, changeFrequency: "weekly", lastModified: "2026-12-26", images: ["/images/hero.webp"] },
   ...SERVICE_PAGES.map(
     (p): Route => ({
       path: p.slug,
       priority: 0.9,
       changeFrequency: "monthly",
-      lastModified: SITE_UPDATED,
+      lastModified: SERVICES_UPDATED,
       images: [serviceImage(p.slug)].filter((x): x is string => !!x),
     }),
   ),

@@ -17,7 +17,7 @@ export const householdShifting: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Door-to-door household shifting by one team",
+      title: "House shifting in Chandigarh, door to door by one team",
       blocks: [
         {
           kind: "text",
@@ -169,6 +169,18 @@ export const householdShifting: ServiceContent = {
           footnote:
             "Indicative prices. Your final cost is confirmed in writing before the move and depends on the factors below.",
         },
+        {
+          kind: "table",
+          caption: "Usual vehicle, crew and time for a local house shift",
+          head: ["Home size", "Closed vehicle", "Packing crew", "Local duration"],
+          rows: [
+            ["Room or 1 RK", "Tata Ace or pickup", "2 packers", "2 to 3 hours"],
+            ["1 BHK flat", "14 ft truck", "2 to 3 packers", "3 to 5 hours"],
+            ["2 BHK flat or floor", "17 ft truck", "3 to 4 packers", "5 to 7 hours"],
+            ["3 BHK, 4 BHK or villa", "19 to 24 ft truck", "4 to 6 packers", "Full day"],
+          ],
+          footnote: "Where a larger truck is not allowed in the day, the same load goes in two pickup trips.",
+        },
         { kind: "checklist", title: "What changes the price", items: PRICE_FACTORS },
         {
           kind: "text",
@@ -290,9 +302,7 @@ export const householdShifting: ServiceContent = {
             "Use up or give away LPG, fuel, paint and other flammable items. They cannot go in the truck.",
             "Keep valuables and original documents in your own bag or car.",
             <>
-              Arrange for someone to look after children and pets while the truck is being loaded. If your pet is
-              coming to the new city too, read how we handle{" "}
-              <A href="/pet-moving-services">moving a dog or cat to another city</A>.
+              Arrange for someone to look after young children while the truck is being loaded.
             </>,
           ],
         },

@@ -16,7 +16,7 @@ export const PATH = "/faq";
 export const TITLE = "Packers and Movers FAQ: Cost, Booking, Claims | Trans Cargo";
 
 export const DESCRIPTION =
-  "Answers to what people ask before shifting with Trans Cargo in Chandigarh: charges, booking, packing, insurance, damage claims, vehicles, storage and pets.";
+  "Answers to what people ask before shifting with Trans Cargo in Chandigarh: charges, booking, packing, insurance, damage claims, vehicle transport and storage.";
 
 export const CRUMBS = [{ name: "FAQ", path: PATH }];
 
@@ -95,6 +95,11 @@ export const GROUPS: Group[] = [
         more: { href: "/request-quote", text: "Details that keep your quote accurate" },
       },
       {
+        q: "Do you give a GST bill?",
+        a: `Yes. You get an itemised written quote before the move and a GST bill after it, along with the consignment note, which companies and government departments ask for with a transfer claim. Our GSTIN is ${SITE.gstin}, and you can look up any GSTIN on the government portal, gst.gov.in.`,
+        more: { href: blogHref("trusted-packers-in-chandigarh"), text: "How to verify a moving company" },
+      },
+      {
         q: "Does moving to a hill town cost more?",
         a: "Usually yes, compared with the same distance on plain roads. Hill routes take longer, need a vehicle suited to steep roads, and goods sometimes have to be carried by hand where a truck cannot reach the door.",
         more: { href: "/location", text: "Towns we move to in Himachal, Punjab and Haryana" },
@@ -157,8 +162,8 @@ export const GROUPS: Group[] = [
   },
   {
     id: "vehicles",
-    nav: "Vehicles, storage, pets",
-    title: "Vehicles, storage and pets",
+    nav: "Vehicles and storage",
+    title: "Vehicles and storage",
     items: [
       {
         q: "Can you move my car and bike?",
@@ -169,11 +174,6 @@ export const GROUPS: Group[] = [
         q: "Do you offer storage?",
         a: "Yes. Goods can be stored for a few days or for months, in a facility with 24/7 surveillance, when the new home is not ready or you are moving in stages.",
         more: { href: "/warehousing-services", text: "Storage for household goods and business stock" },
-      },
-      {
-        q: "Can you move my dog or cat?",
-        a: "Yes. Pets travel in a separate air-conditioned car, never in the goods truck, with stops for water and a walk. For trains and flights we help you prepare the crate and the papers.",
-        more: { href: "/pet-moving-services", text: "How we relocate dogs and cats" },
       },
     ],
   },

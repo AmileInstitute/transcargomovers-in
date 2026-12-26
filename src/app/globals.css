@@ -379,6 +379,13 @@
     animation-delay: var(--d, 0ms);
   }
 
+  /* Phones show the headline straight away: no wait for the fade before the main text is readable. */
+  @media (max-width: 639px) {
+    .hero-in {
+      animation: none;
+    }
+  }
+
   /* The hero photo settles from a slight zoom (transform only, so LCP is unaffected). */
   .hero-zoom {
     animation: hero-zoom 1.6s var(--ease-out-soft) both;

@@ -7,7 +7,7 @@ import type { BlogContent } from "./types";
  * - Live version of this post (transcargomovers.in): intent (charges, process, tips); its price figures differ from
  *   the published Dharamshala table, so only the table in src/content/cities/pricing.ts (DHARAMSHALA_PRICES) is used.
  *   The live post also names April to June as tourist season, when transport is harder to book (owner to confirm).
- * - "The drive from Chandigarh takes most of a day": /dharamshala (pet moving card).
+ * - "The drive from Chandigarh takes most of a day": the owner's earlier /dharamshala copy.
  * - Lower town about 1,200 m, McLeod Ganj about 1,830 m; about 252 km from Chandigarh on NH-503 (HPTDC; district
  *   administration lists 255 km); about 3,000 mm of rain a year, August averaging over 940 mm (IMD normals
  *   1991-2020, Dharamshala). All as cited on /dharamshala.

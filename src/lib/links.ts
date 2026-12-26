@@ -98,7 +98,6 @@ const ON_ROUTE: Record<string, string> = {
   "/car-transportation-services": "car transport from {from} to {to}",
   "/bike-transportation-services": "bike transport from {from} to {to}",
   "/warehousing-services": "storage during a {from} to {to} move",
-  "/pet-moving-services": "pet relocation from {from} to {to}",
 };
 
 export function serviceLinksForRoute(from: string, to: City): TextLink[] {

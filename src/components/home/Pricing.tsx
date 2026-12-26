@@ -11,7 +11,7 @@ export default function Pricing() {
         <div className="lg:col-span-5">
           <SectionHeading
             id="pricing-title"
-            title="Packers and movers charges in Chandigarh."
+            title="Packers and movers charges in Chandigarh (2026)."
             lead="Clear, competitive pricing with no hidden costs. Use these typical ranges to plan your budget, then get an itemised quote for your exact move."
           />
 

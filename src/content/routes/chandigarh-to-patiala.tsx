@@ -37,8 +37,8 @@ export const chandigarhToPatiala: RouteContent = {
   metaTitle: "Packers and Movers Chandigarh to Patiala | Trans Cargo",
   metaDescription:
     "Chandigarh to Patiala (~65 km) household and office shifting with careful packing, insured transit and on-time delivery. Free quote.",
-  h1: "Packers and Movers Chandigarh to Patiala – Safe & Affordable Shifting",
-  lead: "Hire experienced packers and movers Chandigarh to Patiala with Trans Cargo for safe, same-day household shifting, office relocation, and car or bike transport across the ~65–69 km NH-7 corridor. Our trained crews handle multi-layer packing, careful loading, GPS-tracked closed trucks, insured transit, and full unpacking at your Patiala address—backed by our Chandigarh head office in Manimajra and our local Patiala branch in Bank Colony. Prices start around ₹7,000 for a 1 BHK and ₹10,000 for a 2 BHK, confirmed in writing after a free survey.",
+  h1: "Packers and movers from Chandigarh to Patiala",
+  lead: "Trans Cargo moves homes, offices, cars and bikes from Chandigarh to Patiala, about 65 to 69 km on NH-7, usually on the same day. Our trained crews handle multi-layer packing, careful loading, GPS-tracked closed trucks, insured transit, and full unpacking at your Patiala address—backed by our Chandigarh head office in Manimajra and our local Patiala branch in Bank Colony. Prices start around ₹7,000 for a 1 BHK and ₹10,000 for a 2 BHK, confirmed in writing after a free survey.",
   points: [
     "~65–69 km · Same-day delivery",
     "Offices in Chandigarh & Patiala",
@@ -52,7 +52,7 @@ export const chandigarhToPatiala: RouteContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Trusted Chandigarh to Patiala Shifting for Homes, Offices and Vehicles",
+      title: "House and office shifting from Chandigarh to Patiala",
       blocks: [
         {
           kind: "text",
@@ -61,7 +61,7 @@ export const chandigarhToPatiala: RouteContent = {
               Moving between Chandigarh and Patiala is one of the busiest intercity corridors in the region. Families
               relocating to Urban Estate or Model Town, state government and PSPCL officers on transfer, students and
               faculty shifting near Punjabi University or Thapar Institute, and businesses setting up branches in Patiala
-              all need reliable packers and movers Chandigarh to Patiala backed by{" "}
+              all need movers backed by{" "}
               <A href="/">our Chandigarh head office</A>{" "}
               who know both cities well.
             </>,
@@ -85,7 +85,7 @@ export const chandigarhToPatiala: RouteContent = {
     {
       id: "why-choose",
       nav: "Why us",
-      title: "Why Choose Trans Cargo for Chandigarh to Patiala Shifting?",
+      title: "Why book Trans Cargo for this route",
       intro:
         "Since 2018, Trans Cargo has completed 2,500+ relocations across Chandigarh, Punjab, Haryana and Himachal with our own 50+ member crew.",
       blocks: [
@@ -129,7 +129,7 @@ export const chandigarhToPatiala: RouteContent = {
     {
       id: "services",
       nav: "Services",
-      title: "Our Services on Chandigarh–Patiala Route",
+      title: "What we move between Chandigarh and Patiala",
       intro:
         "Book a complete door-to-door relocation or combine vehicle transport and short-term storage on a single booking.",
       blocks: [
@@ -202,9 +202,7 @@ export const chandigarhToPatiala: RouteContent = {
           kind: "text",
           body: [
             <>
-              Moving with a dog or cat? We also arrange separate AC-car{" "}
-              <A href="/pet-moving-services">pet relocation from Chandigarh to Patiala</A>{" "}
-              so pets never travel in the goods truck. Call{" "}
+              Need a car, bike or storage along with the household goods? Call{" "}
               <a href={`tel:${SITE.phone.tel}`} className="font-medium text-ink underline decoration-accent/50 underline-offset-[3px] hover:text-accent">
                 {SITE.phone.display}
               </a>{" "}
@@ -217,7 +215,7 @@ export const chandigarhToPatiala: RouteContent = {
               >
                 message us on WhatsApp
               </a>{" "}
-              to bundle services in one quote.
+              to put everything on one quote.
             </>,
           ],
         },
@@ -226,7 +224,7 @@ export const chandigarhToPatiala: RouteContent = {
     {
       id: "process",
       nav: "Process",
-      title: "Our Moving Process (Step-by-Step)",
+      title: "How the move works, step by step",
       intro: (
         <>
           A clear six-step workflow—aligned with our{" "}
@@ -321,7 +319,7 @@ export const chandigarhToPatiala: RouteContent = {
     {
       id: "route",
       nav: "Route & areas",
-      title: "Route Information: Chandigarh to Patiala",
+      title: "Chandigarh to Patiala: distance, route and timing",
       intro:
         "Most pickups travel south out of Chandigarh through Zirakpur and Banur, take the Rajpura bypass onto NH-7, and enter Patiala from the Rajpura Chungi side.",
       blocks: [
@@ -427,7 +425,7 @@ export const chandigarhToPatiala: RouteContent = {
     {
       id: "tips",
       nav: "Shifting tips",
-      title: "Tips for Smooth Chandigarh to Patiala Shifting",
+      title: "How to prepare for the move",
       intro: "A short pre-move checklist keeps your Chandigarh to Patiala shifting day calm and on schedule.",
       blocks: [
         {
@@ -492,7 +490,7 @@ export const chandigarhToPatiala: RouteContent = {
   servicesIntro:
     "Every moving service—household shifting, office relocation, car and bike transport, packing and storage—is available on the Chandigarh to Patiala route.",
 
-  faqTitle: "Packers and Movers Chandigarh to Patiala: Frequently Asked Questions",
+  faqTitle: "Questions about moving from Chandigarh to Patiala",
   faqs: [
     {
       q: "How long does Chandigarh to Patiala shifting take?",

@@ -12,8 +12,8 @@ import { HEAD_OFFICE, SITE, mapsLink } from "@/lib/site";
 
 /*
  * No Review / AggregateRating markup on purpose: these are testimonials the business
- * publishes about itself (not eligible for review rich results), and no verified
- * Google rating is available to quote. Add real Google reviews here when supplied.
+ * publishes about itself, which are not eligible for review rich results. Google ratings
+ * are quoted as plain text with a link to the profile (BRANCHES[].google).
  */
 export const PATH = "/testimonial";
 
@@ -26,7 +26,10 @@ export const CRUMBS = [{ name: "Customer reviews", path: PATH }];
 
 export const GOOGLE_LINKS = [
   { label: "Head office, Manimajra", href: mapsLink(HEAD_OFFICE) },
-  ...BRANCHES.map((b) => ({ label: `Branch, ${b.area}`, href: b.mapsUrl })),
+  ...BRANCHES.map((b) => ({
+    label: b.google ? `${b.area}: ${b.google.rating} from ${b.google.reviews} reviews` : `Branch, ${b.area}`,
+    href: b.mapsUrl,
+  })),
 ];
 
 export const SECTIONS: Section[] = [

@@ -1,4 +1,5 @@
 import { A } from "@/components/page/Blocks";
+import { blogHref } from "@/lib/blog";
 import type { ServiceContent } from "./types";
 
 export const warehousing: ServiceContent = {
@@ -14,7 +15,7 @@ export const warehousing: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Safe storage for your goods between one address and the next",
+      title: "Household and business storage in Chandigarh",
       blocks: [
         {
           kind: "text",
@@ -178,9 +179,58 @@ export const warehousing: ServiceContent = {
       ],
     },
     {
+      id: "duration",
+      nav: "Short or long stay",
+      title: "Short-term and long-term storage: what changes",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Short stay compared with long stay",
+          head: ["", "A few days to a month", "Several months or more"],
+          rows: [
+            ["Usual reason", "Two moving dates that do not match, or a delayed possession.", "A posting, work abroad, or a house being built."],
+            ["Packing", "The same packing as for the move.", "Extra covering against dust and damp. Mattresses and sofas are sealed."],
+            ["Appliances", "Emptied and dried.", "Emptied, dried and left slightly open so air can move."],
+            ["Wooden furniture", "Foam and corrugated sheet.", "Climate-controlled space is worth considering."],
+            ["Paperwork", "Item list and quote.", "Item list, quote, and the name of someone who can collect the goods for you."],
+          ],
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              Waiting for the keys to a new flat? Read{" "}
+              <A href={blogHref("flat-possession-delayed")}>where to keep household goods when possession is delayed</A>{" "}
+              before you extend the lease on the old one. For some families a short stay in storage costs less than another
+              month of rent.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
+      id: "questions",
+      nav: "What to ask",
+      title: "Questions to ask before you store goods with anyone",
+      intro: "Ask these of every storage company you speak to, including us.",
+      blocks: [
+        {
+          kind: "checklist",
+          items: [
+            "Will I get a signed list of every item, with its condition?",
+            "Is a part month charged by the day or as a full month?",
+            "Does insurance cover the goods while they are stored, or only on the road?",
+            "How much notice do you need to deliver, or to let me take one item out?",
+            "What happens if I need to extend the period?",
+            "Can I see the place where my goods will be kept?",
+          ],
+        },
+      ],
+    },
+    {
       id: "cost",
       nav: "Cost",
-      title: "What decides storage charges",
+      title: "Storage charges in Chandigarh: what decides the price",
       intro: "Storage is priced for your goods and your period, and confirmed in writing before pickup.",
       blocks: [
         {

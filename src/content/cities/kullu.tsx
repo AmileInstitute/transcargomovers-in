@@ -31,7 +31,7 @@ export const kullu: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Kullu: the district town of the Beas valley",
+      title: "House shifting in Kullu and the Beas valley",
       blocks: [
         {
           kind: "text",
@@ -121,7 +121,7 @@ export const kullu: CityContent = {
     {
       id: "charges",
       nav: "Charges",
-      title: "What a move in Kullu costs",
+      title: "Packers and movers charges in Kullu",
       intro:
         "A room within Kullu or Manali costs about ₹1,500 to ₹3,000 to shift. For anything bigger, the price is built from these.",
       blocks: [
@@ -178,15 +178,6 @@ export const kullu: CityContent = {
               title: "Daylight driving",
               text: "Leave Mandi early, so the climb to Kullu is done before dark. Arriving at dusk can push unloading to the next morning.",
             },
-            {
-              title: "Pets on the valley road",
-              text: (
-                <>
-                  The drive from the plains is long and winding. See{" "}
-                  <A href="/pet-moving-services">moving a dog or cat to Kullu by road</A>.
-                </>
-              ),
-            },
           ],
         },
       ],
@@ -223,7 +214,7 @@ export const kullu: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Kullu, Bhuntar and along the valley.",
+  servicesIntro: "All six services are available in Kullu, Bhuntar and along the valley.",
 
   faqTitle: "Questions about packers and movers in Kullu",
   faqs: [

@@ -9,6 +9,8 @@ const OLD_PATHS = [
     source: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2005",
     destination: "/blog/packers-and-movers-price-in-zirakpur-trusted-movers-since-2018",
   },
+  // Pet relocation is no longer offered (removed 2026-12-26).
+  { source: "/pet-moving-services", destination: "/household-shifting-services" },
   // Common alternative names for the llms-full.txt file.
   { source: "/full-llms.txt", destination: "/llms-full.txt" },
   { source: "/llms_full.txt", destination: "/llms-full.txt" },

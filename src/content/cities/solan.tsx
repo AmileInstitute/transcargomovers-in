@@ -28,7 +28,7 @@ export const solan: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Solan: a district town that moves with the academic calendar",
+      title: "House shifting in Solan: a town that moves with the academic year",
       blocks: [
         {
           kind: "text",
@@ -224,7 +224,7 @@ export const solan: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Solan and the university and cantonment towns around it.",
+  servicesIntro: "All six services are available in Solan and the university and cantonment towns around it.",
 
   faqTitle: "Questions about packers and movers in Solan",
   faqs: [

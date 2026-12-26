@@ -30,7 +30,7 @@ export const mandi: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Mandi: a river town that is now closer to Chandigarh",
+      title: "House shifting in Mandi, a river town now closer to Chandigarh",
       blocks: [
         {
           kind: "text",
@@ -213,7 +213,7 @@ export const mandi: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Mandi, Kamand and Ner Chowk, for local and long-distance moves.",
+  servicesIntro: "All six services are available in Mandi, Kamand and Ner Chowk, for local and long-distance moves.",
 
   faqTitle: "Questions about packers and movers in Mandi",
   faqs: [

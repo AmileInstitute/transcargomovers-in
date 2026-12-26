@@ -14,7 +14,7 @@ export const carTransportation: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Car transport on a carrier, so your car is never driven there",
+      title: "Car transport in Chandigarh on a carrier truck",
       blocks: [
         {
           kind: "text",
@@ -117,6 +117,36 @@ export const carTransportation: ServiceContent = {
       ],
     },
     {
+      id: "drive-or-send",
+      nav: "Drive or send",
+      title: "Should you drive the car yourself or send it on a carrier?",
+      intro: "For a short trip, driving is often the simpler choice. The longer the route, the more a carrier makes sense.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Driving compared with a car carrier",
+          head: ["", "Drive it yourself", "Send it on a carrier"],
+          rows: [
+            ["Cost", "Fuel, tolls, food and a night or two in a hotel on a long route.", "One quoted price, with fuel and tolls included."],
+            ["Your time", "You are on the road for the whole trip.", "You can travel with the family by train or flight."],
+            ["Wear on the car", "Full distance added to the odometer.", "Only the few kilometres needed to load and unload."],
+            ["Timing", "The car arrives with you.", "The carrier follows its route, so plan a few days without the car."],
+            ["Best for", "Delhi, Ludhiana, Shimla and other one-day drives.", "Mumbai, Pune, Bengaluru, Hyderabad and similar distances."],
+          ],
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              If you are staying in the new state for good, ask your registering authority for a no-objection certificate
+              before the car leaves. A car kept in another state for more than 12 months has to be registered there, and
+              the certificate is easier to get while you still live here.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
       id: "prepare",
       nav: "Documents",
       title: "Documents and preparation before pickup",
@@ -150,9 +180,20 @@ export const carTransportation: ServiceContent = {
     {
       id: "cost",
       nav: "Cost",
-      title: "What decides car transport charges",
+      title: "Car transport charges from Chandigarh",
       intro: "The price is fixed in writing before pickup. These are the things it is built from.",
       blocks: [
+        {
+          kind: "price",
+          caption: "Car transport charges from Chandigarh",
+          labelHeading: "Route",
+          rows: [
+            { label: "Within the tricity", price: "₹2,500 – ₹4,500", note: "Local transfer" },
+            { label: "Mohali to Delhi", price: "₹5,000 – ₹13,000", note: "By type of car" },
+            { label: "To other cities in India", price: "₹4,500 – ₹16,000", note: "By distance, car and carrier type" },
+          ],
+          footnote: "Indicative 2026 prices. Long routes, luxury cars and enclosed carriers are quoted individually.",
+        },
         {
           kind: "table",
           caption: "Cost factors for car transportation",
@@ -253,7 +294,7 @@ export const carTransportation: ServiceContent = {
   faqs: [
     {
       q: "How much does car transport from Chandigarh cost?",
-      a: "The price depends mainly on the distance, the size of the car and whether you choose an open or an enclosed carrier. Share the pickup city, the destination and the car model on call or WhatsApp, and Trans Cargo sends a fixed written quote with no hidden charges.",
+      a: "Car transport from Chandigarh to other cities costs about ₹4,500 to ₹16,000, and a transfer within the tricity ₹2,500 to ₹4,500. The distance, the size of the car and the type of carrier decide the price. Share the pickup city, the destination and the car model on call or WhatsApp, and Trans Cargo sends a fixed written quote with no hidden charges.",
     },
     {
       q: "How long does it take to deliver a car?",

@@ -40,7 +40,7 @@ export const patiala: CityContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Who moves in Patiala, and why the timing matters",
+      title: "House shifting in Patiala: who moves, and why timing matters",
       blocks: [
         {
           kind: "text",
@@ -323,7 +323,7 @@ export const patiala: CityContent = {
     },
   ],
 
-  servicesIntro: "All seven services are available in Patiala, run from our local office in Bank Colony.",
+  servicesIntro: "All six services are available in Patiala, run from our local office in Bank Colony.",
 
   faqTitle: "Questions about packers and movers in Patiala",
   faqs: [

@@ -15,7 +15,7 @@ export const bikeTransportation: ServiceContent = {
     {
       id: "overview",
       nav: "Overview",
-      title: "Bike transport to another city, without riding it there",
+      title: "Bike transport from Chandigarh to another city",
       blocks: [
         {
           kind: "text",
@@ -195,11 +195,69 @@ export const bikeTransportation: ServiceContent = {
       ],
     },
     {
+      id: "options",
+      nav: "Movers or train",
+      title: "Movers, train parcel or riding: how to send a bike",
+      intro: "There are three common ways to get a two-wheeler to another city. This is what each one asks of you.",
+      blocks: [
+        {
+          kind: "table",
+          caption: "Three ways to send a bike from Chandigarh",
+          head: ["", "Packers and movers", "Train parcel", "Ride it"],
+          rows: [
+            ["Pickup", "From your door.", "You take it to the parcel office.", "Not needed."],
+            ["Packing", "Done by the crew.", "You arrange it before booking.", "Only your luggage."],
+            ["Delivery", "To your new address.", "You collect it from the station.", "You arrive with it."],
+            ["Papers", "RC, insurance and photo ID.", "RC and photo ID copies, and the parcel form.", "RC, insurance, PUC and licence."],
+            ["Suits", "A house move, or anyone who cannot collect it.", "A tight budget and stations near both homes.", "Short distances and good weather."],
+          ],
+          footnote: "Railway rules and charges are set by the parcel office. Ask there before you decide.",
+        },
+      ],
+    },
+    {
+      id: "delivery",
+      nav: "At delivery",
+      title: "What to check when your bike is delivered",
+      blocks: [
+        {
+          kind: "checklist",
+          items: [
+            "Remove the packing with our team present, and compare the bike with the pickup photos.",
+            "Look at the tank, mirrors, levers, indicators and exhaust first.",
+            "Check the odometer reading against the one written at pickup.",
+            "Write any new mark on the delivery receipt before you sign it.",
+            "Check tyre pressure and brakes, and look under the bike for leaks.",
+            "Refuel before the first long ride, because the tank arrives almost empty.",
+          ],
+        },
+        {
+          kind: "text",
+          body: [
+            <>
+              If something is damaged, send us the photos the same day. Our guide explains{" "}
+              <A href={blogHref("how-to-file-a-claim")}>how to file a damage claim after a move</A>.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
       id: "cost",
       nav: "Cost",
-      title: "What decides bike transport charges",
+      title: "Bike transport charges from Chandigarh",
       intro: "You get a fixed price in writing before pickup. It is made up of these factors.",
       blocks: [
+        {
+          kind: "price",
+          caption: "Bike transport charges from Chandigarh",
+          labelHeading: "Route",
+          rows: [
+            { label: "Within the tricity", price: "₹1,200 – ₹2,500", note: "Local pickup and drop" },
+            { label: "To other cities in India", price: "₹1,500 – ₹5,500", note: "Packed, by distance and type of bike" },
+          ],
+          footnote: "Indicative 2026 prices. Superbikes and express delivery are quoted individually.",
+        },
         {
           kind: "table",
           caption: "Cost factors for bike transportation",
@@ -246,7 +304,7 @@ export const bikeTransportation: ServiceContent = {
   faqs: [
     {
       q: "How much does bike transport from Chandigarh cost?",
-      a: "The price depends mainly on the distance, the type of bike and whether you choose standard or express delivery. Share the pickup and delivery cities and the bike model on call or WhatsApp, and Trans Cargo sends a fixed written quote with no hidden charges.",
+      a: "Bike transport from Chandigarh to other cities costs about ₹1,500 to ₹5,500, and a transfer within the tricity ₹1,200 to ₹2,500. The distance, the type of bike and express delivery change the price. Share the pickup and delivery cities and the bike model on call or WhatsApp, and Trans Cargo sends a fixed written quote with no hidden charges.",
     },
     {
       q: "Can I send only my bike, without shifting a household?",
